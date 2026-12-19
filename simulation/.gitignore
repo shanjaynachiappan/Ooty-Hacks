@@ -1,0 +1,8 @@
+.venv/
+models/
+wheels/
+logs/
+__pycache__/
+*.part
+*.zip
+.env

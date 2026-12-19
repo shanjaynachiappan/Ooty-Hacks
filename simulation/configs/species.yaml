@@ -1,0 +1,26 @@
+# Species for the proof-of-concept simulation.
+# Chosen 2026-12-19: recorded in the Nilgiris / Western Ghats on iNaturalist, and each has
+# at least 14 research-grade observations with sound in India (checked with the iNat API).
+# inat_id = iNaturalist taxon id. Scientific names are standardised against GBIF at fetch time.
+# role: known = used for training; unknown = held out, appears only in test events.
+
+known:
+  - {name: Pycnonotus jocosus,        common: Red-whiskered Bulbul,           group: bird,      inat_id: 14591}
+  - {name: Psilopogon viridis,        common: White-cheeked Barbet,           group: bird,      inat_id: 367536}
+  - {name: Eudynamys scolopaceus,     common: Asian Koel,                     group: bird,      inat_id: 204510}
+  - {name: Copsychus saularis,        common: Oriental Magpie-Robin,          group: bird,      inat_id: 204491}
+  - {name: Orthotomus sutorius,       common: Common Tailorbird,              group: bird,      inat_id: 15347}
+  - {name: Dicrurus paradiseus,       common: Greater Racket-tailed Drongo,   group: bird,      inat_id: 204502}
+  - {name: Glaucidium radiatum,       common: Jungle Owlet,                   group: bird,      inat_id: 19871}
+  - {name: Myophonus horsfieldii,     common: Malabar Whistling-Thrush,       group: bird,      inat_id: 59848}
+  - {name: Gallus sonneratii,         common: Grey Junglefowl,                group: bird,      inat_id: 880}
+  - {name: Centropus sinensis,        common: Greater Coucal,                 group: bird,      inat_id: 1677}
+  - {name: Ratufa indica,             common: Indian Giant Squirrel,          group: mammal,    inat_id: 46030}
+  - {name: Funambulus tristriatus,    common: Jungle Palm Squirrel,           group: mammal,    inat_id: 45937}
+  - {name: Pseudophilautus wynaadensis, common: Wayanad Bush Frog,            group: amphibian, inat_id: 26433}
+  - {name: Indopurana cheeveeda,      common: cicada (no common name),        group: insect,    inat_id: 1594889}
+
+unknown:
+  - {name: Strix ocellata,            common: Mottled Wood-Owl,               group: bird,      inat_id: 19943}
+  - {name: Muntiacus vaginalis,       common: Northern Red Muntjac,           group: mammal,    inat_id: 74659}
+  - {name: Ocyceros griseus,          common: Malabar Grey Hornbill,          group: bird,      inat_id: 5538}

@@ -1,0 +1,34 @@
+# Virtual Nilgiri monitoring network, proof-of-concept run.
+run_name: poc_v1
+seed: 20261220
+n_events: 2400
+
+# Source files are split by source observation BEFORE any mixing (no leakage).
+source_split: {train: 0.6, val: 0.2, test: 0.2}
+# Share of events drawn for each split.
+event_split: {train: 0.55, val: 0.15, test: 0.30}
+
+stations:
+  n: 12
+  bbox: {lat_min: 11.20, lat_max: 11.55, lon_min: 76.45, lon_max: 76.95}   # Nilgiris plateau and slopes
+  hum_stations: 3          # stations with 50 Hz mains hum (artefact for the clustering check)
+  eq_stations: 3           # stations with a recorder EQ colouring
+
+weather_dates: {start: "2025-11-01", end: "2025-12-31"}   # real Ooty weather drives conditions
+
+# Scenario mix per split. unknown only appears in test.
+scenarios:
+  train: {agree: 0.42, image_only: 0.13, audio_only: 0.13, noise_only: 0.14, multi_audio: 0.08, conflict: 0.05, implausible: 0.05}
+  val:   {agree: 0.40, image_only: 0.12, audio_only: 0.12, noise_only: 0.14, multi_audio: 0.07, conflict: 0.08, implausible: 0.07}
+  test:  {agree: 0.28, image_only: 0.08, audio_only: 0.08, noise_only: 0.12, multi_audio: 0.06, conflict: 0.10, implausible: 0.08, unknown: 0.20}
+
+snr_db: {train: [0, 20], val: [-5, 20], test: [-10, 20]}
+severity_max: {train: 3, val: 5, test: 5}
+p_anthropogenic: 0.15
+p_dropout_extra: 0.0         # extra random sensor failure on top of the missing-modality scenarios
+
+# Inject the data problems the brief warns about into events_raw.csv (events.csv stays clean).
+messy:
+  missing_rate: 0.05
+  duplicate_rate: 0.02
+  mixed_datetime_rate: 0.10

@@ -1,0 +1,18 @@
+species_scientific,common_name,group,role,inat_id,gbif_usage_key,gbif_accepted_key,gbif_status,gbif_match,kingdom,phylum,cls,order,family,genus
+Pycnonotus jocosus,Red-whiskered Bulbul,bird,known,14591,2486151.0,,ACCEPTED,EXACT,Animalia,Chordata,Aves,Passeriformes,Pycnonotidae,Pycnonotus
+Psilopogon viridis,White-cheeked Barbet,bird,known,367536,7796884.0,,ACCEPTED,EXACT,Animalia,Chordata,Aves,Piciformes,Megalaimidae,Psilopogon
+Eudynamys scolopaceus,Asian Koel,bird,known,204510,2496347.0,,ACCEPTED,EXACT,Animalia,Chordata,Aves,Cuculiformes,Cuculidae,Eudynamys
+Copsychus saularis,Oriental Magpie-Robin,bird,known,204491,2492680.0,,ACCEPTED,EXACT,Animalia,Chordata,Aves,Passeriformes,Muscicapidae,Copsychus
+Orthotomus sutorius,Common Tailorbird,bird,known,15347,2493028.0,,ACCEPTED,EXACT,Animalia,Chordata,Aves,Passeriformes,Cisticolidae,Orthotomus
+Dicrurus paradiseus,Greater Racket-tailed Drongo,bird,known,204502,2493969.0,,ACCEPTED,EXACT,Animalia,Chordata,Aves,Passeriformes,Dicruridae,Dicrurus
+Glaucidium radiatum,Jungle Owlet,bird,known,19871,5232083.0,,ACCEPTED,EXACT,Animalia,Chordata,Aves,Strigiformes,Strigidae,Glaucidium
+Myophonus horsfieldii,Malabar Whistling-Thrush,bird,known,59848,5789039.0,,ACCEPTED,EXACT,Animalia,Chordata,Aves,Passeriformes,Muscicapidae,Myophonus
+Gallus sonneratii,Grey Junglefowl,bird,known,880,5227765.0,,ACCEPTED,EXACT,Animalia,Chordata,Aves,Galliformes,Phasianidae,Gallus
+Centropus sinensis,Greater Coucal,bird,known,1677,5232005.0,,ACCEPTED,EXACT,Animalia,Chordata,Aves,Cuculiformes,Cuculidae,Centropus
+Ratufa indica,Indian Giant Squirrel,mammal,known,46030,2437565.0,,ACCEPTED,EXACT,Animalia,Chordata,Mammalia,Rodentia,Sciuridae,Ratufa
+Funambulus tristriatus,Jungle Palm Squirrel,mammal,known,45937,2437245.0,,ACCEPTED,EXACT,Animalia,Chordata,Mammalia,Rodentia,Sciuridae,Funambulus
+Pseudophilautus wynaadensis,Wayanad Bush Frog,amphibian,known,26433,5785955.0,,ACCEPTED,EXACT,Animalia,Chordata,Amphibia,Anura,Rhacophoridae,Pseudophilautus
+Indopurana cheeveeda,cicada (no common name),insect,known,1594889,,,,NONE,,,,,,
+Strix ocellata,Mottled Wood-Owl,bird,unknown,19943,2497525.0,,ACCEPTED,EXACT,Animalia,Chordata,Aves,Strigiformes,Strigidae,Strix
+Muntiacus vaginalis,Northern Red Muntjac,mammal,unknown,74659,5787082.0,4262429.0,SYNONYM,EXACT,Animalia,Chordata,Mammalia,Artiodactyla,Cervidae,Muntiacus
+Ocyceros griseus,Malabar Grey Hornbill,bird,unknown,5538,2475924.0,,ACCEPTED,EXACT,Animalia,Chordata,Aves,Bucerotiformes,Bucerotidae,Ocyceros
