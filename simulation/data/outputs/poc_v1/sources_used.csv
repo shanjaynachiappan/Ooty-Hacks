@@ -1,0 +1,965 @@
+file_path,modality,species_scientific,source,source_id,licence,attribution,lat,lon,date,time,split,role,group,noise_class,noise_family,fold
+images\Pycnonotus_jocosus\inat_393468578_721207271.jpg,image,Pycnonotus jocosus,iNaturalist,393468578,cc-by-nc,"(c) Dhruva Punde, some rights reserved (CC BY-NC)",18.8782549982,73.0879248051,2026-08-22,10:37:00,,known,bird,,,
+images\Pycnonotus_jocosus\inat_163780022_283315108.jpg,image,Pycnonotus jocosus,iNaturalist,163780022,cc-by-nc,"(c) malayadak, some rights reserved (CC BY-NC)",11.6605215411,92.6595847634,2023-05-06,07:55:00,,known,bird,,,
+images\Pycnonotus_jocosus\inat_168055003_291201941.jpg,image,Pycnonotus jocosus,iNaturalist,168055003,cc-by-nc,"(c) David Bishop, some rights reserved (CC BY-NC)",12.4210485921,76.6577649528,2022-12-17,13:56:00,,known,bird,,,
+images\Pycnonotus_jocosus\inat_145270617_249514993.jpg,image,Pycnonotus jocosus,iNaturalist,145270617,cc-by-nc,"(c) Sri Harsha K.M, some rights reserved (CC BY-NC)",13.045431,77.54787,2021-04-25,07:57:45,,known,bird,,,
+images\Pycnonotus_jocosus\inat_299557814_539677996.jpg,image,Pycnonotus jocosus,iNaturalist,299557814,cc-by-nc,"(c) Dhruva Punde, some rights reserved (CC BY-NC)",17.9171120703,73.6734665469,2025-07-20,08:04:00,,known,bird,,,
+images\Pycnonotus_jocosus\inat_384516989_703879185.jpg,image,Pycnonotus jocosus,iNaturalist,384516989,cc-by-nc,"(c) Neelam Verma, some rights reserved (CC BY-NC)",19.009770071,73.0091546602,2026-05-31,08:11:00,,known,bird,,,
+images\Pycnonotus_jocosus\inat_225654360_400107613.jpg,image,Pycnonotus jocosus,iNaturalist,225654360,cc-by-nc,"(c) Sidd, some rights reserved (CC BY-NC)",10.0889328909,77.0595246926,2010-03-02,11:48:03,,known,bird,,,
+images\Pycnonotus_jocosus\inat_258223779_463273764.jpg,image,Pycnonotus jocosus,iNaturalist,258223779,cc-by,"(c) Afsar Nayakkan, some rights reserved (CC BY)",11.9446843155,75.3849381208,2024-04-12,07:15:48,,known,bird,,,
+images\Pycnonotus_jocosus\inat_210474448_372269104.jpg,image,Pycnonotus jocosus,iNaturalist,210474448,cc-by-nc,"(c) Marina Nikonorova, some rights reserved (CC BY-NC)",27.1765451889,83.4967582673,2022-05-17,08:02:22,,known,bird,,,
+images\Pycnonotus_jocosus\inat_161585521_279312948.jpg,image,Pycnonotus jocosus,iNaturalist,161585521,cc-by-nc,"(c) Vijay Anand Ismavel, some rights reserved (CC BY-NC)",11.472337,76.896523,2023-04-23,08:30:01,,known,bird,,,
+images\Pycnonotus_jocosus\inat_249259292_445534008.jpg,image,Pycnonotus jocosus,iNaturalist,249259292,cc-by,"(c) Paulmathi Vinod, some rights reserved (CC BY)",12.5454597,79.8560694,2012-02-19,08:21:00,,known,bird,,,
+images\Pycnonotus_jocosus\inat_59486474_95053183.jpg,image,Pycnonotus jocosus,iNaturalist,59486474,cc-by-nc,"(c) parames41, some rights reserved (CC BY-NC)",8.5334904463,76.9047437981,2020-04-29,14:03:42,,known,bird,,,
+images\Pycnonotus_jocosus\inat_149384833_265206823.jpg,image,Pycnonotus jocosus,iNaturalist,149384833,cc-by-nc,"(c) IHS_Flora_Fauna, some rights reserved (CC BY-NC)",10.9841712375,76.7373360693,2013-02-16,08:28:15,,known,bird,,,
+images\Pycnonotus_jocosus\inat_364330191_665095170.jpg,image,Pycnonotus jocosus,iNaturalist,364330191,cc-by,"(c) Sunny Joseph, some rights reserved (CC BY)",10.1532261,76.3376786,2026-05-23,07:43:00,,known,bird,,,
+images\Pycnonotus_jocosus\inat_77724796_127138581.jpg,image,Pycnonotus jocosus,iNaturalist,77724796,cc-by-nc,"(c) Jayant M Deshpande, some rights reserved (CC BY-NC)",18.48184261,73.8106171407,2012-06-11,08:06:00,,known,bird,,,
+images\Pycnonotus_jocosus\inat_29389688_45865359.jpg,image,Pycnonotus jocosus,iNaturalist,29389688,cc-by-nc,"(c) Onkar Kadam, some rights reserved (CC BY-NC)",19.0679531097,72.9053039551,2019-07-23,09:01:50,,known,bird,,,
+images\Pycnonotus_jocosus\inat_290868039_523281140.jpg,image,Pycnonotus jocosus,iNaturalist,290868039,cc-by-nc,"(c) Dhruva Punde, some rights reserved (CC BY-NC)",15.8001355473,73.8688654465,2025-06-16,15:38:00,,known,bird,,,
+images\Pycnonotus_jocosus\inat_357091029_651239377.jpg,image,Pycnonotus jocosus,iNaturalist,357091029,cc-by,"(c) sam-rajnikant, some rights reserved (CC BY)",12.2088333333,75.7355361111,2026-01-03,07:30:00,,known,bird,,,
+images\Pycnonotus_jocosus\inat_1535386_1902281.jpg,image,Pycnonotus jocosus,iNaturalist,1535386,cc-by-nc,"(c) dhanapal, some rights reserved (CC BY-NC)",11.77599,78.20927,2015-04-02,,,known,bird,,,
+images\Pycnonotus_jocosus\inat_115912526_195626198.jpg,image,Pycnonotus jocosus,iNaturalist,115912526,cc-by-nc,"(c) Anil Kumar Verma, some rights reserved (CC BY-NC)",19.236586,72.957231,2022-05-07,06:43:00,,known,bird,,,
+images\Pycnonotus_jocosus\inat_105659141_177329248.jpg,image,Pycnonotus jocosus,iNaturalist,105659141,cc-by-nc,"(c) Karthik, some rights reserved (CC BY-NC)",13.034732,77.57302,2021-11-14,12:37:00,,known,bird,,,
+images\Pycnonotus_jocosus\inat_311019765_561401621.jpg,image,Pycnonotus jocosus,iNaturalist,311019765,cc-by,"(c) Rohit Naniwadekar, some rights reserved (CC BY)",17.367252,78.4178515,2021-07-18,08:33:00,,known,bird,,,
+images\Pycnonotus_jocosus\inat_253613041_454144116.jpg,image,Pycnonotus jocosus,iNaturalist,253613041,cc-by-nc,"(c) dibyadipantarenia, some rights reserved (CC BY-NC)",20.2713109474,85.8741908893,2024-11-22,07:42:43,,known,bird,,,
+images\Pycnonotus_jocosus\inat_175741212_305448312.jpg,image,Pycnonotus jocosus,iNaturalist,175741212,cc-by-nc,"(c) Elavarasan M, some rights reserved (CC BY-NC)",11.7747921348,78.2097052038,2023-07-30,08:28:20,,known,bird,,,
+images\Psilopogon_viridis\inat_158596485_274071352.jpg,image,Psilopogon viridis,iNaturalist,158596485,cc-by-nc,"(c) Srijan, some rights reserved (CC BY-NC)",12.9254533,77.546757,2023-05-01,17:23:00,,known,bird,,,
+images\Psilopogon_viridis\inat_258815554_464453945.jpg,image,Psilopogon viridis,iNaturalist,258815554,cc-by-nc,"(c) Austin_Ajit, some rights reserved (CC BY-NC)",13.0310388889,77.6639694444,2025-01-18,14:11:27,,known,bird,,,
+images\Psilopogon_viridis\inat_396609459_727328914.jpg,image,Psilopogon viridis,iNaturalist,396609459,cc-by-nc,"(c) nachiketl, some rights reserved (CC BY-NC)",18.5280504954,73.819799417,2026-09-02,07:32:20,,known,bird,,,
+images\Psilopogon_viridis\inat_191441180_335845241.jpg,image,Psilopogon viridis,iNaturalist,191441180,cc-by-nc,"(c) Adithyan Shijo, some rights reserved (CC BY-NC)",9.6211606607,77.1619565785,2023-11-18,13:17:16,,known,bird,,,
+images\Psilopogon_viridis\inat_295027360_531083397.jpg,image,Psilopogon viridis,iNaturalist,295027360,cc-by-nc,"(c) ramyasanjay, some rights reserved (CC BY-NC)",12.9296333333,77.61113,2025-06-30,06:25:58,,known,bird,,,
+images\Psilopogon_viridis\inat_29638920_46266069.jpg,image,Psilopogon viridis,iNaturalist,29638920,cc-by-nc,"(c) Aparajita Datta, some rights reserved (CC BY-NC)",13.0799357044,77.5839270452,2015-02-07,,,known,bird,,,
+images\Psilopogon_viridis\inat_166804333_288885665.jpg,image,Psilopogon viridis,iNaturalist,166804333,cc-by-nc,"(c) Srijan, some rights reserved (CC BY-NC)",12.9254533,77.546757,2023-06-08,18:43:00,,known,bird,,,
+images\Psilopogon_viridis\inat_63808667_102472656.jpg,image,Psilopogon viridis,iNaturalist,63808667,cc-by-nc,"(c) Uday Agashe, some rights reserved (CC BY-NC)",18.9886587,73.271179,2020-10-24,10:42:00,,known,bird,,,
+images\Psilopogon_viridis\inat_143036337_245294463.jpg,image,Psilopogon viridis,iNaturalist,143036337,cc-by-nc-sa,"(c) VarmaX, some rights reserved (CC BY-NC-SA)",12.9145530526,77.6637669824,2022-11-27,17:01:00,,known,bird,,,
+images\Psilopogon_viridis\inat_94452860_156682167.jpg,image,Psilopogon viridis,iNaturalist,94452860,cc-by,"(c) Sundar Lakshmanan, some rights reserved (CC BY)",12.8708563949,77.6224697381,2021-09-11,12:21:26,,known,bird,,,
+images\Psilopogon_viridis\inat_401128107_736209173.jpg,image,Psilopogon viridis,iNaturalist,401128107,cc-by-nc,"(c) ivin james, some rights reserved (CC BY-NC)",11.2982247997,75.8959296,2026-09-09,09:23:46,,known,bird,,,
+images\Psilopogon_viridis\inat_330954640_600259867.jpg,image,Psilopogon viridis,iNaturalist,330954640,cc-by-nc,"(c) Karthik, some rights reserved (CC BY-NC)",13.0347066721,77.572950638,2025-02-16,15:12:00,,known,bird,,,
+images\Psilopogon_viridis\inat_257312220_461562830.jpg,image,Psilopogon viridis,iNaturalist,257312220,cc-by,"(c) Sindhu Haridas, some rights reserved (CC BY)",12.0409551422,75.2099819854,2024-11-05,06:59:34,,known,bird,,,
+images\Psilopogon_viridis\inat_36497916_57700601.jpg,image,Psilopogon viridis,iNaturalist,36497916,cc-by-nc,"(c) Karthik, some rights reserved (CC BY-NC)",15.5736599,73.793172,2017-06-04,14:04:00,,known,bird,,,
+images\Psilopogon_viridis\inat_261097843_469011302.jpg,image,Psilopogon viridis,iNaturalist,261097843,cc-by-nc,"(c) Ritu, some rights reserved (CC BY-NC)",12.6785966667,77.9153216667,2025-02-09,08:54:37,,known,bird,,,
+images\Psilopogon_viridis\inat_178499061_310615136.jpg,image,Psilopogon viridis,iNaturalist,178499061,cc-by-nc,"(c) Ritesh, some rights reserved (CC BY-NC)",12.6775017,77.91263,2023-08-15,09:01:00,,known,bird,,,
+images\Psilopogon_viridis\inat_256483959_459874866.jpg,image,Psilopogon viridis,iNaturalist,256483959,cc-by,"(c) kumarkv, some rights reserved (CC BY)",13.0461503664,77.5010162964,2024-11-01,14:07:00,,known,bird,,,
+images\Psilopogon_viridis\inat_256729309_460372969.jpg,image,Psilopogon viridis,iNaturalist,256729309,cc-by,"(c) kumarkv, some rights reserved (CC BY)",13.15,77.49,2024-12-29,08:08:00,,known,bird,,,
+images\Psilopogon_viridis\inat_255089608_457061068.jpg,image,Psilopogon viridis,iNaturalist,255089608,cc-by-nc,"(c) Himanshu Pandav, some rights reserved (CC BY-NC)",12.2200766,75.6557151,2024-06-19,06:57:00,,known,bird,,,
+images\Psilopogon_viridis\inat_260136904_467106695.jpg,image,Psilopogon viridis,iNaturalist,260136904,cc-by-nc,"(c) Sachin, some rights reserved (CC BY-NC)",8.5966140795,76.8889496103,2025-01-31,14:39:07,,known,bird,,,
+images\Psilopogon_viridis\inat_263841908_474056973.jpg,image,Psilopogon viridis,iNaturalist,263841908,cc-by-nc,"(c) Shree Dave, some rights reserved (CC BY-NC)",18.2372308744,73.5810237279,2024-12-10,08:54:00,,known,bird,,,
+images\Psilopogon_viridis\inat_329096484_596479503.jpg,image,Psilopogon viridis,iNaturalist,329096484,cc-by-nc,"(c) bibhasdn, some rights reserved (CC BY-NC)",12.8530595017,77.5062331227,2025-11-23,07:04:00,,known,bird,,,
+images\Psilopogon_viridis\inat_335234390_608957995.jpg,image,Psilopogon viridis,iNaturalist,335234390,cc-by-nc,"(c) Aspen Workman, some rights reserved (CC BY-NC)",10.3449431149,76.9724638629,2025-12-24,16:20:00,,known,bird,,,
+images\Eudynamys_scolopaceus\inat_261517768_469845046.jpg,image,Eudynamys scolopaceus,iNaturalist,261517768,cc-by,"(c) Ram Dayal Vaishnav, some rights reserved (CC BY)",17.427422,78.460714,2025-02-13,13:14:23,,known,bird,,,
+images\Eudynamys_scolopaceus\inat_106528362_178970845.jpg,image,Eudynamys scolopaceus,iNaturalist,106528362,cc-by-nc,"(c) Aaditya S Rajesh, some rights reserved (CC BY-NC)",13.0763771,80.2339506,2022-02-11,07:54:00,,known,bird,,,
+images\Eudynamys_scolopaceus\inat_279533111_501967891.jpg,image,Eudynamys scolopaceus,iNaturalist,279533111,cc-by-nc,"(c) Neela Shikari, some rights reserved (CC BY-NC)",31.3215279429,75.528411828,2025-05-08,17:55:16,,known,bird,,,
+images\Eudynamys_scolopaceus\inat_411904354_757828724.jpg,image,Eudynamys scolopaceus,iNaturalist,411904354,cc-by-nc,"(c) cloudedleopard_018, some rights reserved (CC BY-NC)",10.7877170666,79.1384287924,2026-10-22,14:36:29,,known,bird,,,
+images\Eudynamys_scolopaceus\inat_413781135_761618762.jpg,image,Eudynamys scolopaceus,iNaturalist,413781135,cc-by-nc,"(c) Uadyasuriyanarayanan U, some rights reserved (CC BY-NC)",9.8439301944,78.4842515833,2026-11-09,08:29:31,,known,bird,,,
+images\Eudynamys_scolopaceus\inat_262673504_471737230.jpg,image,Eudynamys scolopaceus,iNaturalist,262673504,cc-by-nc,"(c) pelagicgraf, some rights reserved (CC BY-NC)",20.7307229402,86.9633944724,2025-01-01,10:01:00,,known,bird,,,
+images\Eudynamys_scolopaceus\inat_385706346_706137300.jpg,image,Eudynamys scolopaceus,iNaturalist,385706346,cc-by-nc-sa,"(c) Yathumon M A, some rights reserved (CC BY-NC-SA)",13.5511499947,79.9980341473,2026-07-24,08:10:00,,known,bird,,,
+images\Eudynamys_scolopaceus\inat_318884737_576375012.jpg,image,Eudynamys scolopaceus,iNaturalist,318884737,cc-by-nc,"(c) Shilpa Gadgil, some rights reserved (CC BY-NC)",21.0212454456,75.5661294204,2025-10-02,08:33:00,,known,bird,,,
+images\Eudynamys_scolopaceus\inat_146214257_251330094.jpg,image,Eudynamys scolopaceus,iNaturalist,146214257,cc-by-nc,"(c) manojnp, some rights reserved (CC BY-NC)",13.0601285087,77.6429483124,2022-03-19,12:53:29,,known,bird,,,
+images\Eudynamys_scolopaceus\inat_261695175_470199988.jpg,image,Eudynamys scolopaceus,iNaturalist,261695175,cc-by-nc-sa,"(c) VarmaX, some rights reserved (CC BY-NC-SA)",12.9132310941,77.6629017317,2025-02-11,07:33:00,,known,bird,,,
+images\Eudynamys_scolopaceus\inat_327361576_593060390.jpg,image,Eudynamys scolopaceus,iNaturalist,327361576,cc-by-nc,"(c) Dhruva Punde, some rights reserved (CC BY-NC)",18.5460640365,73.7850398805,2025-11-20,16:26:00,,known,bird,,,
+images\Eudynamys_scolopaceus\inat_184113460_321330879.jpg,image,Eudynamys scolopaceus,iNaturalist,184113460,cc-by-nc,"(c) Munshi Md. Abul Barakat, some rights reserved (CC BY-NC)",23.6403766474,88.129937388,2023-08-30,10:52:22,,known,bird,,,
+images\Eudynamys_scolopaceus\inat_330460328_599241297.jpg,image,Eudynamys scolopaceus,iNaturalist,330460328,cc-by-nc,"(c) Kapish Garg, some rights reserved (CC BY-NC)",30.9081519214,75.8164502308,2025-12-12,16:18:00,,known,bird,,,
+images\Eudynamys_scolopaceus\inat_376789397_688957119.jpg,image,Eudynamys scolopaceus,iNaturalist,376789397,cc-by-nc,"(c) GURSEWAK SINGH, some rights reserved (CC BY-NC)",30.7101348937,75.8895263448,2026-06-29,19:41:00,,known,bird,,,
+images\Eudynamys_scolopaceus\inat_284546388_511391988.jpg,image,Eudynamys scolopaceus,iNaturalist,284546388,cc-by-nc,"(c) Vivek Patel, some rights reserved (CC BY-NC)",21.2894467118,76.4997753784,2025-05-24,09:01:00,,known,bird,,,
+images\Eudynamys_scolopaceus\inat_365252978_666845129.jpg,image,Eudynamys scolopaceus,iNaturalist,365252978,cc-by-nc,"(c) ZEPHYNE, some rights reserved (CC BY-NC)",8.5913042619,76.8922836292,2026-05-25,10:24:00,,known,bird,,,
+images\Eudynamys_scolopaceus\inat_315106431_569203567.jpg,image,Eudynamys scolopaceus,iNaturalist,315106431,cc-by-nc,"(c) Marina Nikonorova, some rights reserved (CC BY-NC)",15.7134383333,73.6987533333,2024-12-26,11:38:37,,known,bird,,,
+images\Eudynamys_scolopaceus\inat_356437565_650014451.jpg,image,Eudynamys scolopaceus,iNaturalist,356437565,cc-by-nc,"(c) Gaurang vengurlekar, some rights reserved (CC BY-NC)",19.1511068186,72.9559883103,2026-04-25,08:15:36,,known,bird,,,
+images\Eudynamys_scolopaceus\inat_250590460_448204701.jpg,image,Eudynamys scolopaceus,iNaturalist,250590460,cc-by-nc,"(c) heetvora21, some rights reserved (CC BY-NC)",23.439475,69.6093527778,2024-11-05,13:55:24,,known,bird,,,
+images\Eudynamys_scolopaceus\inat_216725609_383324535.jpg,image,Eudynamys scolopaceus,iNaturalist,216725609,cc-by-nc,"(c) Deepa Mohan, some rights reserved (CC BY-NC)",12.9035762,77.6672134,2024-05-19,07:55:00,,known,bird,,,
+images\Eudynamys_scolopaceus\inat_91532817_151424378.jpg,image,Eudynamys scolopaceus,iNaturalist,91532817,cc-by-nc,"(c) rijutapandey, some rights reserved (CC BY-NC)",26.4269428096,80.3026657552,2021-08-17,06:05:11,,known,bird,,,
+images\Copsychus_saularis\inat_299851011_540219566.jpg,image,Copsychus saularis,iNaturalist,299851011,cc-by-nc,"(c) Dhruva Punde, some rights reserved (CC BY-NC)",18.5456673694,73.7852228523,2025-07-21,16:15:00,,known,bird,,,
+images\Copsychus_saularis\inat_377600281_690521137.jpg,image,Copsychus saularis,iNaturalist,377600281,cc-by-nc,"(c) Samay Srivastava, some rights reserved (CC BY-NC)",18.5358896908,73.7829489065,2026-06-26,18:47:00,,known,bird,,,
+images\Copsychus_saularis\inat_330685731_599711486.jpg,image,Copsychus saularis,iNaturalist,330685731,cc-by,"(c) Sunny Joseph, some rights reserved (CC BY)",10.5230140931,76.2134437479,2025-12-12,09:11:00,,known,bird,,,
+images\Copsychus_saularis\inat_301158340_542661882.jpg,image,Copsychus saularis,iNaturalist,301158340,cc-by,"(c) Rejoice Gassah, some rights reserved (CC BY)",24.465753,92.267963,2025-02-28,08:00:00,,known,bird,,,
+images\Copsychus_saularis\inat_295395902_531778068.jpg,image,Copsychus saularis,iNaturalist,295395902,cc-by-nc,"(c) Dhruva Punde, some rights reserved (CC BY-NC)",18.5454746538,73.785220839,2025-07-05,10:54:00,,known,bird,,,
+images\Copsychus_saularis\inat_416331352_766724442.jpg,image,Copsychus saularis,iNaturalist,416331352,cc-by-nc,"(c) Mohan Kumar, some rights reserved (CC BY-NC)",11.3569805556,76.8008944444,2026-10-13,16:01:29,,known,bird,,,
+images\Copsychus_saularis\inat_345261500_629188894.jpg,image,Copsychus saularis,iNaturalist,345261500,cc0,no rights reserved,18.495174242,73.7981604315,2026-02-22,15:38:00,,known,bird,,,
+images\Copsychus_saularis\inat_220048826_389551104.jpg,image,Copsychus saularis,iNaturalist,220048826,cc-by-nc,"(c) Onkar Kadam, some rights reserved (CC BY-NC)",18.5410527336,73.7279867381,2024-05-30,16:44:53,,known,bird,,,
+images\Copsychus_saularis\inat_315434652_569825201.jpg,image,Copsychus saularis,iNaturalist,315434652,cc-by-nc,"(c) Neela Shikari, some rights reserved (CC BY-NC)",31.3213893184,75.5297680199,2025-09-21,07:56:07,,known,bird,,,
+images\Copsychus_saularis\inat_134285073_228869134.jpg,image,Copsychus saularis,iNaturalist,134285073,cc-by-nc,"(c) Nayanjyoti Moran, some rights reserved (CC BY-NC)",27.3952207161,95.6300231069,2022-09-09,17:28:20,,known,bird,,,
+images\Copsychus_saularis\inat_336464334_611430345.jpg,image,Copsychus saularis,iNaturalist,336464334,cc-by-nc,"(c) rmchrstnsn, some rights reserved (CC BY-NC)",25.3801945,82.9975968,2026-01-28,,,known,bird,,,
+images\Copsychus_saularis\inat_299113006_538860669.jpg,image,Copsychus saularis,iNaturalist,299113006,cc-by-nc,"(c) Dhruva Punde, some rights reserved (CC BY-NC)",18.5355376038,73.7819209599,2025-07-19,07:01:00,,known,bird,,,
+images\Copsychus_saularis\inat_68277761_110514384.jpg,image,Copsychus saularis,iNaturalist,68277761,cc-by,"(c) Morten Ross, some rights reserved (CC BY)",29.3612816667,79.5307183333,2018-04-26,09:37:00,,known,bird,,,
+images\Copsychus_saularis\inat_207096139_366282057.jpg,image,Copsychus saularis,iNaturalist,207096139,cc-by,"(c) Laura Liedtke, some rights reserved (CC BY)",12.9759966667,77.5935533333,2024-04-13,00:29:10,,known,bird,,,
+images\Copsychus_saularis\inat_118331006_199912820.jpg,image,Copsychus saularis,iNaturalist,118331006,cc-by,"(c) Surabhi Srivastava, some rights reserved (CC BY)",17.3123433457,77.8482687989,2022-05-22,07:30:00,,known,bird,,,
+images\Copsychus_saularis\inat_361102213_658988567.jpg,image,Copsychus saularis,iNaturalist,361102213,cc-by-nc,"(c) Henrik, some rights reserved (CC BY-NC)",27.1719640806,78.0479616532,2026-04-13,08:06:00,,known,bird,,,
+images\Orthotomus_sutorius\inat_87886456_144946824.jpg,image,Orthotomus sutorius,iNaturalist,87886456,cc-by,"(c) Chayant Gonsalves, some rights reserved (CC BY)",12.884810307,77.4645030499,2021-07-19,02:17:55,,known,bird,,,
+images\Orthotomus_sutorius\inat_299851006_540219345.jpg,image,Orthotomus sutorius,iNaturalist,299851006,cc-by-nc,"(c) Dhruva Punde, some rights reserved (CC BY-NC)",18.5450071428,73.7856278386,2025-07-21,16:03:00,,known,bird,,,
+images\Orthotomus_sutorius\inat_409905526_753775097.jpg,image,Orthotomus sutorius,iNaturalist,409905526,cc-by-nc,"(c) student2026, some rights reserved (CC BY-NC)",18.5350902674,73.8315920904,2026-10-19,16:11:16,,known,bird,,,
+images\Orthotomus_sutorius\inat_231106019_410421896.jpg,image,Orthotomus sutorius,iNaturalist,231106019,cc-by-nc-sa,"(c) Keshava S R Mysore, some rights reserved (CC BY-NC-SA)",12.2587133333,76.5685233333,2024-07-05,07:47:00,,known,bird,,,
+images\Orthotomus_sutorius\inat_125954323_213656288.jpg,image,Orthotomus sutorius,iNaturalist,125954323,cc-by-nc,"(c) Niraj Mani Chourasia, some rights reserved (CC BY-NC)",27.2788655669,94.0100989491,2022-07-12,18:22:31,,known,bird,,,
+images\Orthotomus_sutorius\inat_134393844_229073187.jpg,image,Orthotomus sutorius,iNaturalist,134393844,cc-by-nc,"(c) tushargupta, some rights reserved (CC BY-NC)",22.5869577081,88.4038918465,2022-09-10,08:07:32,,known,bird,,,
+images\Orthotomus_sutorius\inat_339827996_618278930.jpg,image,Orthotomus sutorius,iNaturalist,339827996,cc-by-nc,"(c) GURSEWAK SINGH, some rights reserved (CC BY-NC)",30.9379047152,75.8313535899,2026-02-23,06:46:00,,known,bird,,,
+images\Orthotomus_sutorius\inat_139104622_237857636.jpg,image,Orthotomus sutorius,iNaturalist,139104622,cc-by,"(c) Parth Kansara, some rights reserved (CC BY)",23.2746947606,69.3474427785,2021-06-19,12:13:00,,known,bird,,,
+images\Orthotomus_sutorius\inat_109522763_184608865.jpg,image,Orthotomus sutorius,iNaturalist,109522763,cc-by-nc,"(c) Gaurav S. Soman., some rights reserved (CC BY-NC)",19.172700381,72.9599616677,2022-03-26,10:46:33,,known,bird,,,
+images\Orthotomus_sutorius\inat_278302005_522325555.jpg,image,Orthotomus sutorius,iNaturalist,278302005,cc-by-nc,"(c) Neela Shikari, some rights reserved (CC BY-NC)",31.3213678373,75.5297603086,2025-04-05,08:58:54,,known,bird,,,
+images\Orthotomus_sutorius\inat_319127155_576840225.jpg,image,Orthotomus sutorius,iNaturalist,319127155,cc-by-nc,"(c) Parvathy A R, some rights reserved (CC BY-NC)",8.5471264511,76.8759844825,2025-06-25,15:10:22,,known,bird,,,
+images\Orthotomus_sutorius\inat_412391735_758817598.jpg,image,Orthotomus sutorius,iNaturalist,412391735,cc-by-nc,"(c) rohitkhare, some rights reserved (CC BY-NC)",18.4925927,73.8013458,2025-07-14,08:54:00,,known,bird,,,
+images\Orthotomus_sutorius\inat_163511023_282811966.jpg,image,Orthotomus sutorius,iNaturalist,163511023,cc-by-nc,"(c) Neelakantan K.K., some rights reserved (CC BY-NC)",28.7921483,78.1956125,2023-02-24,08:17:00,,known,bird,,,
+images\Orthotomus_sutorius\inat_374910072_685316770.jpg,image,Orthotomus sutorius,iNaturalist,374910072,cc-by-nc,"(c) pri_ya, some rights reserved (CC BY-NC)",18.5254898687,73.8153845072,2026-06-21,07:36:59,,known,bird,,,
+images\Orthotomus_sutorius\inat_346125756_630886016.jpg,image,Orthotomus sutorius,iNaturalist,346125756,cc-by-nc,"(c) abhilare, some rights reserved (CC BY-NC)",18.4837292748,73.8261869163,2026-03-29,09:18:00,,known,bird,,,
+images\Orthotomus_sutorius\inat_338030548_614635622.jpg,image,Orthotomus sutorius,iNaturalist,338030548,cc-by-nc,"(c) Narendra Phadke, some rights reserved (CC BY-NC)",18.5073514,73.8076543,2020-07-15,07:03:00,,known,bird,,,
+images\Orthotomus_sutorius\inat_241487934_430394136.jpg,image,Orthotomus sutorius,iNaturalist,241487934,cc-by,"(c) Sri Harsha K.M, some rights reserved (CC BY)",13.0422883558,77.5518448278,2024-09-13,14:04:48,,known,bird,,,
+images\Orthotomus_sutorius\inat_345946719_630534119.jpg,image,Orthotomus sutorius,iNaturalist,345946719,cc-by-nc,"(c) suraj_sampath, some rights reserved (CC BY-NC)",12.9939583333,77.588175,2026-03-29,16:52:24,,known,bird,,,
+images\Orthotomus_sutorius\inat_27799986_43292880.jpg,image,Orthotomus sutorius,iNaturalist,27799986,cc-by-nc,"(c) Rahul kumar, some rights reserved (CC BY-NC)",25.0034169591,85.4233366996,2019-06-27,07:39:00,,known,bird,,,
+images\Orthotomus_sutorius\inat_251886540_450793291.jpg,image,Orthotomus sutorius,iNaturalist,251886540,cc-by-nc,"(c) Madhulika Liddle, some rights reserved (CC BY-NC)",28.5355161,77.3910265,2024-06-22,05:22:00,,known,bird,,,
+images\Orthotomus_sutorius\inat_68150508_110279624.jpg,image,Orthotomus sutorius,iNaturalist,68150508,cc-by-nc,"(c) asthete_ya, some rights reserved (CC BY-NC)",28.9700200659,77.7208121858,2021-01-16,18:17:44,,known,bird,,,
+images\Orthotomus_sutorius\inat_333727538_605891243.jpg,image,Orthotomus sutorius,iNaturalist,333727538,cc-by,"(c) Sunny Joseph, some rights reserved (CC BY)",10.1532261,76.3376786,2026-01-05,07:25:00,,known,bird,,,
+images\Orthotomus_sutorius\inat_338030649_614635843.jpg,image,Orthotomus sutorius,iNaturalist,338030649,cc-by-nc,"(c) Narendra Phadke, some rights reserved (CC BY-NC)",18.5073514,73.8076543,2020-07-15,07:02:00,,known,bird,,,
+images\Orthotomus_sutorius\inat_411407777_756831776.jpg,image,Orthotomus sutorius,iNaturalist,411407777,cc-by-nc,"(c) oldbugs, some rights reserved (CC BY-NC)",18.5474304379,73.8079742342,2026-10-27,17:13:27,,known,bird,,,
+images\Orthotomus_sutorius\inat_206212975_364705956.jpg,image,Orthotomus sutorius,iNaturalist,206212975,cc-by-nc,"(c) Vidhya Swaminathan, some rights reserved (CC BY-NC)",13.0458564063,80.2529412881,2024-02-18,08:29:00,,known,bird,,,
+images\Dicrurus_paradiseus\inat_215645953_381289317.jpg,image,Dicrurus paradiseus,iNaturalist,215645953,cc-by,"(c) Sunny Joseph, some rights reserved (CC BY)",10.1532261,76.3376786,2024-05-13,12:53:00,,known,bird,,,
+images\Dicrurus_paradiseus\inat_290867993_523280642.jpg,image,Dicrurus paradiseus,iNaturalist,290867993,cc-by-nc,"(c) Dhruva Punde, some rights reserved (CC BY-NC)",15.8071569824,73.9521051632,2025-06-16,10:03:00,,known,bird,,,
+images\Dicrurus_paradiseus\inat_270812467_487071319.jpg,image,Dicrurus paradiseus,iNaturalist,270812467,cc-by,"(c) Luciano Massa, some rights reserved (CC BY)",20.2717885,79.3875706,2025-04-06,22:35:00,,known,bird,,,
+images\Dicrurus_paradiseus\inat_270766049_486985763.jpg,image,Dicrurus paradiseus,iNaturalist,270766049,cc-by-nc,"(c) Rujuta Vinod, some rights reserved (CC BY-NC)",20.1380897222,79.3302813889,2019-05-17,09:40:00,,known,bird,,,
+images\Dicrurus_paradiseus\inat_105708959_177424457.jpg,image,Dicrurus paradiseus,iNaturalist,105708959,cc-by-nc,"(c) Karthik, some rights reserved (CC BY-NC)",13.3555772,75.5821707,2021-11-28,10:21:00,,known,bird,,,
+images\Dicrurus_paradiseus\inat_328474439_595227689.jpg,image,Dicrurus paradiseus,iNaturalist,328474439,cc-by-nc,"(c) Galym Baitimbet, some rights reserved (CC BY-NC)",15.5047144613,73.7707372527,2025-11-25,07:04:56,,known,bird,,,
+images\Dicrurus_paradiseus\inat_348109971_634820816.jpg,image,Dicrurus paradiseus,iNaturalist,348109971,cc-by-nc,"(c) Dr Babaji Ghewade, some rights reserved (CC BY-NC)",23.6699711807,80.955474724,2026-04-05,06:38:43,,known,bird,,,
+images\Dicrurus_paradiseus\inat_213931339_378093990.jpg,image,Dicrurus paradiseus,iNaturalist,213931339,cc-by-nc,"(c) Dr.Bijoy Nirmal, some rights reserved (CC BY-NC)",8.3926553,77.1749374,2024-05-06,13:11:54,,known,bird,,,
+images\Dicrurus_paradiseus\inat_249535202_446084507.jpg,image,Dicrurus paradiseus,iNaturalist,249535202,cc-by-nc,"(c) P. S. Sivaprasad, some rights reserved (CC BY-NC)",12.0074326777,92.7052171715,2024-10-19,22:46:00,,known,bird,,,
+images\Dicrurus_paradiseus\inat_120463328_203750357.jpg,image,Dicrurus paradiseus,iNaturalist,120463328,cc-by-nc,"(c) Aaditya S Rajesh, some rights reserved (CC BY-NC)",10.8209524904,76.5032346822,2022-05-17,10:35:00,,known,bird,,,
+images\Dicrurus_paradiseus\inat_18880140_28931057.jpg,image,Dicrurus paradiseus,iNaturalist,18880140,cc-by-nc,"(c) Ashwit Shetty, some rights reserved (CC BY-NC)",13.5650815964,74.9369506836,2017-04-20,08:45:19,,known,bird,,,
+images\Dicrurus_paradiseus\inat_93174074_154376184.jpg,image,Dicrurus paradiseus,iNaturalist,93174074,cc-by-nc,"(c) Vivek Patel, some rights reserved (CC BY-NC)",22.2575683333,82.3428333333,2021-08-12,08:27:00,,known,bird,,,
+images\Dicrurus_paradiseus\inat_16384151_24639590.jpg,image,Dicrurus paradiseus,iNaturalist,16384151,cc-by-nc,"(c) jageshwerverma, some rights reserved (CC BY-NC)",21.3833605862,82.3294598982,2018-04-03,13:29:25,,known,bird,,,
+images\Dicrurus_paradiseus\inat_162473792_280938736.jpg,image,Dicrurus paradiseus,iNaturalist,162473792,cc-by-nc,"(c) Poornaprajna S N, some rights reserved (CC BY-NC)",13.5680205248,75.1352301612,2023-05-13,14:52:36,,known,bird,,,
+images\Dicrurus_paradiseus\inat_249143352_445295716.jpg,image,Dicrurus paradiseus,iNaturalist,249143352,cc-by-nc,"(c) Paul Pop, some rights reserved (CC BY-NC)",10.0537151411,76.3429381533,2024-10-20,08:12:00,,known,bird,,,
+images\Dicrurus_paradiseus\inat_240319101_428140786.jpg,image,Dicrurus paradiseus,iNaturalist,240319101,cc-by-nc,"(c) abelsk, some rights reserved (CC BY-NC)",9.7032058065,76.659701058,2024-05-20,06:14:00,,known,bird,,,
+images\Dicrurus_paradiseus\inat_172651625_299743651.jpg,image,Dicrurus paradiseus,iNaturalist,172651625,cc-by-nc,"(c) Avinash Bhagat, some rights reserved (CC BY-NC)",19.2611645,73.3888748,2013-02-27,09:42:00,,known,bird,,,
+images\Dicrurus_paradiseus\inat_81999402_134543164.jpg,image,Dicrurus paradiseus,iNaturalist,81999402,cc-by-nc,"(c) shivaprakash, some rights reserved (CC BY-NC)",13.3008525,93.0747704,2017-02-06,10:19:00,,known,bird,,,
+images\Dicrurus_paradiseus\inat_198311400_349496250.jpg,image,Dicrurus paradiseus,iNaturalist,198311400,cc-by-nc,"(c) Jonathan M, some rights reserved (CC BY-NC)",11.7384063718,92.7001960676,2024-01-16,09:55:00,,known,bird,,,
+images\Dicrurus_paradiseus\inat_44338904_70297913.jpg,image,Dicrurus paradiseus,iNaturalist,44338904,cc-by-nc,"(c) nigins, some rights reserved (CC BY-NC)",10.5276416247,76.2144350633,2020-04-04,08:48:41,,known,bird,,,
+images\Dicrurus_paradiseus\inat_270380667_486252901.jpg,image,Dicrurus paradiseus,iNaturalist,270380667,cc-by,"(c) Navaneeth Sini George, some rights reserved (CC BY)",8.9060056034,77.0565282444,2025-01-14,13:00:00,,known,bird,,,
+images\Dicrurus_paradiseus\inat_191604566_336163541.jpg,image,Dicrurus paradiseus,iNaturalist,191604566,cc-by-nc,"(c) Alfred Daniel Johnson, some rights reserved (CC BY-NC)",10.5302908,76.3473187,2016-08-13,23:23:00,,known,bird,,,
+images\Dicrurus_paradiseus\inat_192614491_338170658.jpg,image,Dicrurus paradiseus,iNaturalist,192614491,cc-by-nc,"(c) Uday Agashe, some rights reserved (CC BY-NC)",10.1172701,76.6703937,2023-11-23,07:46:00,,known,bird,,,
+images\Glaucidium_radiatum\inat_50989213_80992446.jpg,image,Glaucidium radiatum,iNaturalist,50989213,cc-by-nc,"(c) Hasheed, some rights reserved (CC BY-NC)",9.6646422884,76.3364696056,2020-06-26,,,known,bird,,,
+images\Glaucidium_radiatum\inat_116549409_196748038.jpg,image,Glaucidium radiatum,iNaturalist,116549409,cc-by,"(c) Pranav Chandra Bose, some rights reserved (CC BY)",8.4295833333,76.9767972222,2022-05-11,12:57:28,,known,bird,,,
+images\Glaucidium_radiatum\inat_288394942_518634127.jpg,image,Glaucidium radiatum,iNaturalist,288394942,cc-by-nc,"(c) Stephen Menezes, some rights reserved (CC BY-NC)",15.6435337769,73.8351681456,2025-03-26,09:01:12,,known,bird,,,
+images\Glaucidium_radiatum\inat_297282573_535380255.jpg,image,Glaucidium radiatum,iNaturalist,297282573,cc-by-nc,"(c) S KUMAR SAHU, some rights reserved (CC BY-NC)",20.5411789348,81.6649181396,2025-07-12,14:04:15,,known,bird,,,
+images\Glaucidium_radiatum\inat_29567391_46151729.jpg,image,Glaucidium radiatum,iNaturalist,29567391,cc-by,"(c) kalyanvarma, some rights reserved (CC BY)",11.9880293044,77.1431504648,2007-08-12,11:29:47,,known,bird,,,
+images\Glaucidium_radiatum\inat_91660830_151653762.jpg,image,Glaucidium radiatum,iNaturalist,91660830,cc-by-nc,"(c) Cinoby J Kanattu, some rights reserved (CC BY-NC)",9.500388,76.6080554,2021-01-30,10:35:00,,known,bird,,,
+images\Glaucidium_radiatum\inat_254924159_456729321.jpg,image,Glaucidium radiatum,iNaturalist,254924159,cc-by-nc,"(c) lappuggla, some rights reserved (CC BY-NC)",21.7509544647,79.3524169084,2015-02-23,,,known,bird,,,
+images\Glaucidium_radiatum\inat_150317169_259170185.jpg,image,Glaucidium radiatum,iNaturalist,150317169,cc-by-nc,"(c) Johnathan, some rights reserved (CC BY-NC)",21.7332327638,79.3592161685,2023-02-23,11:40:45,,known,bird,,,
+images\Glaucidium_radiatum\inat_331444400_601275810.jpg,image,Glaucidium radiatum,iNaturalist,331444400,cc-by-nc,"(c) Deval Kadam, some rights reserved (CC BY-NC)",28.4406377618,80.0161538646,2025-12-12,,,known,bird,,,
+images\Glaucidium_radiatum\inat_290867890_523278947.jpg,image,Glaucidium radiatum,iNaturalist,290867890,cc-by-nc,"(c) Dhruva Punde, some rights reserved (CC BY-NC)",15.7923314077,73.8483885413,2025-06-14,18:07:00,,known,bird,,,
+images\Glaucidium_radiatum\inat_380253383_695656324.jpg,image,Glaucidium radiatum,iNaturalist,380253383,cc-by-nc-sa,"(c) Raju Kasambe, some rights reserved (CC BY-NC-SA)",21.4060416,77.1485163,2026-02-07,08:13:00,,known,bird,,,
+images\Glaucidium_radiatum\inat_311650182_562613329.jpg,image,Glaucidium radiatum,iNaturalist,311650182,cc-by-nc,"(c) N.Shiva Kumar, some rights reserved (CC BY-NC)",20.2717885,79.3875706,2025-08-18,16:49:00,,known,bird,,,
+images\Glaucidium_radiatum\inat_64028851_102866641.jpg,image,Glaucidium radiatum,iNaturalist,64028851,cc-by-nc,"(c) Rohith Srinivasan, some rights reserved (CC BY-NC)",8.359766,77.458724,2015-01-16,07:19:00,,known,bird,,,
+images\Glaucidium_radiatum\inat_252478121_451977400.jpg,image,Glaucidium radiatum,iNaturalist,252478121,cc-by,"(c) Afsar Nayakkan, some rights reserved (CC BY)",11.9446843155,75.3849381208,2024-05-19,15:34:05,,known,bird,,,
+images\Glaucidium_radiatum\inat_136892310_233703856.jpg,image,Glaucidium radiatum,iNaturalist,136892310,cc-by,"(c) Afsar Nayakkan, some rights reserved (CC BY)",11.9446843155,75.3849381208,2022-08-25,08:34:29,,known,bird,,,
+images\Glaucidium_radiatum\inat_5197097_6413047.jpg,image,Glaucidium radiatum,iNaturalist,5197097,cc-by-nc,"(c) David J Barton, some rights reserved (CC BY-NC)",22.2140416667,80.5896366667,2017-02-04,10:21:00,,known,bird,,,
+images\Glaucidium_radiatum\inat_336814431_612139363.jpg,image,Glaucidium radiatum,iNaturalist,336814431,cc-by-nc,"(c) Anup Paine, some rights reserved (CC BY-NC)",20.5607342,84.7945086,2026-01-24,10:55:00,,known,bird,,,
+images\Glaucidium_radiatum\inat_382026469_699075589.jpg,image,Glaucidium radiatum,iNaturalist,382026469,cc-by-nc,"(c) Anirudh Singh, some rights reserved (CC BY-NC)",17.380571847,81.2462878047,2023-04-08,06:54:00,,known,bird,,,
+images\Glaucidium_radiatum\inat_412392421_759258588.jpg,image,Glaucidium radiatum,iNaturalist,412392421,cc-by-nc,"(c) Shubham Singha, some rights reserved (CC BY-NC)",33.0803564764,74.8364411294,2026-09-19,13:53:15,,known,bird,,,
+images\Glaucidium_radiatum\inat_238820501_425235896.jpg,image,Glaucidium radiatum,iNaturalist,238820501,cc-by-sa,"(c) Manoj Karingamadathil, some rights reserved (CC BY-SA)",10.4248500154,76.181899362,2024-08-25,,,known,bird,,,
+images\Glaucidium_radiatum\inat_228488240_405454835.jpg,image,Glaucidium radiatum,iNaturalist,228488240,cc-by-nc,"(c) billyschofield, some rights reserved (CC BY-NC)",23.7222106,81.023271,2024-06-17,09:20:00,,known,bird,,,
+images\Glaucidium_radiatum\inat_340137516_618917780.jpg,image,Glaucidium radiatum,iNaturalist,340137516,cc-by-nc-sa,"(c) Raju Kasambe, some rights reserved (CC BY-NC-SA)",21.2481697,79.9865906,2026-02-21,09:37:00,,known,bird,,,
+images\Glaucidium_radiatum\inat_344851021_628381527.jpg,image,Glaucidium radiatum,iNaturalist,344851021,cc-by,"(c) Sunny Joseph, some rights reserved (CC BY)",10.1532261,76.3376786,2026-03-23,08:35:00,,known,bird,,,
+images\Glaucidium_radiatum\inat_338642284_615880826.jpg,image,Glaucidium radiatum,iNaturalist,338642284,cc-by-nc,"(c) Donna Pomeroy, some rights reserved (CC BY-NC)",29.5395701811,79.1546166178,2026-02-11,15:33:00,,known,bird,,,
+images\Glaucidium_radiatum\inat_283342402_509115767.jpg,image,Glaucidium radiatum,iNaturalist,283342402,cc-by-nc,"(c) wayfaring_of_the_mind, some rights reserved (CC BY-NC)",10.1298125,76.6870625,2024-01-28,19:46:00,,known,bird,,,
+images\Myophonus_horsfieldii\inat_63682362_102246993.jpg,image,Myophonus horsfieldii,iNaturalist,63682362,cc-by-nc,"(c) Daniel V Raju, some rights reserved (CC BY-NC)",10.0889333,77.0595248,2015-11-23,,,known,bird,,,
+images\Myophonus_horsfieldii\inat_44519095_70575921.jpg,image,Myophonus horsfieldii,iNaturalist,44519095,cc-by,"(c) P Jeganathan, some rights reserved (CC BY)",10.3235908,76.951003,2015-06-03,10:26:00,,known,bird,,,
+images\Myophonus_horsfieldii\inat_349679538_637919919.jpg,image,Myophonus horsfieldii,iNaturalist,349679538,cc-by,"(c) T R Shankar Raman, some rights reserved (CC BY)",10.3301916667,76.9599472222,2026-04-14,07:48:57,,known,bird,,,
+images\Myophonus_horsfieldii\inat_336414706_611331474.jpg,image,Myophonus horsfieldii,iNaturalist,336414706,cc-by-nc,"(c) MABOOBJAN A, some rights reserved (CC BY-NC)",11.057016987,76.8488344923,2026-01-24,09:14:31,,known,bird,,,
+images\Myophonus_horsfieldii\inat_306937755_553571714.jpg,image,Myophonus horsfieldii,iNaturalist,306937755,cc-by-nc,"(c) Uday Agashe, some rights reserved (CC BY-NC)",18.4822208,73.5038626,2025-08-14,09:59:00,,known,bird,,,
+images\Myophonus_horsfieldii\inat_271127885_487668540.jpg,image,Myophonus horsfieldii,iNaturalist,271127885,cc-by-nc,"(c) sameer_kote, some rights reserved (CC BY-NC)",13.4587486,74.9911459,2025-04-05,04:08:00,,known,bird,,,
+images\Myophonus_horsfieldii\inat_229210963_406843754.jpg,image,Myophonus horsfieldii,iNaturalist,229210963,cc-by-nc,"(c) drarif, some rights reserved (CC BY-NC)",10.4452033515,76.8129283333,2024-05-25,19:50:22,,known,bird,,,
+images\Myophonus_horsfieldii\inat_227238902_403102253.jpg,image,Myophonus horsfieldii,iNaturalist,227238902,cc-by,"(c) Tom Field, some rights reserved (CC BY)",10.126667,76.766612,2023-03-27,15:03:00,,known,bird,,,
+images\Myophonus_horsfieldii\inat_245707659_438509604.jpg,image,Myophonus horsfieldii,iNaturalist,245707659,cc-by-sa,"(c) Divya Mudappa, some rights reserved (CC BY-SA)",10.3525716667,76.9385533333,2024-10-05,10:21:54,,known,bird,,,
+images\Myophonus_horsfieldii\inat_307656264_554958030.jpg,image,Myophonus horsfieldii,iNaturalist,307656264,cc-by,"(c) T R Shankar Raman, some rights reserved (CC BY)",10.3302972222,76.96,2025-08-20,07:51:57,,known,bird,,,
+images\Myophonus_horsfieldii\inat_300421766_541296377.jpg,image,Myophonus horsfieldii,iNaturalist,300421766,cc-by-nc,"(c) SHAHID S SHAIKH (WILDLIFE), some rights reserved (CC BY-NC)",19.3435524644,73.6911720155,2025-05-25,11:20:00,,known,bird,,,
+images\Myophonus_horsfieldii\inat_153442418_265020374.jpg,image,Myophonus horsfieldii,iNaturalist,153442418,cc-by-nc,"(c) Puttaraju Kenchappa, some rights reserved (CC BY-NC)",14.8661377,74.4393729,2014-01-02,05:39:00,,known,bird,,,
+images\Myophonus_horsfieldii\inat_168464532_291963854.jpg,image,Myophonus horsfieldii,iNaturalist,168464532,cc-by-nc,"(c) Adithyan Shijo, some rights reserved (CC BY-NC)",9.6204823,77.1618895997,2023-06-19,09:49:43,,known,bird,,,
+images\Myophonus_horsfieldii\inat_36881327_58373630.jpg,image,Myophonus horsfieldii,iNaturalist,36881327,cc-by-nc,"(c) Karthik, some rights reserved (CC BY-NC)",15.3853852691,75.6943155321,2018-01-13,17:45:00,,known,bird,,,
+images\Myophonus_horsfieldii\inat_376121542_687669287.jpg,image,Myophonus horsfieldii,iNaturalist,376121542,cc-by-nc-sa,"(c) Raju Kasambe, some rights reserved (CC BY-NC-SA)",19.2194869,73.125104,2026-06-27,08:56:00,,known,bird,,,
+images\Myophonus_horsfieldii\inat_336943832_612409116.jpg,image,Myophonus horsfieldii,iNaturalist,336943832,cc-by-nc,"(c) Akshay kumar R, some rights reserved (CC BY-NC)",11.5385737658,76.1076419055,2026-01-24,07:36:23,,known,bird,,,
+images\Myophonus_horsfieldii\inat_379636220_694453700.jpg,image,Myophonus horsfieldii,iNaturalist,379636220,cc-by-nc,"(c) Shanyu Soni, some rights reserved (CC BY-NC)",22.481923457,78.4396134317,2026-06-23,13:36:26,,known,bird,,,
+images\Myophonus_horsfieldii\inat_205054908_362520535.jpg,image,Myophonus horsfieldii,iNaturalist,205054908,cc-by,"(c) Renjith Jacob Mathews, some rights reserved (CC BY)",9.9559386502,76.8338952586,2024-03-28,13:06:52,,known,bird,,,
+images\Myophonus_horsfieldii\inat_196885176_346622187.jpg,image,Myophonus horsfieldii,iNaturalist,196885176,cc-by-nc,"(c) Kalpana Jayaraman, some rights reserved (CC BY-NC)",10.3269734,76.9553967,2016-04-24,12:04:00,,known,bird,,,
+images\Myophonus_horsfieldii\inat_255979931_458846763.jpg,image,Myophonus horsfieldii,iNaturalist,255979931,cc-by-nc,"(c) pritibangal, some rights reserved (CC BY-NC)",10.3229972222,76.84445,2024-12-16,17:58:32,,known,bird,,,
+images\Myophonus_horsfieldii\inat_262226650_471113182.jpg,image,Myophonus horsfieldii,iNaturalist,262226650,cc-by-nc,"(c) Soumendra Mukhopadhyay, some rights reserved (CC BY-NC)",21.4060416,77.1485163,2025-02-15,09:28:00,,known,bird,,,
+images\Myophonus_horsfieldii\inat_152440386_263155209.jpg,image,Myophonus horsfieldii,iNaturalist,152440386,cc-by-nc,"(c) annahd, some rights reserved (CC BY-NC)",10.4470059944,76.8156907707,2017-01-31,09:38:11,,known,bird,,,
+images\Myophonus_horsfieldii\inat_419278490_772661227.jpg,image,Myophonus horsfieldii,iNaturalist,419278490,cc-by-nc,"(c) Aniruddha joshi, some rights reserved (CC BY-NC)",15.7221944688,73.9789772658,2026-12-07,18:04:42,,known,bird,,,
+images\Myophonus_horsfieldii\inat_235309742_418466254.jpg,image,Myophonus horsfieldii,iNaturalist,235309742,cc-by,"(c) Dhanushya M, some rights reserved (CC BY)",10.2683950545,76.9686266407,2024-06-22,12:58:00,,known,bird,,,
+images\Gallus_sonneratii\inat_144723905_248457607.jpg,image,Gallus sonneratii,iNaturalist,144723905,cc-by-nc-sa,"(c) 花蚀, some rights reserved (CC BY-NC-SA)",11.7032050535,76.0833997652,2018-01-04,09:52:37,,known,bird,,,
+images\Gallus_sonneratii\inat_43905156_69626633.jpg,image,Gallus sonneratii,iNaturalist,43905156,cc-by-nc,"(c) Rino Di Noto, some rights reserved (CC BY-NC)",10.1039803,76.7004605,2017-02-12,02:54:00,,known,bird,,,
+images\Gallus_sonneratii\inat_122624291_207638416.jpg,image,Gallus sonneratii,iNaturalist,122624291,cc-by-nc,"(c) Jayant M Deshpande, some rights reserved (CC BY-NC)",20.2483827,79.360689,2013-04-03,21:01:00,,known,bird,,,
+images\Gallus_sonneratii\inat_172483303_299435593.jpg,image,Gallus sonneratii,iNaturalist,172483303,cc-by-nc,"(c) Avinash Bhagat, some rights reserved (CC BY-NC)",20.2717885,79.3875706,2015-06-12,08:50:00,,known,bird,,,
+images\Gallus_sonneratii\inat_413343091_760735479.jpg,image,Gallus sonneratii,iNaturalist,413343091,cc-by-nc,"(c) Navaneeth Krshnan, some rights reserved (CC BY-NC)",11.7787611,76.4646806,2017-02-26,09:34:00,,known,bird,,,
+images\Gallus_sonneratii\inat_140045966_239658620.jpg,image,Gallus sonneratii,iNaturalist,140045966,cc-by-nc,"(c) MABOOBJAN A, some rights reserved (CC BY-NC)",12.6754800506,77.7671896864,2016-12-29,16:38:00,,known,bird,,,
+images\Gallus_sonneratii\inat_29645288_46275071.jpg,image,Gallus sonneratii,iNaturalist,29645288,cc-by-nc,"(c) Aparajita Datta, some rights reserved (CC BY-NC)",11.9025574195,77.1224448307,2015-08-22,,,known,bird,,,
+images\Gallus_sonneratii\inat_172628809_299701492.jpg,image,Gallus sonneratii,iNaturalist,172628809,cc-by-nc,"(c) Avinash Bhagat, some rights reserved (CC BY-NC)",20.2717885,79.3875706,2014-06-06,07:33:00,,known,bird,,,
+images\Gallus_sonneratii\inat_258864934_464549633.jpg,image,Gallus sonneratii,iNaturalist,258864934,cc-by-nc,"(c) Tomas Ernest, some rights reserved (CC BY-NC)",12.0942905841,76.2265816712,2024-01-14,06:52:00,,known,bird,,,
+images\Gallus_sonneratii\inat_130986057_222836263.jpg,image,Gallus sonneratii,iNaturalist,130986057,cc-by,"(c) Morten Ross, some rights reserved (CC BY)",11.98242,76.2325483333,2018-08-24,17:48:00,,known,bird,,,
+images\Gallus_sonneratii\inat_161585485_279312864.jpg,image,Gallus sonneratii,iNaturalist,161585485,cc-by-nc,"(c) Vijay Anand Ismavel, some rights reserved (CC BY-NC)",11.472337,76.896523,2023-04-23,09:06:36,,known,bird,,,
+images\Gallus_sonneratii\inat_162666778_281279145.jpg,image,Gallus sonneratii,iNaturalist,162666778,cc-by-nc-sa,"(c) Sergio Rivero Beneitez, some rights reserved (CC BY-NC-SA)",22.1614813795,80.664549911,2023-04-19,09:12:00,,known,bird,,,
+images\Gallus_sonneratii\inat_66522031_107254547.jpg,image,Gallus sonneratii,iNaturalist,66522031,cc-by-nc,"(c) Manuel Ruedi, some rights reserved (CC BY-NC)",10.3031333333,76.9910555556,2018-04-02,09:12:00,,known,bird,,,
+images\Gallus_sonneratii\inat_139614926_238830690.jpg,image,Gallus sonneratii,iNaturalist,139614926,cc-by-nc,"(c) Ritu, some rights reserved (CC BY-NC)",12.6758224281,77.7673870918,2017-03-27,17:26:00,,known,bird,,,
+images\Gallus_sonneratii\inat_167659642_290468627.jpg,image,Gallus sonneratii,iNaturalist,167659642,cc-by-nc,"(c) Uday Agashe, some rights reserved (CC BY-NC)",20.2483827,79.360689,2023-06-10,06:26:00,,known,bird,,,
+images\Gallus_sonneratii\inat_346584210_631794414.jpg,image,Gallus sonneratii,iNaturalist,346584210,cc-by,"(c) Sunny Joseph, some rights reserved (CC BY)",10.1954877,76.4967919,2026-04-01,08:12:00,,known,bird,,,
+images\Gallus_sonneratii\inat_149831333_258246916.jpg,image,Gallus sonneratii,iNaturalist,149831333,cc-by-nc,"(c) Royle Safaris, some rights reserved (CC BY-NC)",20.2483827,79.360689,2015-06-05,05:59:00,,known,bird,,,
+images\Gallus_sonneratii\inat_291695744_524846052.jpg,image,Gallus sonneratii,iNaturalist,291695744,cc-by-nc,"(c) Samarth Jain, some rights reserved (CC BY-NC)",22.4838736,78.3842227,2025-06-17,06:22:00,,known,bird,,,
+images\Gallus_sonneratii\inat_46853011_74305568.jpg,image,Gallus sonneratii,iNaturalist,46853011,cc-by-nc,"(c) Raveendran K.C., some rights reserved (CC BY-NC)",10.2839192516,76.5561926761,2016-03-13,17:25:00,,known,bird,,,
+images\Gallus_sonneratii\inat_248040450_443116277.jpg,image,Gallus sonneratii,iNaturalist,248040450,cc-by,"(c) Sunny Joseph, some rights reserved (CC BY)",10.5353931,76.6936074,2024-10-18,08:20:00,,known,bird,,,
+images\Gallus_sonneratii\inat_165542573_286566114.jpg,image,Gallus sonneratii,iNaturalist,165542573,cc-by-nc,"(c) Elavarasan M, some rights reserved (CC BY-NC)",8.3234371916,77.3324424773,2023-05-26,17:51:10,,known,bird,,,
+images\Gallus_sonneratii\inat_175361218_304752451.jpg,image,Gallus sonneratii,iNaturalist,175361218,cc-by-nc-sa,"(c) Vivek.N.Rathod, some rights reserved (CC BY-NC-SA)",13.6612343279,79.4006708695,2023-07-27,07:07:00,,known,bird,,,
+images\Gallus_sonneratii\inat_258808759_464440039.jpg,image,Gallus sonneratii,iNaturalist,258808759,cc-by-nc,"(c) surya77, some rights reserved (CC BY-NC)",10.1324912,76.6866942997,2025-01-15,11:29:45,,known,bird,,,
+images\Gallus_sonneratii\inat_190393449_333751149.jpg,image,Gallus sonneratii,iNaturalist,190393449,cc-by-nc-sa,"(c) Vivek.N.Rathod, some rights reserved (CC BY-NC-SA)",13.6649073913,79.3654657976,2015-09-17,16:20:00,,known,bird,,,
+images\Gallus_sonneratii\inat_137522251_234888824.jpg,image,Gallus sonneratii,iNaturalist,137522251,cc-by-nc,"(c) Ritu, some rights reserved (CC BY-NC)",11.5409390071,76.6126277952,2022-10-03,06:52:00,,known,bird,,,
+images\Centropus_sinensis\inat_357091045_651239495.jpg,image,Centropus sinensis,iNaturalist,357091045,cc-by,"(c) sam-rajnikant, some rights reserved (CC BY)",12.2084972222,75.7351444444,2026-01-03,07:46:00,,known,bird,,,
+images\Centropus_sinensis\inat_63867038_102576972.jpg,image,Centropus sinensis,iNaturalist,63867038,cc-by-nc,"(c) Daniel V Raju, some rights reserved (CC BY-NC)",9.598736,76.3116235,2015-06-26,,,known,bird,,,
+images\Centropus_sinensis\inat_413725611_761515137.jpg,image,Centropus sinensis,iNaturalist,413725611,cc-by-nc,"(c) Rajib Rudra Tariang, some rights reserved (CC BY-NC)",26.6048883333,93.2992016667,2026-11-06,15:30:00,,known,bird,,,
+images\Centropus_sinensis\inat_59986583_95887868.jpg,image,Centropus sinensis,iNaturalist,59986583,cc-by-nc,"(c) satyaprakashpandey, some rights reserved (CC BY-NC)",22.2466646,82.0230032,2019-08-07,14:29:00,,known,bird,,,
+images\Centropus_sinensis\inat_263972377_474315139.jpg,image,Centropus sinensis,iNaturalist,263972377,cc-by-nc,"(c) Rohit Girotra, some rights reserved (CC BY-NC)",12.8608396,77.5991544,2025-03-05,10:58:00,,known,bird,,,
+images\Centropus_sinensis\inat_373933161_683426124.jpg,image,Centropus sinensis,iNaturalist,373933161,cc-by-nc,"(c) Ryan Braganza, some rights reserved (CC BY-NC)",23.523781,80.8310099,2023-02-20,06:48:00,,known,bird,,,
+images\Centropus_sinensis\inat_143705583_246501186.jpg,image,Centropus sinensis,iNaturalist,143705583,cc-by,"(c) Sunny Joseph, some rights reserved (CC BY)",10.1532261,76.3376786,2022-12-05,09:56:00,,known,bird,,,
+images\Centropus_sinensis\inat_104111157_174409617.jpg,image,Centropus sinensis,iNaturalist,104111157,cc-by-nc,"(c) Samrudh Nandagopal, some rights reserved (CC BY-NC)",13.0655842,80.1607768,2022-01-01,15:56:00,,known,bird,,,
+images\Centropus_sinensis\inat_105540612_177104571.jpg,image,Centropus sinensis,iNaturalist,105540612,cc-by-nc-sa,"(c) VarmaX, some rights reserved (CC BY-NC-SA)",12.9148206873,77.6638493066,2022-01-20,08:34:00,,known,bird,,,
+images\Centropus_sinensis\inat_13510796_19848984.jpg,image,Centropus sinensis,iNaturalist,13510796,cc-by-nc,"(c) Saurabh Agrawal, some rights reserved (CC BY-NC)",23.6647943664,81.0204519493,2018-05-21,09:26:00,,known,bird,,,
+images\Centropus_sinensis\inat_32149424_50398236.jpg,image,Centropus sinensis,iNaturalist,32149424,cc-by-nc,"(c) Uday Agashe, some rights reserved (CC BY-NC)",10.1039803,76.7004605,2018-12-15,,,known,bird,,,
+images\Centropus_sinensis\inat_98589397_164178709.jpg,image,Centropus sinensis,iNaturalist,98589397,cc-by,"(c) Devika M B, some rights reserved (CC BY)",10.2924703598,76.3927486538,2021-10-18,11:02:00,,known,bird,,,
+images\Centropus_sinensis\inat_68852892_111590223.jpg,image,Centropus sinensis,iNaturalist,68852892,cc-by-nc,"(c) Anil Kumar Verma, some rights reserved (CC BY-NC)",19.1419055,72.9646284,2021-01-31,09:16:00,,known,bird,,,
+images\Centropus_sinensis\inat_32825614_51513599.jpg,image,Centropus sinensis,iNaturalist,32825614,cc-by-nc,"(c) Onkar Kadam, some rights reserved (CC BY-NC)",19.0679969788,72.905128479,2019-09-15,14:00:37,,known,bird,,,
+images\Centropus_sinensis\inat_290358782_538170688.jpg,image,Centropus sinensis,iNaturalist,290358782,cc-by-nc,"(c) Neela Shikari, some rights reserved (CC BY-NC)",31.1193239632,75.4849171266,2025-05-21,16:33:55,,known,bird,,,
+images\Centropus_sinensis\inat_119991976_202900184.jpg,image,Centropus sinensis,iNaturalist,119991976,cc-by-nc,"(c) Karthik, some rights reserved (CC BY-NC)",13.0347148419,77.573033647,2022-04-19,12:40:00,,known,bird,,,
+images\Centropus_sinensis\inat_106421535_178770148.jpg,image,Centropus sinensis,iNaturalist,106421535,cc-by,"(c) Navaneeth Sini George, some rights reserved (CC BY)",8.8701544171,76.6015659666,2022-01-30,07:24:00,,known,bird,,,
+images\Centropus_sinensis\inat_72138554_117566203.jpg,image,Centropus sinensis,iNaturalist,72138554,cc-by-nc,"(c) Subramanian Sevgan, some rights reserved (CC BY-NC)",31.2973538,75.6199345,2016-06-23,01:30:00,,known,bird,,,
+images\Centropus_sinensis\inat_89171159_147226157.jpg,image,Centropus sinensis,iNaturalist,89171159,cc-by-nc,"(c) kishore T, some rights reserved (CC BY-NC)",16.3068910426,80.5125263467,2014-02-26,16:56:00,,known,bird,,,
+images\Centropus_sinensis\inat_70309698_114382182.jpg,image,Centropus sinensis,iNaturalist,70309698,cc-by-nc,"(c) Ashfaq Muhammed, some rights reserved (CC BY-NC)",10.6030746307,76.1683685756,2021-02-24,10:32:09,,known,bird,,,
+images\Centropus_sinensis\inat_364946792_666269080.jpg,image,Centropus sinensis,iNaturalist,364946792,cc-by,"(c) Sunny Joseph, some rights reserved (CC BY)",10.1532261,76.3376786,2026-05-24,12:38:00,,known,bird,,,
+images\Centropus_sinensis\inat_302131719_544485104.jpg,image,Centropus sinensis,iNaturalist,302131719,cc-by-nc,"(c) yeetyourking, some rights reserved (CC BY-NC)",10.7352638889,75.9724277778,2025-07-07,11:40:22,,known,bird,,,
+images\Centropus_sinensis\inat_12925132_18778538.jpg,image,Centropus sinensis,iNaturalist,12925132,cc-by-nc,"(c) siyak, some rights reserved (CC BY-NC)",9.593456924,76.4250179753,2018-05-28,06:30:00,,known,bird,,,
+images\Centropus_sinensis\inat_342848277_624408083.jpg,image,Centropus sinensis,iNaturalist,342848277,cc-by-nc,"(c) SGSHANKAR, some rights reserved (CC BY-NC)",26.6727782,93.5408186,2011-01-29,08:25:00,,known,bird,,,
+images\Ratufa_indica\inat_56801279_90543937.jpg,image,Ratufa indica,iNaturalist,56801279,cc-by-nc,"(c) Rajiv Thanawala, some rights reserved (CC BY-NC)",13.6287557,79.4191795,2019-06-23,10:44:00,,known,mammal,,,
+images\Ratufa_indica\inat_102975878_172247997.jpg,image,Ratufa indica,iNaturalist,102975878,cc-by-nc,"(c) Aaditya S Rajesh, some rights reserved (CC BY-NC)",12.048617,76.153208,2021-10-05,17:06:00,,known,mammal,,,
+images\Ratufa_indica\inat_218398748_386459745.jpg,image,Ratufa indica,iNaturalist,218398748,cc-by-nc,"(c) Dinesh Sharma, some rights reserved (CC BY-NC)",17.9209399669,73.742569197,2024-05-15,08:41:00,,known,mammal,,,
+images\Ratufa_indica\inat_106002104_177984229.jpg,image,Ratufa indica,iNaturalist,106002104,cc-by-nc,"(c) Saraansh Verma, some rights reserved (CC BY-NC)",22.5622235282,78.1496810541,2021-11-19,11:10:30,,known,mammal,,,
+images\Ratufa_indica\inat_66521951_107255276.jpg,image,Ratufa indica,iNaturalist,66521951,cc-by-nc,"(c) Joe Holt, some rights reserved (CC BY-NC)",13.6635156992,79.3764352915,2017-08-04,03:42:00,,known,mammal,,,
+images\Ratufa_indica\inat_365111440_666575582.jpg,image,Ratufa indica,iNaturalist,365111440,cc-by-nc,"(c) Dinesh Sharma, some rights reserved (CC BY-NC)",17.915363,73.7294559,2026-05-11,08:51:00,,known,mammal,,,
+images\Ratufa_indica\inat_13930417_20583565.jpg,image,Ratufa indica,iNaturalist,13930417,cc-by-nc,"(c) nagaadigak, some rights reserved (CC BY-NC)",14.890508781,74.3297396975,2018-02-22,09:47:00,,known,mammal,,,
+images\Ratufa_indica\inat_253420423_453751766.jpg,image,Ratufa indica,iNaturalist,253420423,cc-by-nc,"(c) Oscar Wainwright, some rights reserved (CC BY-NC)",10.129503,76.689277,2024-09-02,18:13:00,,known,mammal,,,
+images\Ratufa_indica\inat_112163231_189437366.jpg,image,Ratufa indica,iNaturalist,112163231,cc-by-nc,"(c) Karan Matalia, some rights reserved (CC BY-NC)",10.2218335931,77.4742439512,2022-04-16,11:30:00,,known,mammal,,,
+images\Ratufa_indica\inat_3649601_4221798.jpg,image,Ratufa indica,iNaturalist,3649601,cc-by,"(c) Ashwin Srinivasan, some rights reserved (CC BY)",13.6597904111,79.3944382667,2016-06-29,03:56:00,,known,mammal,,,
+images\Ratufa_indica\inat_113076269_191050477.jpg,image,Ratufa indica,iNaturalist,113076269,cc-by,"(c) Sunny Joseph, some rights reserved (CC BY)",10.2988192,76.4502445,2022-04-27,11:35:00,,known,mammal,,,
+images\Ratufa_indica\inat_145958866_250828794.jpg,image,Ratufa indica,iNaturalist,145958866,cc-by-nc,"(c) Subbu Ramanathan, some rights reserved (CC BY-NC)",15.3314599,74.3678807,2022-12-28,17:07:00,,known,mammal,,,
+images\Ratufa_indica\inat_258220618_463266514.jpg,image,Ratufa indica,iNaturalist,258220618,cc-by-nc,"(c) Elias Thomas, some rights reserved (CC BY-NC)",11.4188751,76.7113878,2024-05-05,12:13:00,,known,mammal,,,
+images\Ratufa_indica\inat_280209720_503247782.jpg,image,Ratufa indica,iNaturalist,280209720,cc-by-nc,"(c) JL Carretero-Hernández, some rights reserved (CC BY-NC)",11.5434762486,76.0264722806,2024-09-21,08:41:00,,known,mammal,,,
+images\Ratufa_indica\inat_30350704_47413512.jpg,image,Ratufa indica,iNaturalist,30350704,cc-by,"(c) Subhadra Devi, some rights reserved (CC BY)",10.0889333,77.0595248,2017-10-20,12:41:00,,known,mammal,,,
+images\Ratufa_indica\inat_4749151_5771242.jpg,image,Ratufa indica,iNaturalist,4749151,cc-by-nc,"(c) Daniel George, some rights reserved (CC BY-NC)",10.1187952375,77.0569915139,2016-12-09,12:30:24,,known,mammal,,,
+images\Ratufa_indica\inat_299557813_539677714.jpg,image,Ratufa indica,iNaturalist,299557813,cc-by-nc,"(c) Dhruva Punde, some rights reserved (CC BY-NC)",17.9176342072,73.6733002499,2025-07-20,07:50:00,,known,mammal,,,
+images\Ratufa_indica\inat_55504332_88385946.jpg,image,Ratufa indica,iNaturalist,55504332,cc-by-nc,"(c) Yuwaraj Gurjar, some rights reserved (CC BY-NC)",22.503331,78.4358508,2016-05-08,06:46:00,,known,mammal,,,
+images\Ratufa_indica\inat_66691653_107568644.jpg,image,Ratufa indica,iNaturalist,66691653,cc-by,"(c) Subhadra Devi, some rights reserved (CC BY)",15.291838,74.521216,2020-10-29,10:29:00,,known,mammal,,,
+images\Ratufa_indica\inat_144120687_247294913.jpg,image,Ratufa indica,iNaturalist,144120687,cc-by-nc,"(c) Irina Kalashnikova, some rights reserved (CC BY-NC)",10.1197557132,76.6845002398,2022-12-10,10:38:14,,known,mammal,,,
+images\Ratufa_indica\inat_159830372_276172397.jpg,image,Ratufa indica,iNaturalist,159830372,cc-by,"(c) Mittal Gala, some rights reserved (CC BY)",13.832833,74.8020067,2023-04-29,09:58:00,,known,mammal,,,
+images\Ratufa_indica\inat_192813877_338570356.jpg,image,Ratufa indica,iNaturalist,192813877,cc-by-nc,"(c) Puttaraju Kenchappa, some rights reserved (CC BY-NC)",14.8661377,74.4393729,2023-11-29,07:42:00,,known,mammal,,,
+images\Ratufa_indica\inat_286006127_514117362.jpg,image,Ratufa indica,iNaturalist,286006127,cc-by-nc,"(c) Karyampudi Meghana Sai, some rights reserved (CC BY-NC)",13.6966496,79.3364416,2025-05-30,13:01:39,,known,mammal,,,
+images\Ratufa_indica\inat_11205080_15885975.jpg,image,Ratufa indica,iNaturalist,11205080,cc-by-nc,"(c) Antonio Xeira, some rights reserved (CC BY-NC)",15.440112457,74.106388092,2017-12-13,10:02:00,,known,mammal,,,
+images\Ratufa_indica\inat_29645807_46275826.jpg,image,Ratufa indica,iNaturalist,29645807,cc-by-nc,"(c) Aparajita Datta, some rights reserved (CC BY-NC)",11.9025883498,77.1219298466,2015-08-22,,,known,mammal,,,
+images\Funambulus_tristriatus\inat_357091110_651247276.jpg,image,Funambulus tristriatus,iNaturalist,357091110,cc-by,"(c) sam-rajnikant, some rights reserved (CC BY)",12.2075460161,75.733273257,2026-01-03,08:57:00,,known,mammal,,,
+images\Funambulus_tristriatus\inat_193297079_339549426.jpg,image,Funambulus tristriatus,iNaturalist,193297079,cc-by-nc,"(c) debomastet335, some rights reserved (CC BY-NC)",10.0333456007,76.9859074429,2023-12-07,19:22:57,,known,mammal,,,
+images\Funambulus_tristriatus\inat_103536569_173309905.jpg,image,Funambulus tristriatus,iNaturalist,103536569,cc-by,"(c) Devika M B, some rights reserved (CC BY)",10.2924703598,76.3927486538,2021-11-25,11:06:00,,known,mammal,,,
+images\Funambulus_tristriatus\inat_105307482_176664139.jpg,image,Funambulus tristriatus,iNaturalist,105307482,cc-by-nc,"(c) Karthik, some rights reserved (CC BY-NC)",10.3269734,76.9553967,2021-04-01,17:31:00,,known,mammal,,,
+images\Funambulus_tristriatus\inat_130087765_221174004.jpg,image,Funambulus tristriatus,iNaturalist,130087765,cc-by-nc,"(c) Anil Kumar Verma, some rights reserved (CC BY-NC)",18.9886587,73.271179,2022-07-31,10:27:00,,known,mammal,,,
+images\Funambulus_tristriatus\inat_103521176_173278187.jpg,image,Funambulus tristriatus,iNaturalist,103521176,cc-by,"(c) Devika M B, some rights reserved (CC BY)",10.2924703598,76.3927486538,2021-11-02,11:55:00,,known,mammal,,,
+images\Funambulus_tristriatus\inat_142525279_244364046.jpg,image,Funambulus tristriatus,iNaturalist,142525279,cc-by,"(c) Afsar Nayakkan, some rights reserved (CC BY)",11.9446843155,75.3849381208,2022-10-29,10:44:20,,known,mammal,,,
+images\Funambulus_tristriatus\inat_314257830_567595970.jpg,image,Funambulus tristriatus,iNaturalist,314257830,cc-by,"(c) P Jeganathan, some rights reserved (CC BY)",10.3235908,76.951003,2010-04-22,09:55:00,,known,mammal,,,
+images\Funambulus_tristriatus\inat_150656432_259820311.jpg,image,Funambulus tristriatus,iNaturalist,150656432,cc-by-nc,"(c) Aniruddha Singhamahapatra, some rights reserved (CC BY-NC)",17.9268080319,73.6711005459,2023-03-09,09:08:00,,known,mammal,,,
+images\Funambulus_tristriatus\inat_203564336_359682331.jpg,image,Funambulus tristriatus,iNaturalist,203564336,cc-by-nc,"(c) dirtyicecream, some rights reserved (CC BY-NC)",15.5243417391,73.7772498825,2019-12-30,12:28:58,,known,mammal,,,
+images\Funambulus_tristriatus\inat_335033772_608557272.jpg,image,Funambulus tristriatus,iNaturalist,335033772,cc0,no rights reserved,18.5648061892,73.8240240411,2026-01-17,08:54:00,,known,mammal,,,
+images\Funambulus_tristriatus\inat_31280954_48944966.jpg,image,Funambulus tristriatus,iNaturalist,31280954,cc-by-nc,"(c) pkrishnan, some rights reserved (CC BY-NC)",9.0018483,76.8785819,2013-11-18,13:37:00,,known,mammal,,,
+images\Funambulus_tristriatus\inat_337767015_614096139.jpg,image,Funambulus tristriatus,iNaturalist,337767015,cc-by-nc,"(c) Fareed, some rights reserved (CC BY-NC)",10.1039801023,76.7004603893,2020-02-27,17:33:28,,known,mammal,,,
+images\Funambulus_tristriatus\inat_92918717_153921648.jpg,image,Funambulus tristriatus,iNaturalist,92918717,cc-by-nc,"(c) kishore T, some rights reserved (CC BY-NC)",10.0848759062,77.0442687444,2019-05-01,15:31:00,,known,mammal,,,
+images\Funambulus_tristriatus\inat_103713788_173645482.jpg,image,Funambulus tristriatus,iNaturalist,103713788,cc-by-nc,"(c) Muthery, some rights reserved (CC BY-NC)",10.5302981206,76.3473184034,2021-12-23,17:35:26,,known,mammal,,,
+images\Funambulus_tristriatus\inat_104280358_174697958.jpg,image,Funambulus tristriatus,iNaturalist,104280358,cc-by-nc,"(c) anilamanalil, some rights reserved (CC BY-NC)",9.0176117,76.9260936,2014-01-18,16:52:00,,known,mammal,,,
+images\Funambulus_tristriatus\inat_271642975_488723171.jpg,image,Funambulus tristriatus,iNaturalist,271642975,cc-by-nc,"(c) Shubhangi Krishnan, some rights reserved (CC BY-NC)",19.1758820277,72.9521192238,2021-07-03,11:35:08,,known,mammal,,,
+images\Funambulus_tristriatus\inat_203564368_359682296.jpg,image,Funambulus tristriatus,iNaturalist,203564368,cc-by-nc,"(c) dirtyicecream, some rights reserved (CC BY-NC)",15.5163652012,73.7728016091,2019-12-30,12:15:51,,known,mammal,,,
+images\Funambulus_tristriatus\inat_48515890_76985706.jpg,image,Funambulus tristriatus,iNaturalist,48515890,cc-by,"(c) Sunny Joseph, some rights reserved (CC BY)",9.9520550006,76.3113842906,2015-10-17,07:54:00,,known,mammal,,,
+images\Funambulus_tristriatus\inat_175354748_304739682.jpg,image,Funambulus tristriatus,iNaturalist,175354748,cc-by,"(c) Afsar Nayakkan, some rights reserved (CC BY)",11.9446843155,75.3849381208,2023-05-19,08:24:27,,known,mammal,,,
+images\Funambulus_tristriatus\inat_70807151_115178233.jpg,image,Funambulus tristriatus,iNaturalist,70807151,cc-by,"(c) T R Shankar Raman, some rights reserved (CC BY)",10.322558,76.8984489722,2021-03-08,08:47:09,,known,mammal,,,
+images\Funambulus_tristriatus\inat_79642656_130465343.jpg,image,Funambulus tristriatus,iNaturalist,79642656,cc-by,"(c) Renjith Jacob Mathews, some rights reserved (CC BY)",10.03419078,76.6201402992,2021-05-08,14:36:54,,known,mammal,,,
+images\Funambulus_tristriatus\inat_35618556_56182310.jpg,image,Funambulus tristriatus,iNaturalist,35618556,cc-by,"(c) Jewel Johnson, some rights reserved (CC BY)",8.6822594293,77.136529237,2019-11-12,15:52:20,,known,mammal,,,
+images\Pseudophilautus_wynaadensis\inat_104256434_174671065.jpg,image,Pseudophilautus wynaadensis,iNaturalist,104256434,cc-by-nc,"(c) Hejil Ben George, some rights reserved (CC BY-NC)",11.6696555278,76.0616512222,2022-01-03,10:39:00,,known,amphibian,,,
+images\Pseudophilautus_wynaadensis\inat_96455677_160248665.jpg,image,Pseudophilautus wynaadensis,iNaturalist,96455677,cc-by-nc,"(c) rushigal, some rights reserved (CC BY-NC)",11.3695018246,75.8417250216,2021-09-28,07:01:21,,known,amphibian,,,
+images\Pseudophilautus_wynaadensis\inat_106859643_179597670.jpg,image,Pseudophilautus wynaadensis,iNaturalist,106859643,cc-by-nc,"(c) Karthik, some rights reserved (CC BY-NC)",11.8356339,75.8563004,2017-05-12,21:58:00,,known,amphibian,,,
+images\Pseudophilautus_wynaadensis\inat_86559186_142614765.jpg,image,Pseudophilautus wynaadensis,iNaturalist,86559186,cc-by,"(c) Ansil B.R., some rights reserved (CC BY)",11.6881149,76.2560562,2013-06-29,20:34:00,,known,amphibian,,,
+images\Pseudophilautus_wynaadensis\inat_164013325_283737160.jpg,image,Pseudophilautus wynaadensis,iNaturalist,164013325,cc0,no rights reserved,9.3217304308,76.8088108791,2023-05-27,21:24:00,,known,amphibian,,,
+images\Pseudophilautus_wynaadensis\inat_107409146_180643930.jpg,image,Pseudophilautus wynaadensis,iNaturalist,107409146,cc-by-nc,"(c) Hejil Ben George, some rights reserved (CC BY-NC)",11.703206,76.0833999,2022-02-25,17:21:00,,known,amphibian,,,
+images\Pseudophilautus_wynaadensis\inat_160757032_277814380.jpg,image,Pseudophilautus wynaadensis,iNaturalist,160757032,cc-by-nc,"(c) melitopinto, some rights reserved (CC BY-NC)",13.4929833778,75.394054614,2023-05-09,09:20:32,,known,amphibian,,,
+images\Pseudophilautus_wynaadensis\inat_43031393_68326796.jpg,image,Pseudophilautus wynaadensis,iNaturalist,43031393,cc-by,"(c) Christopher, some rights reserved (CC BY)",9.5976624543,76.5110899706,2019-09-07,,,known,amphibian,,,
+images\Pseudophilautus_wynaadensis\inat_66473886_107264665.jpg,image,Pseudophilautus wynaadensis,iNaturalist,66473886,cc0,no rights reserved,12.91821476,75.6731733307,2020-12-06,23:33:20,,known,amphibian,,,
+images\Pseudophilautus_wynaadensis\inat_215924877_381813504.jpg,image,Pseudophilautus wynaadensis,iNaturalist,215924877,cc-by,"(c) R K, some rights reserved (CC BY)",10.5293883417,76.3482149318,2024-05-15,20:28:10,,known,amphibian,,,
+images\Pseudophilautus_wynaadensis\inat_137753232_235326137.jpg,image,Pseudophilautus wynaadensis,iNaturalist,137753232,cc-by-nc,"(c) rushigal, some rights reserved (CC BY-NC)",11.3729139722,75.8423196944,2022-10-06,20:02:56,,known,amphibian,,,
+images\Pseudophilautus_wynaadensis\inat_15726244_23479534.jpg,image,Pseudophilautus wynaadensis,iNaturalist,15726244,cc-by-nc-sa,"(c) harshithjv, some rights reserved (CC BY-NC-SA)",12.9114039943,74.8150724224,2018-07-31,19:07:00,,known,amphibian,,,
+images\Pseudophilautus_wynaadensis\inat_167347760_289890235.jpg,image,Pseudophilautus wynaadensis,iNaturalist,167347760,cc-by-nc,"(c) druva_murali, some rights reserved (CC BY-NC)",13.4404157,75.0844757,2022-09-30,11:34:00,,known,amphibian,,,
+images\Pseudophilautus_wynaadensis\inat_155150982_268154447.jpg,image,Pseudophilautus wynaadensis,iNaturalist,155150982,cc-by-nc,"(c) binduthelakkad, some rights reserved (CC BY-NC)",10.5332927997,76.3433286,2023-04-16,19:53:45,,known,amphibian,,,
+images\Pseudophilautus_wynaadensis\inat_307995052_555613207.jpg,image,Pseudophilautus wynaadensis,iNaturalist,307995052,cc-by-nc,"(c) aninaturalist, some rights reserved (CC BY-NC)",11.5188166667,76.0447471667,2025-08-16,19:10:19,,known,amphibian,,,
+images\Pseudophilautus_wynaadensis\inat_413785045_761624516.jpg,image,Pseudophilautus wynaadensis,iNaturalist,413785045,cc-by-nc,"(c) Devapriya, some rights reserved (CC BY-NC)",10.2991965634,76.2353603169,2026-11-08,23:01:04,,known,amphibian,,,
+images\Pseudophilautus_wynaadensis\inat_275668844_495277852.jpg,image,Pseudophilautus wynaadensis,iNaturalist,275668844,cc-by-nc,"(c) nishadeshaal, some rights reserved (CC BY-NC)",11.9138511,75.3390066997,2025-03-28,,,known,amphibian,,,
+images\Pseudophilautus_wynaadensis\inat_167347756_289890161.jpg,image,Pseudophilautus wynaadensis,iNaturalist,167347756,cc-by-nc,"(c) druva_murali, some rights reserved (CC BY-NC)",13.122734074,74.9926399019,2022-09-30,19:04:00,,known,amphibian,,,
+images\Pseudophilautus_wynaadensis\inat_167347755_289890125.jpg,image,Pseudophilautus wynaadensis,iNaturalist,167347755,cc-by-nc,"(c) druva_murali, some rights reserved (CC BY-NC)",13.122734074,74.9926399019,2022-09-30,19:14:00,,known,amphibian,,,
+images\Pseudophilautus_wynaadensis\inat_149832628_258249640.jpg,image,Pseudophilautus wynaadensis,iNaturalist,149832628,cc-by-sa,"(c) premchand, some rights reserved (CC BY-SA)",10.098478,76.331843,2023-02-27,16:01:44,,known,amphibian,,,
+images\Pseudophilautus_wynaadensis\inat_145272345_249517972.jpg,image,Pseudophilautus wynaadensis,iNaturalist,145272345,cc-by-nc,"(c) Paul Antony Mangaly, some rights reserved (CC BY-NC)",10.0152959722,76.3597793333,2022-12-28,20:27:26,,known,amphibian,,,
+images\Pseudophilautus_wynaadensis\inat_56003409_89213802.jpg,image,Pseudophilautus wynaadensis,iNaturalist,56003409,cc-by-nc,"(c) Vishnu T, some rights reserved (CC BY-NC)",11.8267977238,75.5508716421,2020-08-09,16:56:00,,known,amphibian,,,
+images\Pseudophilautus_wynaadensis\inat_48619053_77154804.jpg,image,Pseudophilautus wynaadensis,iNaturalist,48619053,cc-by,"(c) renjus box, some rights reserved (CC BY)",9.7905122559,76.3046025485,2019-06-03,20:50:40,,known,amphibian,,,
+images\Pseudophilautus_wynaadensis\inat_29302011_45721815.jpg,image,Pseudophilautus wynaadensis,iNaturalist,29302011,cc-by,"(c) Ashwin Viswanathan, some rights reserved (CC BY)",12.929087083,75.6574988183,2016-03-06,,,known,amphibian,,,
+images\Indopurana_cheeveeda\inat_213213279_376796542.jpg,image,Indopurana cheeveeda,iNaturalist,213213279,cc-by,"(c) Pranav Chandra Bose, some rights reserved (CC BY)",8.5609722222,76.9986027778,2024-05-03,21:18:16,,known,insect,,,
+images\Indopurana_cheeveeda\inat_238389695_424407522.jpg,image,Indopurana cheeveeda,iNaturalist,238389695,cc-by-nc,"(c) Joseph Thomas, some rights reserved (CC BY-NC)",10.0115358,76.5674264,2024-08-28,15:35:31,,known,insect,,,
+images\Indopurana_cheeveeda\inat_131308688_223436694.jpg,image,Indopurana cheeveeda,iNaturalist,131308688,cc-by-nc-sa,"(c) harshithjv, some rights reserved (CC BY-NC-SA)",12.9012912838,74.9856806899,2022-08-18,08:46:00,,known,insect,,,
+images\Indopurana_cheeveeda\inat_396863169_727822670.jpg,image,Indopurana cheeveeda,iNaturalist,396863169,cc-by-nc,"(c) Nayan Juliya Saji, some rights reserved (CC BY-NC)",10.1368362,76.4305852,2026-09-02,13:22:00,,known,insect,,,
+images\Indopurana_cheeveeda\inat_396852190_727800030.jpg,image,Indopurana cheeveeda,iNaturalist,396852190,cc-by-nc,"(c) Nayan Juliya Saji, some rights reserved (CC BY-NC)",10.1368362,76.4305852,2026-09-02,11:38:00,,known,insect,,,
+images\Indopurana_cheeveeda\inat_238368489_424366530.jpg,image,Indopurana cheeveeda,iNaturalist,238368489,cc-by-nc,"(c) Aswin, some rights reserved (CC BY-NC)",10.2257373491,76.4131619204,2024-06-14,15:17:00,,known,insect,,,
+images\Indopurana_cheeveeda\inat_243396281_434004316.jpg,image,Indopurana cheeveeda,iNaturalist,243396281,cc-by,"(c) Alen Alex Pathisseril, some rights reserved (CC BY)",10.1265687419,76.3307369873,2024-09-11,13:51:20,,known,insect,,,
+images\Indopurana_cheeveeda\inat_126433386_214523280.jpg,image,Indopurana cheeveeda,iNaturalist,126433386,cc-by-nc,"(c) Rohan Chakravarty, some rights reserved (CC BY-NC)",12.0765831,76.1133505,2022-07-12,10:28:00,,known,insect,,,
+images\Indopurana_cheeveeda\inat_384192168_704041255.jpg,image,Indopurana cheeveeda,iNaturalist,384192168,cc-by-nc,"(c) Vinaya Vijayan, some rights reserved (CC BY-NC)",9.9765581997,76.5942823,2026-06-25,08:43:41,,known,insect,,,
+images\Indopurana_cheeveeda\inat_373267256_682148119.jpg,image,Indopurana cheeveeda,iNaturalist,373267256,cc-by-nc,"(c) Gokuldeepak MC, some rights reserved (CC BY-NC)",11.5062458353,75.976918079,2026-06-19,15:46:01,,known,insect,,,
+images\Indopurana_cheeveeda\inat_130914292_222706658.jpg,image,Indopurana cheeveeda,iNaturalist,130914292,cc-by-nc,"(c) Jayant M Deshpande, some rights reserved (CC BY-NC)",14.8035102938,74.1293178099,2022-08-10,14:35:00,,known,insect,,,
+images\Indopurana_cheeveeda\inat_230585636_409409615.jpg,image,Indopurana cheeveeda,iNaturalist,230585636,cc-by,"(c) Ashwin A, some rights reserved (CC BY)",11.2927806015,76.3408857957,2024-07-06,14:35:00,,known,insect,,,
+images\Indopurana_cheeveeda\inat_285388748_512967907.jpg,image,Indopurana cheeveeda,iNaturalist,285388748,cc-by,"(c) renjus box, some rights reserved (CC BY)",9.5668849722,76.8437449722,2025-05-16,08:46:43,,known,insect,,,
+images\Indopurana_cheeveeda\inat_304923032_549740911.jpg,image,Indopurana cheeveeda,iNaturalist,304923032,cc-by-nc,"(c) ABHINAV JEEVAN K, some rights reserved (CC BY-NC)",12.1467815415,75.4090669379,2025-08-09,10:46:09,,known,insect,,,
+images\Indopurana_cheeveeda\inat_237899133_423456078.jpg,image,Indopurana cheeveeda,iNaturalist,237899133,cc-by-nc,"(c) Sachin, some rights reserved (CC BY-NC)",11.6176490419,75.812225081,2024-08-25,22:59:29,,known,insect,,,
+images\Indopurana_cheeveeda\inat_85745039_141133254.jpg,image,Indopurana cheeveeda,iNaturalist,85745039,cc-by,"(c) OnePlanet, some rights reserved (CC BY)",12.2841660919,75.1602206379,2021-07-05,15:09:32,,known,insect,,,
+images\Indopurana_cheeveeda\inat_47734456_75719956.jpg,image,Indopurana cheeveeda,iNaturalist,47734456,cc-by,"(c) Christopher, some rights reserved (CC BY)",9.5976624543,76.5110899706,2020-05-19,12:35:00,,known,insect,,,
+images\Indopurana_cheeveeda\inat_55783631_88849879.jpg,image,Indopurana cheeveeda,iNaturalist,55783631,cc-by-nc,"(c) Jayant M Deshpande, some rights reserved (CC BY-NC)",10.1039803,76.7004605,2019-08-18,11:37:00,,known,insect,,,
+images\Indopurana_cheeveeda\inat_403458733_740783355.jpg,image,Indopurana cheeveeda,iNaturalist,403458733,cc-by-nc,"(c) Keerthana K P, some rights reserved (CC BY-NC)",11.185375,75.8047033333,2026-09-26,09:47:07,,known,insect,,,
+images\Indopurana_cheeveeda\inat_402137970_738196930.jpg,image,Indopurana cheeveeda,iNaturalist,402137970,cc-by-nc,"(c) seed, some rights reserved (CC BY-NC)",11.6203289368,75.6724800167,2026-09-21,15:00:07,,known,insect,,,
+images\Indopurana_cheeveeda\inat_377686517_690693133.jpg,image,Indopurana cheeveeda,iNaturalist,377686517,cc-by-nc,"(c) Rakesh Dhareshwar, some rights reserved (CC BY-NC)",15.4253909227,74.1999287852,2026-07-02,11:06:00,,known,insect,,,
+images\Indopurana_cheeveeda\inat_238020401_423690320.jpg,image,Indopurana cheeveeda,iNaturalist,238020401,cc-by-nc,"(c) Kiron Vijay, some rights reserved (CC BY-NC)",10.1640673344,76.320241425,2024-08-25,12:49:00,,known,insect,,,
+images\Indopurana_cheeveeda\inat_46298135_73427352.jpg,image,Indopurana cheeveeda,iNaturalist,46298135,cc-by,"(c) renjus box, some rights reserved (CC BY)",10.4470059944,76.815691106,2019-08-01,17:49:41,,known,insect,,,
+images\Indopurana_cheeveeda\inat_285259339_512733742.jpg,image,Indopurana cheeveeda,iNaturalist,285259339,cc-by,"(c) renjus box, some rights reserved (CC BY)",9.523419,76.893894,2025-05-16,12:34:46,,known,insect,,,
+images\Indopurana_cheeveeda\inat_78321027_128162959.jpg,image,Indopurana cheeveeda,iNaturalist,78321027,cc-by,"(c) girishkumar, some rights reserved (CC BY)",9.6681919722,76.3218949722,2021-05-11,11:15:32,,known,insect,,,
+images\Strix_ocellata\inat_5633668_6968926.jpg,image,Strix ocellata,iNaturalist,5633668,cc-by-nc-sa,"(c) c michael hogan, some rights reserved (CC BY-NC-SA)",22.4531776177,78.2075656549,2017-03-15,08:41:00,,unknown,bird,,,
+images\Strix_ocellata\inat_142896568_245057316.jpg,image,Strix ocellata,iNaturalist,142896568,cc-by-nc,"(c) Ritu, some rights reserved (CC BY-NC)",12.6756166667,77.7704866667,2022-11-26,10:23:56,,unknown,bird,,,
+images\Strix_ocellata\inat_171143136_296943139.jpg,image,Strix ocellata,iNaturalist,171143136,cc-by-nc,"(c) Sourav Halder, some rights reserved (CC BY-NC)",23.1158273438,86.0813943906,2023-07-01,15:43:00,,unknown,bird,,,
+images\Strix_ocellata\inat_290391680_522395363.jpg,image,Strix ocellata,iNaturalist,290391680,cc-by-nc,"(c) Parag Tank, some rights reserved (CC BY-NC)",21.5177011153,70.507235016,2025-06-15,00:22:47,,unknown,bird,,,
+images\Strix_ocellata\inat_391802752_717955210.jpg,image,Strix ocellata,iNaturalist,391802752,cc-by-nc,"(c) Manu Thimmegowda, some rights reserved (CC BY-NC)",18.298946266,74.7542572394,2026-08-16,06:41:23,,unknown,bird,,,
+images\Strix_ocellata\inat_318245290_575148128.jpg,image,Strix ocellata,iNaturalist,318245290,cc-by-nc,"(c) Devaraju.NK, some rights reserved (CC BY-NC)",10.4510288037,76.3698888679,2019-12-02,00:00:00,,unknown,bird,,,
+images\Strix_ocellata\inat_16383761_24638774.jpg,image,Strix ocellata,iNaturalist,16383761,cc-by-nc,"(c) jageshwerverma, some rights reserved (CC BY-NC)",21.3023026251,81.7218929529,2018-02-14,14:22:00,,unknown,bird,,,
+images\Strix_ocellata\inat_400385304_734725475.jpg,image,Strix ocellata,iNaturalist,400385304,cc-by-nc,"(c) PVidwansa, some rights reserved (CC BY-NC)",18.4618127006,73.7420601176,2026-09-10,17:23:00,,unknown,bird,,,
+images\Strix_ocellata\inat_331418794_601222834.jpg,image,Strix ocellata,iNaturalist,331418794,cc-by-nc,"(c) Mudit Naugain, some rights reserved (CC BY-NC)",21.2050109735,70.5737954378,2025-03-10,,,unknown,bird,,,
+images\Strix_ocellata\inat_401505587_736943476.jpg,image,Strix ocellata,iNaturalist,401505587,cc-by-nc,"(c) shubhankarp, some rights reserved (CC BY-NC)",18.462428405,73.811065158,2026-09-19,09:42:00,,unknown,bird,,,
+images\Strix_ocellata\inat_327227200_592790402.jpg,image,Strix ocellata,iNaturalist,327227200,cc-by-nc,"(c) fjwlhk, some rights reserved (CC BY-NC)",20.1830366546,79.403451271,2025-10-20,19:00:00,,unknown,bird,,,
+images\Strix_ocellata\inat_246289603_439652151.jpg,image,Strix ocellata,iNaturalist,246289603,cc-by-nc,"(c) Sourav Halder, some rights reserved (CC BY-NC)",23.3322026,86.3616405,2023-07-01,16:11:00,,unknown,bird,,,
+images\Strix_ocellata\inat_242616506_432534191.jpg,image,Strix ocellata,iNaturalist,242616506,cc-by-nc,"(c) David Bishop, some rights reserved (CC BY-NC)",25.1463406089,73.5788360183,2008-01-07,13:37:00,,unknown,bird,,,
+images\Strix_ocellata\inat_385972356_706655559.jpg,image,Strix ocellata,iNaturalist,385972356,cc-by-nc,"(c) Akshay Bhandari, some rights reserved (CC BY-NC)",18.1556841002,74.7635087616,2026-07-10,20:33:00,,unknown,bird,,,
+images\Strix_ocellata\inat_417462942_768989967.jpg,image,Strix ocellata,iNaturalist,417462942,cc-by-nc,"(c) Praveen Ramamurthy, some rights reserved (CC BY-NC)",13.0170362,77.5659261,2023-11-30,20:08:00,,unknown,bird,,,
+images\Strix_ocellata\inat_352939092_644043536.jpg,image,Strix ocellata,iNaturalist,352939092,cc-by-nc,"(c) NARENDRA VERMA, some rights reserved (CC BY-NC)",21.6489500296,82.3210924119,2026-04-24,18:05:48,,unknown,bird,,,
+images\Strix_ocellata\inat_321047778_580561458.jpg,image,Strix ocellata,iNaturalist,321047778,cc-by-nc-sa,"(c) Raju Kasambe, some rights reserved (CC BY-NC-SA)",21.4060416,77.1485163,2003-06-01,,,unknown,bird,,,
+images\Strix_ocellata\inat_271966828_489260143.jpg,image,Strix ocellata,iNaturalist,271966828,cc-by-nc,"(c) Sharma BC, some rights reserved (CC BY-NC)",11.664325,78.1460142,2025-04-13,19:35:00,,unknown,bird,,,
+images\Strix_ocellata\inat_417287683_768615227.jpg,image,Strix ocellata,iNaturalist,417287683,cc-by-nc,"(c) Ankur Mishra, some rights reserved (CC BY-NC)",22.1260450736,82.1395118512,2026-11-23,17:36:00,,unknown,bird,,,
+images\Strix_ocellata\inat_245187590_438856145.jpg,image,Strix ocellata,iNaturalist,245187590,cc-by-nc,"(c) Faslu Rahman, some rights reserved (CC BY-NC)",10.8877713397,76.0732187703,2024-09-22,08:10:10,,unknown,bird,,,
+images\Muntiacus_vaginalis\inat_68120735_110225991.jpg,image,Muntiacus vaginalis,iNaturalist,68120735,cc-by-nc,"(c) rosshall, some rights reserved (CC BY-NC)",29.5582703541,78.8416020999,2012-02-15,23:18:00,,unknown,mammal,,,
+images\Muntiacus_vaginalis\inat_413909708_761877506.jpg,image,Muntiacus vaginalis,iNaturalist,413909708,cc-by-nc,"(c) Dhyey Shah, some rights reserved (CC BY-NC)",30.4611398721,79.2305435613,2026-11-08,14:02:33,,unknown,mammal,,,
+images\Muntiacus_vaginalis\inat_359493777_655908613.jpg,image,Muntiacus vaginalis,iNaturalist,359493777,cc-by-nc,"(c) GURSEWAK SINGH, some rights reserved (CC BY-NC)",32.1895367137,76.4458627626,2026-05-07,11:04:00,,unknown,mammal,,,
+images\Muntiacus_vaginalis\inat_342710958_624135087.jpg,image,Muntiacus vaginalis,iNaturalist,342710958,cc-by-nc,"(c) My World of Bird Photography, some rights reserved (CC BY-NC)",29.5521551,78.8832107,2016-01-05,15:45:00,,unknown,mammal,,,
+images\Muntiacus_vaginalis\inat_127327396_216156237.jpg,image,Muntiacus vaginalis,iNaturalist,127327396,cc-by-nc,"(c) Sourav Halder, some rights reserved (CC BY-NC)",27.4454717,96.5358093,2022-04-22,11:30:00,,unknown,mammal,,,
+images\Muntiacus_vaginalis\inat_233120873_414258824.jpg,image,Muntiacus vaginalis,iNaturalist,233120873,cc-by,"(c) Maya Lodhiyal, some rights reserved (CC BY)",29.6787629727,79.5507684723,2024-07-20,18:27:37,,unknown,mammal,,,
+images\Muntiacus_vaginalis\inat_282085261_506773791.jpg,image,Muntiacus vaginalis,iNaturalist,282085261,cc-by-nc,"(c) Jim Panwar, some rights reserved (CC BY-NC)",32.2733352,75.6522066,2022-08-14,06:52:00,,unknown,mammal,,,
+images\Muntiacus_vaginalis\inat_342710827_624134845.jpg,image,Muntiacus vaginalis,iNaturalist,342710827,cc-by-nc,"(c) My World of Bird Photography, some rights reserved (CC BY-NC)",29.5521551,78.8832107,2016-01-02,09:45:00,,unknown,mammal,,,
+images\Muntiacus_vaginalis\inat_260564614_467959565.jpg,image,Muntiacus vaginalis,iNaturalist,260564614,cc-by-nc,"(c) R. N. V. KRISHNA DEEPAK, some rights reserved (CC BY-NC)",29.564318186,78.7723959603,2015-02-28,12:56:46,,unknown,mammal,,,
+images\Muntiacus_vaginalis\inat_265458187_476820417.jpg,image,Muntiacus vaginalis,iNaturalist,265458187,cc-by-nc,"(c) Ruperl, some rights reserved (CC BY-NC)",23.701353156,81.0553529031,2025-02-25,12:21:00,,unknown,mammal,,,
+images\Muntiacus_vaginalis\inat_135787263_231650109.jpg,image,Muntiacus vaginalis,iNaturalist,135787263,cc-by,"(c) Ramesh Shenai, some rights reserved (CC BY)",22.1457849,80.6608852,2022-05-19,15:57:00,,unknown,mammal,,,
+images\Muntiacus_vaginalis\inat_50451479_80107380.jpg,image,Muntiacus vaginalis,iNaturalist,50451479,cc-by-nc,"(c) Aditya Gadkari, some rights reserved (CC BY-NC)",22.3043111929,80.6269669533,2019-03-08,17:08:39,,unknown,mammal,,,
+images\Muntiacus_vaginalis\inat_39108709_62181750.jpg,image,Muntiacus vaginalis,iNaturalist,39108709,cc-by-nc,"(c) M. A. Naturalist, some rights reserved (CC BY-NC)",29.45,79.05,2010-11-15,,,unknown,mammal,,,
+images\Muntiacus_vaginalis\inat_215260503_380557934.jpg,image,Muntiacus vaginalis,iNaturalist,215260503,cc-by-nc,"(c) Zsombor Károlyi, some rights reserved (CC BY-NC)",26.6493378626,93.3504025568,2024-04-12,09:39:00,,unknown,mammal,,,
+images\Muntiacus_vaginalis\inat_268000437_481682121.jpg,image,Muntiacus vaginalis,iNaturalist,268000437,cc-by-nc,"(c) dannymaximus, some rights reserved (CC BY-NC)",29.6572854827,78.8569531061,2025-03-29,07:40:45,,unknown,mammal,,,
+images\Muntiacus_vaginalis\inat_250018803_447047497.jpg,image,Muntiacus vaginalis,iNaturalist,250018803,cc-by-nc,"(c) Andy Pittway, some rights reserved (CC BY-NC)",10.0852872308,77.060600269,2020-02-25,20:29:00,,unknown,mammal,,,
+images\Muntiacus_vaginalis\inat_300433672_541252652.jpg,image,Muntiacus vaginalis,iNaturalist,300433672,cc-by,"(c) Ashwin, some rights reserved (CC BY)",11.4684268258,76.4041235946,2025-06-29,16:23:00,,unknown,mammal,,,
+images\Muntiacus_vaginalis\inat_175248864_304540938.jpg,image,Muntiacus vaginalis,iNaturalist,175248864,cc-by-nc,"(c) Zsombor Károlyi, some rights reserved (CC BY-NC)",29.5850618748,78.856337457,2018-02-16,08:15:00,,unknown,mammal,,,
+images\Muntiacus_vaginalis\inat_101987025_170398501.jpg,image,Muntiacus vaginalis,iNaturalist,101987025,cc-by-nc,"(c) pgkaestner, some rights reserved (CC BY-NC)",22.3345132,80.611513,2009-03-07,17:24:00,,unknown,mammal,,,
+images\Muntiacus_vaginalis\inat_151386124_261198686.jpg,image,Muntiacus vaginalis,iNaturalist,151386124,cc-by-nc,"(c) Gabi Rusu, some rights reserved (CC BY-NC)",23.6969131042,81.0394517819,2020-02-03,12:12:00,,unknown,mammal,,,
+images\Muntiacus_vaginalis\inat_261473397_469754929.jpg,image,Muntiacus vaginalis,iNaturalist,261473397,cc-by-nc,"(c) Vaibhav Dwivedi, some rights reserved (CC BY-NC)",29.58553,78.8617866667,2025-02-10,16:26:00,,unknown,mammal,,,
+images\Ocyceros_griseus\inat_56497492_90041570.jpg,image,Ocyceros griseus,iNaturalist,56497492,cc-by-nc,"(c) Uday Agashe, some rights reserved (CC BY-NC)",15.2361191,74.6172819,2019-03-09,17:48:00,,unknown,bird,,,
+images\Ocyceros_griseus\inat_253852200_454613834.jpg,image,Ocyceros griseus,iNaturalist,253852200,cc-by-nc,"(c) Pravin Kawale, some rights reserved (CC BY-NC)",15.7898851,73.9586651,2024-11-26,08:40:00,,unknown,bird,,,
+images\Ocyceros_griseus\inat_103520455_173830105.jpg,image,Ocyceros griseus,iNaturalist,103520455,cc-by,"(c) Devika M B, some rights reserved (CC BY)",10.2924703598,76.3927486538,2021-12-23,08:57:00,,unknown,bird,,,
+images\Ocyceros_griseus\inat_236648467_421038976.jpg,image,Ocyceros griseus,iNaturalist,236648467,cc-by-nc,"(c) sarath6725, some rights reserved (CC BY-NC)",9.393854463,76.8497736924,2024-08-19,07:55:00,,unknown,bird,,,
+images\Ocyceros_griseus\inat_382315966_699631674.jpg,image,Ocyceros griseus,iNaturalist,382315966,cc-by-nc,"(c) Anirudh Singh, some rights reserved (CC BY-NC)",10.1298125,76.6870625,2024-01-13,15:50:00,,unknown,bird,,,
+images\Ocyceros_griseus\inat_341095686_620863532.jpg,image,Ocyceros griseus,iNaturalist,341095686,cc-by-nc,"(c) Vinay Herle G, some rights reserved (CC BY-NC)",13.7073375,75.2252986,2026-02-22,16:30:00,,unknown,bird,,,
+images\Ocyceros_griseus\inat_186361591_325665564.jpg,image,Ocyceros griseus,iNaturalist,186361591,cc-by-nc,"(c) 360pixual, some rights reserved (CC BY-NC)",12.4244205,75.7381856,2023-09-30,15:48:00,,unknown,bird,,,
+images\Ocyceros_griseus\inat_74491562_121753576.jpg,image,Ocyceros griseus,iNaturalist,74491562,cc-by,"(c) Chayant Gonsalves, some rights reserved (CC BY)",13.5502086812,75.0159004808,2021-04-04,14:49:45,,unknown,bird,,,
+images\Ocyceros_griseus\inat_303442858_546925576.jpg,image,Ocyceros griseus,iNaturalist,303442858,cc-by-nc,"(c) Roshan Shetty, some rights reserved (CC BY-NC)",13.6538464707,74.9337263811,2016-06-18,14:37:00,,unknown,bird,,,
+images\Ocyceros_griseus\inat_38019767_60363894.jpg,image,Ocyceros griseus,iNaturalist,38019767,cc-by,"(c) C L Dheeraj, some rights reserved (CC BY)",8.6757556418,77.1332301199,2020-01-25,17:14:03,,unknown,bird,,,
+images\Ocyceros_griseus\inat_63410940_101759489.jpg,image,Ocyceros griseus,iNaturalist,63410940,cc-by-nc,"(c) Balakrishnan Peroth, some rights reserved (CC BY-NC)",11.0586578,76.5401527,2004-10-15,13:02:00,,unknown,bird,,,
+images\Ocyceros_griseus\inat_34340290_54032379.jpg,image,Ocyceros griseus,iNaturalist,34340290,cc-by,"(c) C L Dheeraj, some rights reserved (CC BY)",8.6791167581,77.1351354942,2019-10-14,06:22:41,,unknown,bird,,,
+images\Ocyceros_griseus\inat_331756549_601909858.jpg,image,Ocyceros griseus,iNaturalist,331756549,cc-by-nc,"(c) 🪲, some rights reserved (CC BY-NC)",12.8847140453,75.7763692958,2025-12-22,12:26:10,,unknown,bird,,,
+images\Ocyceros_griseus\inat_383571266_702053928.jpg,image,Ocyceros griseus,iNaturalist,383571266,cc-by-nc,"(c) Arjun, some rights reserved (CC BY-NC)",12.4138861111,75.737425,2026-07-21,14:30:26,,unknown,bird,,,
+images\Ocyceros_griseus\inat_56497445_90041228.jpg,image,Ocyceros griseus,iNaturalist,56497445,cc-by-nc,"(c) Uday Agashe, some rights reserved (CC BY-NC)",15.2361191,74.6172819,2019-03-08,12:49:00,,unknown,bird,,,
+images\Ocyceros_griseus\inat_218617807_386869578.jpg,image,Ocyceros griseus,iNaturalist,218617807,cc-by-nc,"(c) Rujuta Vinod, some rights reserved (CC BY-NC)",15.2361191,74.6172819,2020-12-19,16:03:00,,unknown,bird,,,
+images\Ocyceros_griseus\inat_148016712_254810354.jpg,image,Ocyceros griseus,iNaturalist,148016712,cc-by,"(c) Ahirbudhnyan M, some rights reserved (CC BY)",11.5392909,76.0202089,2020-12-22,15:24:00,,unknown,bird,,,
+images\Ocyceros_griseus\inat_339539588_617695401.jpg,image,Ocyceros griseus,iNaturalist,339539588,cc-by-nc,"(c) Steven Joy, some rights reserved (CC BY-NC)",12.950797552,75.7819724455,2026-02-19,08:21:05,,unknown,bird,,,
+images\Ocyceros_griseus\inat_28863488_45010479.jpg,image,Ocyceros griseus,iNaturalist,28863488,cc-by-nc,"(c) Rohit Girotra, some rights reserved (CC BY-NC)",13.5026635,75.0903154,2011-06-24,11:16:00,,unknown,bird,,,
+images\Ocyceros_griseus\inat_103680716_173583560.jpg,image,Ocyceros griseus,iNaturalist,103680716,cc-by-nc,"(c) Subbu Ramanathan, some rights reserved (CC BY-NC)",12.8741482,75.7644532,2021-12-23,13:08:00,,unknown,bird,,,
+images\Ocyceros_griseus\inat_103198872_172665008.jpg,image,Ocyceros griseus,iNaturalist,103198872,cc-by-nc,"(c) Nanditha Ram Satagopan, some rights reserved (CC BY-NC)",14.0390992,74.9208772,2021-09-11,08:39:00,,unknown,bird,,,
+images\_empty\inat_103671774_173567037.jpg,image,,iNaturalist,103671774,cc-by-sa,"(c) Divya Mudappa, some rights reserved (CC BY-SA)",11.5767644793,76.6448407449,2009-03-13,07:25:58,,empty,none,,,
+images\_empty\inat_267918961_481527740.jpg,image,,iNaturalist,267918961,cc-by-sa,"(c) Dinesh Valke, some rights reserved (CC BY-SA)",11.405966,76.747033,2025-03-19,15:15:48,,empty,none,,,
+images\_empty\inat_340755894_620167986.jpg,image,,iNaturalist,340755894,cc-by-sa,"(c) Divya Mudappa, some rights reserved (CC BY-SA)",11.2741033333,76.7358466667,2026-03-01,12:51:24,,empty,none,,,
+images\_empty\inat_152050841_262434215.jpg,image,,iNaturalist,152050841,cc-by,"(c) Daniel Cahen, some rights reserved (CC BY)",11.41244,76.7212466667,2023-03-21,15:46:00,,empty,none,,,
+images\_empty\inat_262225921_471112452.jpg,image,,iNaturalist,262225921,cc0,no rights reserved,11.4992295,76.5208453,2025-01-18,12:07:00,,empty,none,,,
+images\_empty\inat_268072054_481817972.jpg,image,,iNaturalist,268072054,cc-by-sa,"(c) Dinesh Valke, some rights reserved (CC BY-SA)",11.409638,76.775577,2025-03-19,17:07:40,,empty,none,,,
+images\_empty\inat_33148719_52036031.jpg,image,,iNaturalist,33148719,cc-by,"(c) Siddarth Machado, some rights reserved (CC BY)",11.2879536563,76.5756926988,2015-05-27,11:24:00,,empty,none,,,
+images\_empty\inat_334705680_607879207.jpg,image,,iNaturalist,334705680,cc0,no rights reserved,11.2769939154,76.7336407898,2026-01-14,13:33:00,,empty,none,,,
+images\_empty\inat_261346200_469504668.jpg,image,,iNaturalist,261346200,cc-by-nc,"(c) michaelbenedito, some rights reserved (CC BY-NC)",11.4550283333,76.8298033333,2025-02-11,12:55:58,,empty,none,,,
+images\_empty\inat_207143017_366370258.jpg,image,,iNaturalist,207143017,cc-by,"(c) madhavan a.p, some rights reserved (CC BY)",11.2540100777,76.7517198436,2024-03-22,17:15:00,,empty,none,,,
+images\_empty\inat_363577133_663688580.jpg,image,,iNaturalist,363577133,cc-by,"(c) Ashwin, some rights reserved (CC BY)",11.4384519722,76.393191,2025-11-02,12:20:13,,empty,none,,,
+images\_empty\inat_32777780_51432521.jpg,image,,iNaturalist,32777780,cc-by,"(c) Siddarth Machado, some rights reserved (CC BY)",11.3255809,76.5907537,2014-10-21,12:46:00,,empty,none,,,
+images\_empty\inat_33156554_52042325.jpg,image,,iNaturalist,33156554,cc-by,"(c) Siddarth Machado, some rights reserved (CC BY)",11.2932645652,76.4402316165,2015-05-27,12:20:00,,empty,none,,,
+images\_empty\inat_222917056_394915751.jpg,image,,iNaturalist,222917056,cc-by,"(c) P Jeganathan, some rights reserved (CC BY)",11.2379476735,76.5207072733,2004-05-25,17:27:00,,empty,none,,,
+images\_empty\inat_268384088_482414742.jpg,image,,iNaturalist,268384088,cc-by-nc,"(c) Linda, some rights reserved (CC BY-NC)",11.5279295,76.6499258,2025-03-19,07:40:00,,empty,none,,,
+images\_empty\inat_166574657_288469808.jpg,image,,iNaturalist,166574657,cc-by-nc,"(c) Dev Bagdi, some rights reserved (CC BY-NC)",11.3120401821,76.6194378358,2023-05-22,09:03:00,,empty,none,,,
+images\_empty\inat_268081225_481834732.jpg,image,,iNaturalist,268081225,cc-by-sa,"(c) Dinesh Valke, some rights reserved (CC BY-SA)",11.408308,76.77343,2025-03-19,17:30:08,,empty,none,,,
+images\_empty\inat_273888768_492490882.jpg,image,,iNaturalist,273888768,cc-by,"(c) T R Shankar Raman, some rights reserved (CC BY)",11.3531699183,76.7634446597,2025-04-25,13:04:51,,empty,none,,,
+images\_empty\inat_272934515_491162544.jpg,image,,iNaturalist,272934515,cc-by-nc,"(c) V.Arun, some rights reserved (CC BY-NC)",11.4859716667,76.796875,2025-04-25,13:03:25,,empty,none,,,
+images\_empty\inat_91773946_151856448.jpg,image,,iNaturalist,91773946,cc-by-sa,"(c) Dhrupad Das, some rights reserved (CC BY-SA)",11.3530022,76.7959095,2019-02-15,11:11:00,,empty,none,,,
+images\_empty\inat_337655372_613866341.jpg,image,,iNaturalist,337655372,cc-by-sa,"(c) Dinesh Valke, some rights reserved (CC BY-SA)",11.412586,76.786166,2026-01-28,08:24:22,,empty,none,,,
+images\_empty\inat_268082287_481836642.jpg,image,,iNaturalist,268082287,cc-by-sa,"(c) Dinesh Valke, some rights reserved (CC BY-SA)",11.41023,76.776036,2025-03-19,17:37:51,,empty,none,,,
+images\_empty\inat_252249109_451523340.jpg,image,,iNaturalist,252249109,cc-by,"(c) Siya ul haque, some rights reserved (CC BY)",11.3772795352,76.5871546589,2024-11-11,14:09:18,,empty,none,,,
+images\_empty\inat_344628154_627958255.jpg,image,,iNaturalist,344628154,cc-by-nc,"(c) Vasila K, some rights reserved (CC BY-NC)",11.3161783056,76.7266158889,2026-02-13,10:40:20,,empty,none,,,
+images\_empty\inat_345601800_629856773.jpg,image,,iNaturalist,345601800,cc-by-sa,"(c) Dinesh Valke, some rights reserved (CC BY-SA)",11.351927,76.838161,2026-01-31,15:11:39,,empty,none,,,
+images\_empty\inat_156034891_270015834.jpg,image,,iNaturalist,156034891,cc-by-nc,"(c) Vijay Anand Ismavel, some rights reserved (CC BY-NC)",11.4326444781,76.8574119453,2023-04-22,07:31:07,,empty,none,,,
+images\_empty\inat_152094978_262515901.jpg,image,,iNaturalist,152094978,cc-by,"(c) Daniel Cahen, some rights reserved (CC BY)",11.4166666667,76.7304216667,2023-03-21,16:52:00,,empty,none,,,
+images\_empty\inat_272927547_491009023.jpg,image,,iNaturalist,272927547,cc-by-nc,"(c) V.Arun, some rights reserved (CC BY-NC)",11.4842816667,76.7955916667,2025-04-25,12:25:01,,empty,none,,,
+images\_empty\inat_339558974_617733743.jpg,image,,iNaturalist,339558974,cc0,no rights reserved,11.2769939154,76.7336407898,2026-02-19,16:52:00,,empty,none,,,
+images\_empty\inat_267026714_479823289.jpg,image,,iNaturalist,267026714,cc-by-sa,"(c) Dinesh Valke, some rights reserved (CC BY-SA)",11.415302,76.7298,2025-03-18,16:24:00,,empty,none,,,
+images\_empty\inat_203904188_360329454.jpg,image,,iNaturalist,203904188,cc-by-nc,"(c) bicyclherbe, some rights reserved (CC BY-NC)",11.3871784,76.892453,2024-03-25,15:38:10,,empty,none,,,
+images\_empty\inat_38379306_60950694.jpg,image,,iNaturalist,38379306,cc-by,"(c) Siddarth Machado, some rights reserved (CC BY)",11.4168869888,76.8210437667,2018-02-24,13:43:00,,empty,none,,,
+images\_empty\inat_271908358_489150541.jpg,image,,iNaturalist,271908358,cc-by,"(c) T R Shankar Raman, some rights reserved (CC BY)",11.43504685,76.87360965,2025-04-21,11:32:10,,empty,none,,,
+images\_empty\inat_244312073_435783200.jpg,image,,iNaturalist,244312073,cc-by,"(c) T R Shankar Raman, some rights reserved (CC BY)",11.2781239,76.69754738,2024-09-27,09:41:18,,empty,none,,,
+images\_empty\inat_259073043_464976654.jpg,image,,iNaturalist,259073043,cc0,no rights reserved,11.4102038,76.6950324,2025-01-17,14:44:00,,empty,none,,,
+images\_empty\inat_359186075_655317661.jpg,image,,iNaturalist,359186075,cc-by-sa,"(c) Dinesh Valke, some rights reserved (CC BY-SA)",11.366508,76.898005,2026-02-02,11:53:49,,empty,none,,,
+images\_empty\inat_346794193_632208202.jpg,image,,iNaturalist,346794193,cc0,no rights reserved,11.2555468378,76.747819636,2026-04-02,15:20:00,,empty,none,,,
+images\_empty\inat_152227679_262758302.jpg,image,,iNaturalist,152227679,cc-by,"(c) Daniel Cahen, some rights reserved (CC BY)",11.3518333333,76.8328733333,2023-03-22,14:10:00,,empty,none,,,
+images\_empty\inat_337665083_613886205.jpg,image,,iNaturalist,337665083,cc-by-sa,"(c) Dinesh Valke, some rights reserved (CC BY-SA)",11.412736,76.786197,2026-01-28,08:29:45,,empty,none,,,
+images\_empty\inat_32779843_51436320.jpg,image,,iNaturalist,32779843,cc-by,"(c) Siddarth Machado, some rights reserved (CC BY)",11.276595991,76.5648327838,2014-10-20,14:02:00,,empty,none,,,
+images\_empty\inat_132501901_225638888.jpg,image,,iNaturalist,132501901,cc-by,"(c) Morten Ross, some rights reserved (CC BY)",11.462735,76.6798383333,2018-09-04,07:25:00,,empty,none,,,
+images\_empty\inat_272932766_491016496.jpg,image,,iNaturalist,272932766,cc-by-nc,"(c) V.Arun, some rights reserved (CC BY-NC)",11.4858983333,76.79712,2025-04-25,12:49:33,,empty,none,,,
+images\_empty\inat_338448437_615498509.jpg,image,,iNaturalist,338448437,cc-by-sa,"(c) Dinesh Valke, some rights reserved (CC BY-SA)",11.415213,76.727266,2026-01-28,14:22:16,,empty,none,,,
+images\_empty\inat_272623315_490478351.jpg,image,,iNaturalist,272623315,cc-by-nc,"(c) Vijay Dhasmana, some rights reserved (CC BY-NC)",11.4707722681,76.9131744294,2025-04-24,07:05:37,,empty,none,,,
+images\_empty\inat_302305677_544811277.jpg,image,,iNaturalist,302305677,cc0,no rights reserved,11.2555468378,76.747819636,2025-07-30,13:19:00,,empty,none,,,
+images\_empty\inat_273891505_492495005.jpg,image,,iNaturalist,273891505,cc-by,"(c) T R Shankar Raman, some rights reserved (CC BY)",11.3166491927,76.7807944303,2025-04-26,12:04:27,,empty,none,,,
+images\_empty\inat_237280973_422261943.jpg,image,,iNaturalist,237280973,cc0,no rights reserved,11.3393639,76.8481318,2024-08-12,11:39:08,,empty,none,,,
+images\_empty\inat_38709894_61565059.jpg,image,,iNaturalist,38709894,cc-by,"(c) John Brew, some rights reserved (CC BY)",11.3532173505,76.7959524139,2020-02-09,14:39:32,,empty,none,,,
+images\_empty\inat_342554928_623837010.jpg,image,,iNaturalist,342554928,cc-by-sa,"(c) Dinesh Valke, some rights reserved (CC BY-SA)",11.276575,76.617511,2026-01-30,11:59:35,,empty,none,,,
+images\_empty\inat_291410397_524313578.jpg,image,,iNaturalist,291410397,cc-by-nc,"(c) Dev Bagdi, some rights reserved (CC BY-NC)",11.2755963219,76.6000337601,2024-10-04,13:05:00,,empty,none,,,
+images\_empty\inat_272886850_490953719.jpg,image,,iNaturalist,272886850,cc-by,"(c) T R Shankar Raman, some rights reserved (CC BY)",11.24647727,76.62788175,2025-04-25,10:11:23,,empty,none,,,
+images\_empty\inat_260891956_468602654.jpg,image,,iNaturalist,260891956,cc-by-nc,"(c) aayush510, some rights reserved (CC BY-NC)",11.2639414246,76.5658627823,2025-02-02,14:28:20,,empty,none,,,
+images\_empty\inat_244297112_435764545.jpg,image,,iNaturalist,244297112,cc-by,"(c) T R Shankar Raman, some rights reserved (CC BY)",11.2991153,76.7020842,2024-09-27,09:34:23,,empty,none,,,
+images\_empty\inat_272927152_491014662.jpg,image,,iNaturalist,272927152,cc-by-nc,"(c) V.Arun, some rights reserved (CC BY-NC)",11.4852783333,76.79483,2025-04-25,12:12:53,,empty,none,,,
+images\_empty\inat_272458708_495022884.jpg,image,,iNaturalist,272458708,cc-by-sa,"(c) Divya Mudappa, some rights reserved (CC BY-SA)",11.4308083333,76.85875,2025-04-22,17:46:47,,empty,none,,,
+images\_empty\inat_236688518_421118079.jpg,image,,iNaturalist,236688518,cc-by,"(c) Arbor Chetia, some rights reserved (CC BY)",11.4139317339,76.8474473459,2024-08-19,10:58:00,,empty,none,,,
+images\_empty\inat_32779788_51435350.jpg,image,,iNaturalist,32779788,cc-by,"(c) Siddarth Machado, some rights reserved (CC BY)",11.276595991,76.5648327838,2014-10-20,14:06:00,,empty,none,,,
+images\_empty\inat_260701018_468225171.jpg,image,,iNaturalist,260701018,cc-by,"(c) maheshsankaran, some rights reserved (CC BY)",11.2495484,76.56568257,2025-02-02,14:28:21,,empty,none,,,
+images\_empty\inat_272928103_491162292.jpg,image,,iNaturalist,272928103,cc-by-nc,"(c) V.Arun, some rights reserved (CC BY-NC)",11.4846683333,76.7952433333,2025-04-25,12:28:31,,empty,none,,,
+images\_empty\inat_340575895_619806043.jpg,image,,iNaturalist,340575895,cc-by-sa,"(c) Divya Mudappa, some rights reserved (CC BY-SA)",11.2762116667,76.7364116667,2026-02-28,15:32:10,,empty,none,,,
+images\_empty\inat_271646363_488656037.jpg,image,,iNaturalist,271646363,cc-by-nc,"(c) V.Arun, some rights reserved (CC BY-NC)",11.2739016667,76.73595,2025-04-20,12:21:40,,empty,none,,,
+images\_empty\inat_273113509_491280935.jpg,image,,iNaturalist,273113509,cc-by,"(c) T R Shankar Raman, some rights reserved (CC BY)",11.2163509583,76.6041322052,2025-04-25,11:06:57,,empty,none,,,
+images\_empty\inat_32950107_51708507.jpg,image,,iNaturalist,32950107,cc-by,"(c) Siddarth Machado, some rights reserved (CC BY)",11.315818253,76.5859471814,2015-05-27,11:27:00,,empty,none,,,
+images\_empty\inat_77719755_127130544.jpg,image,,iNaturalist,77719755,cc-by-nc,"(c) sshobha, some rights reserved (CC BY-NC)",11.4209616667,76.7042783333,2017-05-30,10:42:52,,empty,none,,,
+images\_empty\inat_33242880_52182403.jpg,image,,iNaturalist,33242880,cc-by,"(c) Siddarth Machado, some rights reserved (CC BY)",11.2898054183,76.5810141741,2014-10-23,14:35:00,,empty,none,,,
+images\_empty\inat_259256322_465344947.jpg,image,,iNaturalist,259256322,cc0,no rights reserved,11.403716,76.736718,2025-01-17,13:43:00,,empty,none,,,
+images\_empty\inat_262359960_471338163.jpg,image,,iNaturalist,262359960,cc0,no rights reserved,11.561277,76.6408909722,2025-02-20,10:19:17,,empty,none,,,
+images\_empty\inat_258368611_463538018.jpg,image,,iNaturalist,258368611,cc-by-sa,"(c) Divya Mudappa, some rights reserved (CC BY-SA)",11.2556833333,76.7546783333,2024-12-21,15:25:11,,empty,none,,,
+images\_empty\inat_267019833_479810981.jpg,image,,iNaturalist,267019833,cc-by-sa,"(c) Dinesh Valke, some rights reserved (CC BY-SA)",11.415386,76.729766,2025-03-18,16:18:23,,empty,none,,,
+images\_empty\inat_335570038_609638751.jpg,image,,iNaturalist,335570038,cc-by-nc,"(c) Sosomasundram Sosimasundram, some rights reserved (CC BY-NC)",11.43077944,76.85932395,2026-01-21,12:39:13,,empty,none,,,
+images\_empty\inat_335571185_609640488.jpg,image,,iNaturalist,335571185,cc-by-nc,"(c) Nandhakumar K, some rights reserved (CC BY-NC)",11.43122905,76.85929925,2026-01-21,12:52:56,,empty,none,,,
+images\_empty\inat_329555189_597403333.jpg,image,,iNaturalist,329555189,cc-by-nc,"(c) Eswaran K, some rights reserved (CC BY-NC)",11.3748817833,76.5771179667,2025-12-05,14:20:34,,empty,none,,,
+images\_empty\inat_332997034_604459775.jpg,image,,iNaturalist,332997034,cc-by-nc,"(c) Katrina B., some rights reserved (CC BY-NC)",11.4200966667,76.7141283333,2026-01-01,15:44:15,,empty,none,,,
+images\_empty\inat_327064392_592466967.jpg,image,,iNaturalist,327064392,cc-by-nc,"(c) Lukasz Ifczok, some rights reserved (CC BY-NC)",11.4186756,76.7127069997,2025-11-17,10:42:39,,empty,none,,,
+audio\Pycnonotus_jocosus\inat_295276789_1555266.mp3,audio,Pycnonotus jocosus,iNaturalist,295276789,cc-by-nc,"(c) Krishna Verma, some rights reserved (CC BY-NC)",25.4494240769,81.7837071419,2025-07-05,06:26:00,,known,bird,,,
+audio\Pycnonotus_jocosus\inat_161576035_696578.mp3,audio,Pycnonotus jocosus,iNaturalist,161576035,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.0586963877,76.3286039606,2023-05-14,16:19:00,,known,bird,,,
+audio\Pycnonotus_jocosus\inat_260222812_1297083.mp3,audio,Pycnonotus jocosus,iNaturalist,260222812,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.0579454524,76.3280109779,2025-01-26,16:30:00,,known,bird,,,
+audio\Pycnonotus_jocosus\inat_151905332_620532.mp3,audio,Pycnonotus jocosus,iNaturalist,151905332,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.0588007064,76.327925697,2023-03-21,16:21:00,,known,bird,,,
+audio\Pycnonotus_jocosus\inat_342278106_1800351.mp3,audio,Pycnonotus jocosus,iNaturalist,342278106,cc-by-nc,"(c) Trisha Appanna, some rights reserved (CC BY-NC)",12.8453374201,77.7760044113,2026-03-10,15:22:24,,known,bird,,,
+audio\Pycnonotus_jocosus\inat_259614564_1292844.mp3,audio,Pycnonotus jocosus,iNaturalist,259614564,cc-by,"(c) Ashwin A, some rights reserved (CC BY)",11.4102017615,76.6950322688,2025-01-24,11:46:00,,known,bird,,,
+audio\Pycnonotus_jocosus\inat_151905339_620534.mp3,audio,Pycnonotus jocosus,iNaturalist,151905339,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.0588158921,76.3280014694,2023-03-21,16:23:00,,known,bird,,,
+audio\Pycnonotus_jocosus\inat_151905337_620533.mp3,audio,Pycnonotus jocosus,iNaturalist,151905337,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.0587597712,76.3281077519,2023-03-21,16:22:00,,known,bird,,,
+audio\Pycnonotus_jocosus\inat_151366436_616440.mp3,audio,Pycnonotus jocosus,iNaturalist,151366436,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.0588538562,76.328073889,2023-03-17,07:25:00,,known,bird,,,
+audio\Pycnonotus_jocosus\inat_260222814_1297084.mp3,audio,Pycnonotus jocosus,iNaturalist,260222814,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.0578905198,76.3280364625,2025-01-26,16:31:00,,known,bird,,,
+audio\Pycnonotus_jocosus\inat_151366415_616436.mp3,audio,Pycnonotus jocosus,iNaturalist,151366415,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.05875647,76.3281469792,2023-03-17,07:28:00,,known,bird,,,
+audio\Pycnonotus_jocosus\inat_152005990_621464.mp3,audio,Pycnonotus jocosus,iNaturalist,152005990,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.0587389735,76.3280769065,2023-03-23,12:13:00,,known,bird,,,
+audio\Pycnonotus_jocosus\inat_151366417_616437.mp3,audio,Pycnonotus jocosus,iNaturalist,151366417,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.0588607887,76.3281080872,2023-03-17,07:15:00,,known,bird,,,
+audio\Pycnonotus_jocosus\inat_152113756_622377.mp3,audio,Pycnonotus jocosus,iNaturalist,152113756,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.0585824953,76.3280215859,2023-03-24,13:02:00,,known,bird,,,
+audio\Pycnonotus_jocosus\inat_282051791_1469944.wav,audio,Pycnonotus jocosus,iNaturalist,282051791,cc-by-nc,"(c) Ujjal Kishor De, some rights reserved (CC BY-NC)",24.1482591151,92.0303980261,2025-05-18,14:50:00,,known,bird,,,
+audio\Pycnonotus_jocosus\inat_186360415_825744.wav,audio,Pycnonotus jocosus,iNaturalist,186360415,cc-by-nc,"(c) Michaelsen, some rights reserved (CC BY-NC)",12.3776783844,76.6622955129,2023-10-06,08:02:00,,known,bird,,,
+audio\Pycnonotus_jocosus\inat_235903674_1163206.wav,audio,Pycnonotus jocosus,iNaturalist,235903674,cc-by-nc,"(c) Gaurav S. Soman., some rights reserved (CC BY-NC)",19.3274456894,72.887022011,2024-08-15,12:14:00,,known,bird,,,
+audio\Psilopogon_viridis\inat_162108655_700743.mp3,audio,Psilopogon viridis,iNaturalist,162108655,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.0586125365,76.3280856237,2023-05-17,15:05:00,,known,bird,,,
+audio\Psilopogon_viridis\inat_79890073_230202.mp3,audio,Psilopogon viridis,iNaturalist,79890073,cc-by-nc,"(c) Ashitha. K. A, some rights reserved (CC BY-NC)",10.3909409275,76.29815083,2021-05-23,14:20:45,,known,bird,,,
+audio\Psilopogon_viridis\inat_300072899_1577735.mp3,audio,Psilopogon viridis,iNaturalist,300072899,cc-by,"(c) 🪶🐾☘️Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY)",10.0588799968,76.3281890515,2025-07-22,14:12:00,,known,bird,,,
+audio\Psilopogon_viridis\inat_166233698_730205.mp3,audio,Psilopogon viridis,iNaturalist,166233698,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.0575607635,76.3269034401,2023-06-08,07:30:00,,known,bird,,,
+audio\Psilopogon_viridis\inat_151366401_616435.mp3,audio,Psilopogon viridis,iNaturalist,151366401,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.0588611188,76.3281178102,2023-03-17,08:05:00,,known,bird,,,
+audio\Psilopogon_viridis\inat_210011781_988734.mp3,audio,Psilopogon viridis,iNaturalist,210011781,cc0,no rights reserved,9.3224658434,76.8086351571,2024-04-27,12:48:00,,known,bird,,,
+audio\Psilopogon_viridis\inat_161576061_696580.mp3,audio,Psilopogon viridis,iNaturalist,161576061,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.0587095926,76.3286317885,2023-05-14,16:22:00,,known,bird,,,
+audio\Psilopogon_viridis\inat_277232837_1430270.mp3,audio,Psilopogon viridis,iNaturalist,277232837,cc-by-nc,"(c) Sameer B Patil, some rights reserved (CC BY-NC)",18.40511043,73.64566485,2025-05-01,08:01:53,,known,bird,,,
+audio\Psilopogon_viridis\inat_162006771_699992.mp3,audio,Psilopogon viridis,iNaturalist,162006771,cc-by-nc,"(c) dbeadle, some rights reserved (CC BY-NC)",10.1233411025,76.7534923591,2023-03-25,13:47:00,,known,bird,,,
+audio\Psilopogon_viridis\inat_339857434_1775753.mp3,audio,Psilopogon viridis,iNaturalist,339857434,cc-by-nc,"(c) srihari hari, some rights reserved (CC BY-NC)",12.7970266667,77.561245,2026-02-23,12:54:31,,known,bird,,,
+audio\Psilopogon_viridis\inat_273033835_1396338.wav,audio,Psilopogon viridis,iNaturalist,273033835,cc-by,"(c) Ashwin A, some rights reserved (CC BY)",10.0982591685,76.3648925722,2025-04-25,17:35:00,,known,bird,,,
+audio\Psilopogon_viridis\inat_147612083_590304.wav,audio,Psilopogon viridis,iNaturalist,147612083,cc-by,"(c) ginko14, some rights reserved (CC BY)",13.4082344887,75.1464090423,2023-01-29,18:35:00,,known,bird,,,
+audio\Psilopogon_viridis\inat_162889362_706521.wav,audio,Psilopogon viridis,iNaturalist,162889362,cc-by-nc,"(c) Mansi Chandorkar, some rights reserved (CC BY-NC)",18.66977989,73.40650432,2023-05-21,07:25:54,,known,bird,,,
+audio\Psilopogon_viridis\inat_357212404_1917779.wav,audio,Psilopogon viridis,iNaturalist,357212404,cc-by-nc,"(c) Dr Aditi Sunil Shere Kharwar, some rights reserved (CC BY-NC)",19.9810234137,73.4536866099,2026-04-25,18:42:00,,known,bird,,,
+audio\Psilopogon_viridis\inat_160667648_688748.wav,audio,Psilopogon viridis,iNaturalist,160667648,cc-by-nc,"(c) Tarachand, some rights reserved (CC BY-NC)",12.98172393,77.61580069,2023-05-09,06:51:48,,known,bird,,,
+audio\Psilopogon_viridis\inat_38213691_56421.wav,audio,Psilopogon viridis,iNaturalist,38213691,cc-by-nc,"(c) Ashwin Rau, some rights reserved (CC BY-NC)",12.91217417,77.66519686,2020-02-02,14:39:34,,known,bird,,,
+audio\Psilopogon_viridis\inat_367928826_1998461.wav,audio,Psilopogon viridis,iNaturalist,367928826,cc-by,"(c) Ashwin A, some rights reserved (CC BY)",12.2967967258,76.6433672234,2026-04-07,02:30:00,,known,bird,,,
+audio\Psilopogon_viridis\inat_47993194_99763.wav,audio,Psilopogon viridis,iNaturalist,47993194,cc-by-nc,"(c) Dr Adil A, some rights reserved (CC BY-NC)",10.616895753,76.1928452924,2020-05-31,18:44:00,,known,bird,,,
+audio\Psilopogon_viridis\inat_164608197_722546.wav,audio,Psilopogon viridis,iNaturalist,164608197,cc-by-nc,"(c) Srushti Bokil, some rights reserved (CC BY-NC)",12.9578369,77.7066705,2023-05-30,16:22:53,,known,bird,,,
+audio\Psilopogon_viridis\inat_276586118_1425654.wav,audio,Psilopogon viridis,iNaturalist,276586118,cc-by,"(c) Ashwin A, some rights reserved (CC BY)",10.0982591685,76.3648925722,2025-04-25,17:43:00,,known,bird,,,
+audio\Eudynamys_scolopaceus\inat_232805648_1148148.mp3,audio,Eudynamys scolopaceus,iNaturalist,232805648,cc-by,"(c) Aryan K, some rights reserved (CC BY)",18.5805764222,73.7843744829,2024-07-31,05:56:12,,known,bird,,,
+audio\Eudynamys_scolopaceus\inat_275626264_1419181.mp3,audio,Eudynamys scolopaceus,iNaturalist,275626264,cc-by-nc,"(c) Tannu Saini, some rights reserved (CC BY-NC)",28.59699057,77.22090665,2025-04-28,18:55:32,,known,bird,,,
+audio\Eudynamys_scolopaceus\inat_318379596_1656250.mp3,audio,Eudynamys scolopaceus,iNaturalist,318379596,cc-by-nc,"(c) Akhila Mary O.J., some rights reserved (CC BY-NC)",9.9155209648,76.2520346045,2025-10-03,16:46:15,,known,bird,,,
+audio\Eudynamys_scolopaceus\inat_316936521_1649952.mp3,audio,Eudynamys scolopaceus,iNaturalist,316936521,cc-by-nc,"(c) metalquip, some rights reserved (CC BY-NC)",21.2513844,81.6296413,2020-05-16,08:24:00,,known,bird,,,
+audio\Eudynamys_scolopaceus\inat_157459586_662905.mp3,audio,Eudynamys scolopaceus,iNaturalist,157459586,cc-by,"(c) Malaika Mathew Chawla, some rights reserved (CC BY)",19.0500483232,72.8288415447,2023-04-29,11:21:49,,known,bird,,,
+audio\Eudynamys_scolopaceus\inat_52332917_118207.wav,audio,Eudynamys scolopaceus,iNaturalist,52332917,cc-by-nc,"(c) Srushti Bokil, some rights reserved (CC BY-NC)",12.9579395002,77.7067447454,2020-07-08,09:06:00,,known,bird,,,
+audio\Eudynamys_scolopaceus\inat_326637710_1694688.wav,audio,Eudynamys scolopaceus,iNaturalist,326637710,cc-by,"(c) Ram Dayal Vaishnav, some rights reserved (CC BY)",17.4571737839,78.4401207045,2025-07-19,21:48:00,,known,bird,,,
+audio\Eudynamys_scolopaceus\inat_326637719_1694696.wav,audio,Eudynamys scolopaceus,iNaturalist,326637719,cc-by,"(c) Ram Dayal Vaishnav, some rights reserved (CC BY)",17.4571737839,78.4401207045,2025-08-02,,,known,bird,,,
+audio\Eudynamys_scolopaceus\inat_213386113_1016453.wav,audio,Eudynamys scolopaceus,iNaturalist,213386113,cc-by-nc,"(c) Shilpa Gadgil, some rights reserved (CC BY-NC)",21.0251550834,75.5723591795,2024-04-29,07:19:00,,known,bird,,,
+audio\Eudynamys_scolopaceus\inat_210651162_994500.wav,audio,Eudynamys scolopaceus,iNaturalist,210651162,cc-by-nc,"(c) Pradyut B, some rights reserved (CC BY-NC)",17.5454092323,78.4554428235,2024-04-28,05:34:21,,known,bird,,,
+audio\Eudynamys_scolopaceus\inat_313090217_1632619.wav,audio,Eudynamys scolopaceus,iNaturalist,313090217,cc-by-nc,"(c) Shilpa Gadgil, some rights reserved (CC BY-NC)",21.0212454456,75.5661294204,2025-07-14,05:51:00,,known,bird,,,
+audio\Eudynamys_scolopaceus\inat_282622676_1474054.wav,audio,Eudynamys scolopaceus,iNaturalist,282622676,cc-by-nc,"(c) Santhiya Chandrasekaran, some rights reserved (CC BY-NC)",11.1317858902,79.8475119844,2025-05-20,18:19:00,,known,bird,,,
+audio\Eudynamys_scolopaceus\inat_376790731_2050190.wav,audio,Eudynamys scolopaceus,iNaturalist,376790731,cc-by-nc,"(c) Bikash Kumar Sahoo, some rights reserved (CC BY-NC)",28.5388988767,77.1926001459,2026-06-30,06:42:00,,known,bird,,,
+audio\Eudynamys_scolopaceus\inat_124085187_486605.wav,audio,Eudynamys scolopaceus,iNaturalist,124085187,cc-by-nc,"(c) rkvirdi, some rights reserved (CC BY-NC)",13.0703081,77.5825384,2022-06-30,14:09:36,,known,bird,,,
+audio\Eudynamys_scolopaceus\inat_278039088_1437152.wav,audio,Eudynamys scolopaceus,iNaturalist,278039088,cc-by-nc,"(c) Ajay Sarvagnam, some rights reserved (CC BY-NC)",20.2018796206,85.7954408973,2025-04-27,05:05:00,,known,bird,,,
+audio\Eudynamys_scolopaceus\inat_276848152_1427187.wav,audio,Eudynamys scolopaceus,iNaturalist,276848152,cc-by-nc,"(c) Dr Aditi Sunil Shere Kharwar, some rights reserved (CC BY-NC)",20.0304930342,73.7106539682,2025-04-28,18:43:00,,known,bird,,,
+audio\Eudynamys_scolopaceus\inat_312425728_1629457.wav,audio,Eudynamys scolopaceus,iNaturalist,312425728,cc-by-nc,"(c) Shilpa Gadgil, some rights reserved (CC BY-NC)",21.0212454456,75.5661294204,2025-07-08,06:26:00,,known,bird,,,
+audio\Eudynamys_scolopaceus\inat_237808166_1184869.wav,audio,Eudynamys scolopaceus,iNaturalist,237808166,cc-by-nc,"(c) Dinesh Sharma, some rights reserved (CC BY-NC)",19.0527539,72.8626251,2022-09-27,13:10:00,,known,bird,,,
+audio\Eudynamys_scolopaceus\inat_52333889_118209.wav,audio,Eudynamys scolopaceus,iNaturalist,52333889,cc-by-nc,"(c) Srushti Bokil, some rights reserved (CC BY-NC)",12.9579395002,77.7067447454,2020-07-08,09:17:00,,known,bird,,,
+audio\Eudynamys_scolopaceus\inat_326637701_1694686.wav,audio,Eudynamys scolopaceus,iNaturalist,326637701,cc-by,"(c) Ram Dayal Vaishnav, some rights reserved (CC BY)",17.4571737839,78.4401207045,2025-07-19,21:48:00,,known,bird,,,
+audio\Copsychus_saularis\inat_90115812_288178.mp3,audio,Copsychus saularis,iNaturalist,90115812,cc-by-nc,"(c) Taukeer Alam, some rights reserved (CC BY-NC)",29.7904437189,78.3124549314,2021-07-31,,,known,bird,,,
+audio\Copsychus_saularis\inat_363527292_1966638.mp3,audio,Copsychus saularis,iNaturalist,363527292,cc-by-nc,"(c) Neha Thakur, some rights reserved (CC BY-NC)",31.7059078,77.0562664,2026-05-21,07:03:26,,known,bird,,,
+audio\Copsychus_saularis\inat_41752964_68495.mp3,audio,Copsychus saularis,iNaturalist,41752964,cc-by,"(c) Supratim Deb, some rights reserved (CC BY)",22.7674278231,88.3883454278,2020-04-08,,,known,bird,,,
+audio\Copsychus_saularis\inat_198146025_887980.mp3,audio,Copsychus saularis,iNaturalist,198146025,cc0,no rights reserved,9.3228637792,76.8078510681,2024-01-31,09:30:00,,known,bird,,,
+audio\Copsychus_saularis\inat_274291482_1409318.mp3,audio,Copsychus saularis,iNaturalist,274291482,cc0,no rights reserved,28.54182081,77.24636909,2025-04-27,06:39:35,,known,bird,,,
+audio\Copsychus_saularis\inat_165809061_727097.mp3,audio,Copsychus saularis,iNaturalist,165809061,cc-by-nc,"(c) pavanpm, some rights reserved (CC BY-NC)",22.3433008078,73.178768903,2023-06-06,04:50:00,,known,bird,,,
+audio\Copsychus_saularis\inat_343916670_1813754.mp3,audio,Copsychus saularis,iNaturalist,343916670,cc-by-nc,"(c) Shivam Jani, some rights reserved (CC BY-NC)",19.4238231813,72.8229789063,2024-06-11,,,known,bird,,,
+audio\Copsychus_saularis\inat_310384194_1620615.mp3,audio,Copsychus saularis,iNaturalist,310384194,cc-by-nc,"(c) SONU KUMAR, some rights reserved (CC BY-NC)",25.2312279336,75.8373935893,2025-08-30,10:20:00,,known,bird,,,
+audio\Copsychus_saularis\inat_309918940_1618923.mp3,audio,Copsychus saularis,iNaturalist,309918940,cc-by-nc,"(c) Lipi Das, some rights reserved (CC BY-NC)",24.1456074,92.0310091,2025-08-29,15:22:45,,known,bird,,,
+audio\Copsychus_saularis\inat_260222818_1297087.mp3,audio,Copsychus saularis,iNaturalist,260222818,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.0579330688,76.3281984721,2025-01-27,09:17:00,,known,bird,,,
+audio\Copsychus_saularis\inat_220621167_1078611.mp3,audio,Copsychus saularis,iNaturalist,220621167,cc-by-nc,"(c) Gaurav S. Soman., some rights reserved (CC BY-NC)",19.1719055139,72.9593437538,2024-06-05,05:29:00,,known,bird,,,
+audio\Copsychus_saularis\inat_367003418_1992567.mp3,audio,Copsychus saularis,iNaturalist,367003418,cc-by,"(c) Jagdish Singh Negi, some rights reserved (CC BY)",29.79028327,79.5591244,2026-05-29,06:34:05,,known,bird,,,
+audio\Copsychus_saularis\inat_296223114_1560068.mp3,audio,Copsychus saularis,iNaturalist,296223114,cc-by,"(c) 🪶🐾☘️Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY)",10.0588941311,76.3281328976,2025-06-30,09:02:00,,known,bird,,,
+audio\Copsychus_saularis\inat_73601524_185696.mp3,audio,Copsychus saularis,iNaturalist,73601524,cc0,no rights reserved,8.4310402745,76.9755816087,2021-04-02,11:29:00,,known,bird,,,
+audio\Copsychus_saularis\inat_258059924_1283335.mp3,audio,Copsychus saularis,iNaturalist,258059924,cc-by-nc,"(c) dbeadle, some rights reserved (CC BY-NC)",26.9256876257,92.8182693631,2023-05-09,14:27:00,,known,bird,,,
+audio\Copsychus_saularis\inat_348255455_1847164.mp3,audio,Copsychus saularis,iNaturalist,348255455,cc-by-nc,"(c) Md. Boni Eyamin, some rights reserved (CC BY-NC)",26.2934153049,91.0023857653,2026-04-08,04:19:00,,known,bird,,,
+audio\Copsychus_saularis\inat_217842694_1055603.mp3,audio,Copsychus saularis,iNaturalist,217842694,cc-by-nc,"(c) Ketan Bhave, some rights reserved (CC BY-NC)",18.5338051165,73.8183127363,2024-05-24,12:04:00,,known,bird,,,
+audio\Orthotomus_sutorius\inat_93726074_301667.mp3,audio,Orthotomus sutorius,iNaturalist,93726074,cc0,no rights reserved,12.9113265781,77.6786204427,2021-04-21,14:03:00,,known,bird,,,
+audio\Orthotomus_sutorius\inat_79889362_230197.mp3,audio,Orthotomus sutorius,iNaturalist,79889362,cc-by-nc,"(c) Ashitha. K. A, some rights reserved (CC BY-NC)",10.3909409275,76.29815083,2021-05-23,09:04:00,,known,bird,,,
+audio\Orthotomus_sutorius\inat_211610424_1002886.mp3,audio,Orthotomus sutorius,iNaturalist,211610424,cc-by-nc,"(c) SONU KUMAR, some rights reserved (CC BY-NC)",25.2240864797,75.8361235633,2024-04-29,07:01:00,,known,bird,,,
+audio\Orthotomus_sutorius\inat_82388501_249656.mp3,audio,Orthotomus sutorius,iNaturalist,82388501,cc-by-nc,"(c) Samrudh Nandagopal, some rights reserved (CC BY-NC)",13.0656371831,80.160776563,2021-05-21,,,known,bird,,,
+audio\Orthotomus_sutorius\inat_189200364_838034.mp3,audio,Orthotomus sutorius,iNaturalist,189200364,cc-by-nc,"(c) natures_kid, some rights reserved (CC BY-NC)",11.2587319145,75.7804100588,2023-10-28,13:30:00,,known,bird,,,
+audio\Orthotomus_sutorius\inat_275374929_1417277.mp3,audio,Orthotomus sutorius,iNaturalist,275374929,cc-by-nc,"(c) Mayukh Hajra, some rights reserved (CC BY-NC)",28.6174733333,77.2570366667,2025-04-28,10:39:33,,known,bird,,,
+audio\Orthotomus_sutorius\inat_330544880_1714528.mp3,audio,Orthotomus sutorius,iNaturalist,330544880,cc-by-nc,"(c) Madhulika Liddle, some rights reserved (CC BY-NC)",28.5185213,77.38625,2025-12-13,10:49:00,,known,bird,,,
+audio\Orthotomus_sutorius\inat_304787880_1597734.mp3,audio,Orthotomus sutorius,iNaturalist,304787880,cc-by-nc,"(c) Dr. Ankur Mishra, some rights reserved (CC BY-NC)",23.7897547932,86.446583208,2025-07-24,17:36:00,,known,bird,,,
+audio\Orthotomus_sutorius\inat_343916539_1813752.mp3,audio,Orthotomus sutorius,iNaturalist,343916539,cc-by-nc,"(c) Shivam Jani, some rights reserved (CC BY-NC)",19.4238187546,72.8229886293,2024-06-11,,,known,bird,,,
+audio\Orthotomus_sutorius\inat_149798517_605207.mp3,audio,Orthotomus sutorius,iNaturalist,149798517,cc0,no rights reserved,12.8942713186,79.1298044845,2023-02-26,06:48:00,,known,bird,,,
+audio\Orthotomus_sutorius\inat_70852508_170410.mp3,audio,Orthotomus sutorius,iNaturalist,70852508,cc-by-nc,"(c) Gunjan karnwal, some rights reserved (CC BY-NC)",28.4941147,77.0107325,2021-03-09,07:52:47,,known,bird,,,
+audio\Orthotomus_sutorius\inat_168620145_746259.mp3,audio,Orthotomus sutorius,iNaturalist,168620145,cc-by-nc,"(c) Lina, some rights reserved (CC BY-NC)",12.745618,77.8289275,2023-06-21,13:00:40,,known,bird,,,
+audio\Orthotomus_sutorius\inat_286964679_1506101.mp3,audio,Orthotomus sutorius,iNaturalist,286964679,cc-by-nc,"(c) Srinath H. R., some rights reserved (CC BY-NC)",12.89869005,77.71105759,2025-06-05,09:08:48,,known,bird,,,
+audio\Orthotomus_sutorius\inat_211609205_1002872.mp3,audio,Orthotomus sutorius,iNaturalist,211609205,cc-by-nc,"(c) SONU KUMAR, some rights reserved (CC BY-NC)",25.227828319,75.8366616815,2024-04-28,06:56:00,,known,bird,,,
+audio\Orthotomus_sutorius\inat_315515920_1643673.mp3,audio,Orthotomus sutorius,iNaturalist,315515920,cc-by-nc,"(c) Madhura Joshi, some rights reserved (CC BY-NC)",18.4617962,73.821505,2025-09-21,19:01:32,,known,bird,,,
+audio\Orthotomus_sutorius\inat_335631755_1747452.wav,audio,Orthotomus sutorius,iNaturalist,335631755,cc-by-nc,"(c) A Emmerson, some rights reserved (CC BY-NC)",23.7391772892,81.0366430603,2025-10-24,08:03:00,,known,bird,,,
+audio\Orthotomus_sutorius\inat_313527911_1634602.wav,audio,Orthotomus sutorius,iNaturalist,313527911,cc-by-nc,"(c) Shilpa Gadgil, some rights reserved (CC BY-NC)",21.0212454456,75.5661294204,2025-08-04,08:48:00,,known,bird,,,
+audio\Orthotomus_sutorius\inat_313475098_1634363.wav,audio,Orthotomus sutorius,iNaturalist,313475098,cc-by-nc,"(c) Shilpa Gadgil, some rights reserved (CC BY-NC)",20.985822618,75.5690122728,2025-08-01,09:43:00,,known,bird,,,
+audio\Dicrurus_paradiseus\inat_274553060_1411185.mp3,audio,Dicrurus paradiseus,iNaturalist,274553060,cc-by,"(c) 🪶🐾☘️Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY)",10.0591569085,76.3285536692,2025-04-26,10:06:00,,known,bird,,,
+audio\Dicrurus_paradiseus\inat_217443796_1052445.mp3,audio,Dicrurus paradiseus,iNaturalist,217443796,cc-by-nc,"(c) dhanushenara, some rights reserved (CC BY-NC)",12.9906627,75.6301409,2024-05-22,10:19:05,,known,bird,,,
+audio\Dicrurus_paradiseus\inat_209362413_982957.mp3,audio,Dicrurus paradiseus,iNaturalist,209362413,cc-by,"(c) Sindhu Haridas, some rights reserved (CC BY)",12.0409551422,75.2099819854,2024-04-26,,,known,bird,,,
+audio\Dicrurus_paradiseus\inat_135465619_537406.mp3,audio,Dicrurus paradiseus,iNaturalist,135465619,cc0,no rights reserved,9.321759,76.8088199722,2022-09-18,07:20:34,,known,bird,,,
+audio\Dicrurus_paradiseus\inat_407469381_2192589.mp3,audio,Dicrurus paradiseus,iNaturalist,407469381,cc-by-nc,"(c) Mandar Gaude, some rights reserved (CC BY-NC)",14.9760305,74.2061931,2026-10-07,10:00:00,,known,bird,,,
+audio\Dicrurus_paradiseus\inat_209362963_982960.mp3,audio,Dicrurus paradiseus,iNaturalist,209362963,cc-by,"(c) Sindhu Haridas, some rights reserved (CC BY)",12.0409551422,75.2099819854,2024-04-26,,,known,bird,,,
+audio\Dicrurus_paradiseus\inat_42252420_70522.mp3,audio,Dicrurus paradiseus,iNaturalist,42252420,cc-by,"(c) Christopher, some rights reserved (CC BY)",9.5977865984,76.5111085027,2020-04-15,09:51:00,,known,bird,,,
+audio\Dicrurus_paradiseus\inat_250987067_1247235.wav,audio,Dicrurus paradiseus,iNaturalist,250987067,cc-by,"(c) Ashwin A, some rights reserved (CC BY)",10.1286507102,76.7560270429,2024-11-09,08:50:00,,known,bird,,,
+audio\Dicrurus_paradiseus\inat_213503495_1017671.wav,audio,Dicrurus paradiseus,iNaturalist,213503495,cc-by-sa,"(c) Ganesh Mohan T, some rights reserved (CC BY-SA)",9.6842725873,76.2905693888,2024-04-28,07:00:00,,known,bird,,,
+audio\Dicrurus_paradiseus\inat_68744998_161129.wav,audio,Dicrurus paradiseus,iNaturalist,68744998,cc-by-nc,"(c) J. Burke Korol, some rights reserved (CC BY-NC)",12.2563784558,75.8461757819,2019-02-28,06:22:00,,known,bird,,,
+audio\Dicrurus_paradiseus\inat_221466263_1084516.wav,audio,Dicrurus paradiseus,iNaturalist,221466263,cc-by,"(c) Ashwin, some rights reserved (CC BY)",10.545588,76.273109,2024-06-09,07:36:00,,known,bird,,,
+audio\Dicrurus_paradiseus\inat_227314542_1121768.wav,audio,Dicrurus paradiseus,iNaturalist,227314542,cc-by,"(c) Ashwin, some rights reserved (CC BY)",9.9715075006,76.2794115767,2024-07-05,15:31:00,,known,bird,,,
+audio\Dicrurus_paradiseus\inat_216309833_1042862.wav,audio,Dicrurus paradiseus,iNaturalist,216309833,cc-by,"(c) Ashwin, some rights reserved (CC BY)",10.5904628134,76.1882691085,2024-05-16,,,known,bird,,,
+audio\Dicrurus_paradiseus\inat_354220354_1893550.wav,audio,Dicrurus paradiseus,iNaturalist,354220354,cc-by-nc,"(c) Chandu, some rights reserved (CC BY-NC)",11.8078311705,75.8864032477,2026-04-26,14:18:00,,known,bird,,,
+audio\Dicrurus_paradiseus\inat_329072425_1706804.wav,audio,Dicrurus paradiseus,iNaturalist,329072425,cc-by-nc,"(c) David McCorquodale, some rights reserved (CC BY-NC)",20.7844995889,73.4774173696,2025-11-28,17:02:00,,known,bird,,,
+audio\Dicrurus_paradiseus\inat_68747660_161143.wav,audio,Dicrurus paradiseus,iNaturalist,68747660,cc-by-nc,"(c) J. Burke Korol, some rights reserved (CC BY-NC)",11.9997914,75.9564602,2019-03-01,22:37:00,,known,bird,,,
+audio\Dicrurus_paradiseus\inat_276614726_1425827.wav,audio,Dicrurus paradiseus,iNaturalist,276614726,cc-by,"(c) Sarith .p.g, some rights reserved (CC BY)",10.4075071753,76.245670555,2025-04-28,06:01:00,,known,bird,,,
+audio\Dicrurus_paradiseus\inat_273878470_1406097.wav,audio,Dicrurus paradiseus,iNaturalist,273878470,cc-by-nc,"(c) Vijayalakshmi, some rights reserved (CC BY-NC)",11.6744403222,92.7243324369,2025-04-25,04:40:00,,known,bird,,,
+audio\Dicrurus_paradiseus\inat_96195860_309524.wav,audio,Dicrurus paradiseus,iNaturalist,96195860,cc-by-nc,"(c) jeswink, some rights reserved (CC BY-NC)",11.8090572832,76.0587390848,2021-09-26,19:45:00,,known,bird,,,
+audio\Glaucidium_radiatum\inat_341686163_1794856.mp3,audio,Glaucidium radiatum,iNaturalist,341686163,cc-by-nc,"(c) Krishna Verma, some rights reserved (CC BY-NC)",25.4487029418,81.7850177363,2026-03-07,16:11:20,,known,bird,,,
+audio\Glaucidium_radiatum\inat_341686812_1794865.mp3,audio,Glaucidium radiatum,iNaturalist,341686812,cc-by-nc,"(c) Krishna Verma, some rights reserved (CC BY-NC)",25.4487029418,81.7850220948,2026-03-07,16:20:00,,known,bird,,,
+audio\Glaucidium_radiatum\inat_407467128_2192577.mp3,audio,Glaucidium radiatum,iNaturalist,407467128,cc-by-nc,"(c) Mandar Gaude, some rights reserved (CC BY-NC)",14.9760305,74.2061931,2026-10-07,09:09:00,,known,bird,,,
+audio\Glaucidium_radiatum\inat_162293900_702171.mp3,audio,Glaucidium radiatum,iNaturalist,162293900,cc-by-nc,"(c) dbeadle, some rights reserved (CC BY-NC)",10.1214739678,76.7568612136,2023-03-26,09:00:00,,known,bird,,,
+audio\Glaucidium_radiatum\inat_413970591_2224978.mp3,audio,Glaucidium radiatum,iNaturalist,413970591,cc-by-nc,"(c) Omkar S Damle, some rights reserved (CC BY-NC)",29.4079438,79.0100563,2025-08-07,,,known,bird,,,
+audio\Glaucidium_radiatum\inat_341687076_1794866.mp3,audio,Glaucidium radiatum,iNaturalist,341687076,cc-by-nc,"(c) Krishna Verma, some rights reserved (CC BY-NC)",25.4485515695,81.7848594859,2026-03-07,16:20:00,,known,bird,,,
+audio\Glaucidium_radiatum\inat_277729801_1436197.mp3,audio,Glaucidium radiatum,iNaturalist,277729801,cc-by-nc,"(c) bird_of_passage, some rights reserved (CC BY-NC)",9.6741353941,76.3400962204,2025-05-02,17:10:14,,known,bird,,,
+audio\Glaucidium_radiatum\inat_408502457_2197432.mp3,audio,Glaucidium radiatum,iNaturalist,408502457,cc-by-nc,"(c) Mandar Gaude, some rights reserved (CC BY-NC)",15.4057808,73.9796151,2026-10-04,07:35:00,,known,bird,,,
+audio\Glaucidium_radiatum\inat_213642704_1018906.mp3,audio,Glaucidium radiatum,iNaturalist,213642704,cc-by-nc,"(c) Paul Pop, some rights reserved (CC BY-NC)",10.0213184528,76.3325884429,2024-04-28,18:09:00,,known,bird,,,
+audio\Glaucidium_radiatum\inat_317234172_1651473.wav,audio,Glaucidium radiatum,iNaturalist,317234172,cc-by-nc,"(c) metalquip, some rights reserved (CC BY-NC)",21.2481697,79.9865906,2022-04-18,17:59:00,,known,bird,,,
+audio\Glaucidium_radiatum\inat_92915871_298839.wav,audio,Glaucidium radiatum,iNaturalist,92915871,cc-by-nc,"(c) Vivek Kumar Patel, some rights reserved (CC BY-NC)",22.2515107422,82.3716851764,2021-08-12,08:41:00,,known,bird,,,
+audio\Glaucidium_radiatum\inat_335631721_1747437.wav,audio,Glaucidium radiatum,iNaturalist,335631721,cc-by-nc,"(c) A Emmerson, some rights reserved (CC BY-NC)",23.7391772892,81.0366430603,2025-10-24,08:03:00,,known,bird,,,
+audio\Glaucidium_radiatum\inat_199691938_900818.wav,audio,Glaucidium radiatum,iNaturalist,199691938,cc-by-sa,"(c) Ganesh Mohan T, some rights reserved (CC BY-SA)",9.672020556,76.2415737794,2024-02-18,20:45:00,,known,bird,,,
+audio\Glaucidium_radiatum\inat_331142698_1718657.wav,audio,Glaucidium radiatum,iNaturalist,331142698,cc-by-nc,"(c) David McCorquodale, some rights reserved (CC BY-NC)",20.7843180875,73.4742123714,2025-11-30,08:46:00,,known,bird,,,
+audio\Glaucidium_radiatum\inat_134240227_532726.wav,audio,Glaucidium radiatum,iNaturalist,134240227,cc-by-sa,"(c) Ganesh Mohan T, some rights reserved (CC BY-SA)",9.6741353941,76.3400962204,2022-09-09,05:30:00,,known,bird,,,
+audio\Glaucidium_radiatum\inat_202173025_926271.wav,audio,Glaucidium radiatum,iNaturalist,202173025,cc-by-sa,"(c) Ganesh Mohan T, some rights reserved (CC BY-SA)",9.7433767705,76.3027645399,2024-03-12,22:01:00,,known,bird,,,
+audio\Glaucidium_radiatum\inat_209706761_986230.wav,audio,Glaucidium radiatum,iNaturalist,209706761,cc-by,"(c) Alen Alex Pathisseril, some rights reserved (CC BY)",9.1372846283,76.7044460718,2024-04-27,00:01:00,,known,bird,,,
+audio\Glaucidium_radiatum\inat_228594800_1128551.wav,audio,Glaucidium radiatum,iNaturalist,228594800,cc-by,"(c) Ashwin, some rights reserved (CC BY)",10.0982591685,76.3648925722,2024-07-11,15:18:00,,known,bird,,,
+audio\Glaucidium_radiatum\inat_79165930_224308.wav,audio,Glaucidium radiatum,iNaturalist,79165930,cc-by,"(c) Firos AK, some rights reserved (CC BY)",11.5764801356,75.6319320202,2021-05-09,06:11:00,,known,bird,,,
+audio\Myophonus_horsfieldii\inat_102902690_336869.mp3,audio,Myophonus horsfieldii,iNaturalist,102902690,cc-by-nc,"(c) Kushal Damoor, some rights reserved (CC BY-NC)",18.4551829669,73.787775524,2021-12-12,06:33:00,,known,bird,,,
+audio\Myophonus_horsfieldii\inat_99355705_321260.mp3,audio,Myophonus horsfieldii,iNaturalist,99355705,cc-by-nc,"(c) Srujan H. Ogale, some rights reserved (CC BY-NC)",15.9647156,74.0035709,2021-10-25,21:20:00,,known,bird,,,
+audio\Myophonus_horsfieldii\inat_163657689_711886.mp3,audio,Myophonus horsfieldii,iNaturalist,163657689,cc-by-nc,"(c) dbeadle, some rights reserved (CC BY-NC)",10.1167927161,76.758534912,2023-03-27,11:14:00,,known,bird,,,
+audio\Myophonus_horsfieldii\inat_129540729_514904.mp3,audio,Myophonus horsfieldii,iNaturalist,129540729,cc0,no rights reserved,10.4454101539,76.8128677458,2022-05-21,07:25:00,,known,bird,,,
+audio\Myophonus_horsfieldii\inat_56489921_130710.mp3,audio,Myophonus horsfieldii,iNaturalist,56489921,cc-by-sa,"(c) Bala Subramanian, some rights reserved (CC BY-SA)",11.7749204691,78.2097052038,2019-08-03,15:54:08,,known,bird,,,
+audio\Myophonus_horsfieldii\inat_329179415_1707480.mp3,audio,Myophonus horsfieldii,iNaturalist,329179415,cc-by-nc,"(c) Arunraj Kedharam, some rights reserved (CC BY-NC)",11.4094429083,75.7398818806,2025-12-01,17:40:00,,known,bird,,,
+audio\Myophonus_horsfieldii\inat_396435801_2142995.mp3,audio,Myophonus horsfieldii,iNaturalist,396435801,cc-by-nc,"(c) Nirali Shah, some rights reserved (CC BY-NC)",10.0889328909,77.0595246926,2025-07-10,,,known,bird,,,
+audio\Myophonus_horsfieldii\inat_150100262_607294.wav,audio,Myophonus horsfieldii,iNaturalist,150100262,cc-by-nc,"(c) Anna, some rights reserved (CC BY-NC)",15.6711936323,73.7331526726,2023-03-03,07:41:00,,known,bird,,,
+audio\Myophonus_horsfieldii\inat_34450514_48564.wav,audio,Myophonus horsfieldii,iNaturalist,34450514,cc-by,"(c) T R Shankar Raman, some rights reserved (CC BY)",10.3302335,76.9599824,2019-10-16,17:56:29,,known,bird,,,
+audio\Myophonus_horsfieldii\inat_273675215_1401784.wav,audio,Myophonus horsfieldii,iNaturalist,273675215,cc-by-nc,"(c) Adarsh Ajay, some rights reserved (CC BY-NC)",9.244628123,76.9215488437,2025-04-25,11:47:00,,known,bird,,,
+audio\Myophonus_horsfieldii\inat_277031185_1428517.wav,audio,Myophonus horsfieldii,iNaturalist,277031185,cc-by,"(c) Alen A P, some rights reserved (CC BY)",9.2456067511,76.921226309,2025-04-26,12:25:00,,known,bird,,,
+audio\Myophonus_horsfieldii\inat_220869678_1080353.wav,audio,Myophonus horsfieldii,iNaturalist,220869678,cc-by-nc,"(c) Dinesh Sharma, some rights reserved (CC BY-NC)",19.4737104293,73.2679762448,2024-06-02,07:30:00,,known,bird,,,
+audio\Myophonus_horsfieldii\inat_412893473_2219820.wav,audio,Myophonus horsfieldii,iNaturalist,412893473,cc-by-nc,"(c) Paul Antony Mangaly, some rights reserved (CC BY-NC)",10.5116596439,76.6708997637,2026-11-05,05:44:00,,known,bird,,,
+audio\Myophonus_horsfieldii\inat_103093969_337677.wav,audio,Myophonus horsfieldii,iNaturalist,103093969,cc-by,"(c) Hopeland, some rights reserved (CC BY)",12.584000205,75.7186792267,2021-12-15,,,known,bird,,,
+audio\Gallus_sonneratii\inat_163657679_711881.mp3,audio,Gallus sonneratii,iNaturalist,163657679,cc-by-nc,"(c) dbeadle, some rights reserved (CC BY-NC)",10.1167927161,76.758534912,2023-03-27,11:14:00,,known,bird,,,
+audio\Gallus_sonneratii\inat_166480859_732054.mp3,audio,Gallus sonneratii,iNaturalist,166480859,cc-by-nc,"(c) dbeadle, some rights reserved (CC BY-NC)",10.0889090449,77.0615278633,2023-03-31,17:10:00,,known,bird,,,
+audio\Gallus_sonneratii\inat_162006763_699983.mp3,audio,Gallus sonneratii,iNaturalist,162006763,cc-by-nc,"(c) dbeadle, some rights reserved (CC BY-NC)",10.1233411025,76.7534923591,2023-03-25,13:47:00,,known,bird,,,
+audio\Gallus_sonneratii\inat_124865751_491446.mp3,audio,Gallus sonneratii,iNaturalist,124865751,cc-by-nc,"(c) Rajaram M R, some rights reserved (CC BY-NC)",12.9906441,75.6298124,2021-12-08,18:20:00,,known,bird,,,
+audio\Gallus_sonneratii\inat_198147157_887986.mp3,audio,Gallus sonneratii,iNaturalist,198147157,cc0,no rights reserved,9.3221647168,76.8084638907,2024-01-25,23:29:00,,known,bird,,,
+audio\Gallus_sonneratii\inat_210057884_989135.mp3,audio,Gallus sonneratii,iNaturalist,210057884,cc0,no rights reserved,9.3222258506,76.8084577358,2024-04-27,,,known,bird,,,
+audio\Gallus_sonneratii\inat_213642701_1018903.mp3,audio,Gallus sonneratii,iNaturalist,213642701,cc-by-nc,"(c) Paul Pop, some rights reserved (CC BY-NC)",10.1330483535,76.6867900973,2024-04-27,12:33:00,,known,bird,,,
+audio\Gallus_sonneratii\inat_17939821_26849.wav,audio,Gallus sonneratii,iNaturalist,17939821,cc-by-nc-sa,"(c) harshithjv, some rights reserved (CC BY-NC-SA)",12.8543147,77.5099453,2018-10-29,00:13:00,,known,bird,,,
+audio\Gallus_sonneratii\inat_317223505_1651350.wav,audio,Gallus sonneratii,iNaturalist,317223505,cc-by-nc,"(c) metalquip, some rights reserved (CC BY-NC)",20.2717885,79.3875706,2021-11-21,15:55:00,,known,bird,,,
+audio\Gallus_sonneratii\inat_161072111_692271.wav,audio,Gallus sonneratii,iNaturalist,161072111,cc-by-nc,"(c) Srushti Bokil, some rights reserved (CC BY-NC)",13.3695953111,77.6763717458,2023-03-24,08:46:00,,known,bird,,,
+audio\Gallus_sonneratii\inat_227922190_1124899.wav,audio,Gallus sonneratii,iNaturalist,227922190,cc-by,"(c) Ashwin A, some rights reserved (CC BY)",11.2927802727,76.3408857957,2024-07-07,10:11:00,,known,bird,,,
+audio\Gallus_sonneratii\inat_268881250_1363580.wav,audio,Gallus sonneratii,iNaturalist,268881250,cc-by-nc,"(c) Ritu, some rights reserved (CC BY-NC)",12.6775018061,77.9126297683,2025-04-06,,,known,bird,,,
+audio\Gallus_sonneratii\inat_218050717_1057397.wav,audio,Gallus sonneratii,iNaturalist,218050717,cc-by,"(c) Ashwin, some rights reserved (CC BY)",10.1298124875,76.68706242,2024-05-11,11:05:00,,known,bird,,,
+audio\Gallus_sonneratii\inat_237799064_1184758.wav,audio,Gallus sonneratii,iNaturalist,237799064,cc-by-nc,"(c) Dinesh Sharma, some rights reserved (CC BY-NC)",17.9174828583,73.7343243819,2024-05-12,11:16:00,,known,bird,,,
+audio\Gallus_sonneratii\inat_147870105_591732.wav,audio,Gallus sonneratii,iNaturalist,147870105,cc-by-nc,"(c) Anna, some rights reserved (CC BY-NC)",15.6718699247,73.7327885628,2019-02-04,,,known,bird,,,
+audio\Gallus_sonneratii\inat_237799049_1184752.wav,audio,Gallus sonneratii,iNaturalist,237799049,cc-by-nc,"(c) Dinesh Sharma, some rights reserved (CC BY-NC)",17.9174828583,73.7343243819,2024-05-05,11:16:00,,known,bird,,,
+audio\Gallus_sonneratii\inat_303383825_1591765.wav,audio,Gallus sonneratii,iNaturalist,303383825,cc-by-nc,"(c) Ritu, some rights reserved (CC BY-NC)",12.67402403,78.0435493961,2025-08-02,,,known,bird,,,
+audio\Gallus_sonneratii\inat_303383980_1591767.wav,audio,Gallus sonneratii,iNaturalist,303383980,cc-by-nc,"(c) Ritu, some rights reserved (CC BY-NC)",12.6740986104,78.043731451,2025-08-02,,,known,bird,,,
+audio\Centropus_sinensis\inat_175308874_779706.mp3,audio,Centropus sinensis,iNaturalist,175308874,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.0587630724,76.328054443,2023-07-19,08:03:00,,known,bird,,,
+audio\Centropus_sinensis\inat_82987003_253332.mp3,audio,Centropus sinensis,iNaturalist,82987003,cc-by-nc,"(c) Samrudh Nandagopal, some rights reserved (CC BY-NC)",13.0656371831,80.160776563,2021-05-21,,,known,bird,,,
+audio\Centropus_sinensis\inat_162006769_699990.mp3,audio,Centropus sinensis,iNaturalist,162006769,cc-by-nc,"(c) dbeadle, some rights reserved (CC BY-NC)",10.1233411025,76.7534923591,2023-03-25,13:47:00,,known,bird,,,
+audio\Centropus_sinensis\inat_359507916_1935422.mp3,audio,Centropus sinensis,iNaturalist,359507916,cc-by-nc,"(c) Ananya Elsa James, some rights reserved (CC BY-NC)",28.7291310714,77.3384144157,2026-05-08,,,known,bird,,,
+audio\Centropus_sinensis\inat_174303504_775700.mp3,audio,Centropus sinensis,iNaturalist,174303504,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.0587317108,76.3281305507,2023-07-22,16:23:00,,known,bird,,,
+audio\Centropus_sinensis\inat_296386399_1560951.mp3,audio,Centropus sinensis,iNaturalist,296386399,cc-by,"(c) Nandan Sreejith, some rights reserved (CC BY)",10.0587843771,76.3280524935,2025-07-08,05:44:00,,known,bird,,,
+audio\Centropus_sinensis\inat_110639919_386890.mp3,audio,Centropus sinensis,iNaturalist,110639919,cc0,no rights reserved,18.4884015199,73.8424573839,2022-04-06,06:10:00,,known,bird,,,
+audio\Centropus_sinensis\inat_174303395_775698.mp3,audio,Centropus sinensis,iNaturalist,174303395,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.058751188,76.3280839473,2023-07-22,16:23:00,,known,bird,,,
+audio\Centropus_sinensis\inat_80557724_236319.mp3,audio,Centropus sinensis,iNaturalist,80557724,cc-by-nc,"(c) Ashitha. K. A, some rights reserved (CC BY-NC)",10.3909409275,76.29815083,2021-05-28,08:29:00,,known,bird,,,
+audio\Centropus_sinensis\inat_141133205_559276.mp3,audio,Centropus sinensis,iNaturalist,141133205,cc-by-nc,"(c) Tushar Agarwal, some rights reserved (CC BY-NC)",21.3038566523,81.63911663,2022-11-05,11:45:18,,known,bird,,,
+audio\Centropus_sinensis\inat_278485498_1440765.wav,audio,Centropus sinensis,iNaturalist,278485498,cc-by-nc,"(c) Adarsh Ajay, some rights reserved (CC BY-NC)",9.2044148483,76.7717261996,2025-04-25,08:02:00,,known,bird,,,
+audio\Centropus_sinensis\inat_218284931_1059643.wav,audio,Centropus sinensis,iNaturalist,218284931,cc-by-nc,"(c) aNat, some rights reserved (CC BY-NC)",31.2791826882,75.0903534517,2024-05-26,09:06:00,,known,bird,,,
+audio\Centropus_sinensis\inat_341656873_1794571.wav,audio,Centropus sinensis,iNaturalist,341656873,cc-by-nc,"(c) Joe Franckiewicz, some rights reserved (CC BY-NC)",12.9480061311,77.5810292736,2026-03-06,13:25:00,,known,bird,,,
+audio\Centropus_sinensis\inat_337645089_1760254.wav,audio,Centropus sinensis,iNaturalist,337645089,cc-by-nc,"(c) aegolius99, some rights reserved (CC BY-NC)",23.1959623283,72.6435853913,2026-02-06,08:37:00,,known,bird,,,
+audio\Centropus_sinensis\inat_163102444_707975.wav,audio,Centropus sinensis,iNaturalist,163102444,cc-by-nc,"(c) metalquip, some rights reserved (CC BY-NC)",19.94859579,78.40065555,2023-05-22,17:24:28,,known,bird,,,
+audio\Centropus_sinensis\inat_357066433_1916462.wav,audio,Centropus sinensis,iNaturalist,357066433,cc-by-nc,"(c) Bipasha David, some rights reserved (CC BY-NC)",25.4099366418,81.8514567241,2026-04-26,07:43:00,,known,bird,,,
+audio\Centropus_sinensis\inat_260024054_1295606.wav,audio,Centropus sinensis,iNaturalist,260024054,cc-by-nc,"(c) Shilpa Gadgil, some rights reserved (CC BY-NC)",20.985822618,75.5690122728,2025-01-27,10:58:00,,known,bird,,,
+audio\Centropus_sinensis\inat_170050242_754607.wav,audio,Centropus sinensis,iNaturalist,170050242,cc-by-nc,"(c) Srushti Bokil, some rights reserved (CC BY-NC)",12.9876522871,77.7461366728,2023-06-29,07:40:00,,known,bird,,,
+audio\Centropus_sinensis\inat_320114129_1664126.wav,audio,Centropus sinensis,iNaturalist,320114129,cc-by-nc,"(c) Ajay Sarvagnam, some rights reserved (CC BY-NC)",20.2019001248,85.7960647845,2025-10-05,05:26:00,,known,bird,,,
+audio\Ratufa_indica\inat_72181113_177757.mp3,audio,Ratufa indica,iNaturalist,72181113,cc-by,"(c) Stuart Fisher, some rights reserved (CC BY)",10.053357,77.073674,2006-02-11,,,known,mammal,,,
+audio\Ratufa_indica\inat_259724153_1293625.mp3,audio,Ratufa indica,iNaturalist,259724153,cc-by-nc,"(c) Aditya Satish, some rights reserved (CC BY-NC)",15.7329907171,73.9939428493,2025-01-27,08:49:00,,known,mammal,,,
+audio\Ratufa_indica\inat_72024981_176703.wav,audio,Ratufa indica,iNaturalist,72024981,cc-by-sa,"(c) Manoj Karingamadathil, some rights reserved (CC BY-SA)",11.4986474211,76.1124475262,2021-03-13,06:43:00,,known,mammal,,,
+audio\Ratufa_indica\inat_141141060_559343.wav,audio,Ratufa indica,iNaturalist,141141060,cc-by-nc-sa,"(c) harshithjv, some rights reserved (CC BY-NC-SA)",13.832833,74.8020067,2022-10-28,11:31:00,,known,mammal,,,
+audio\Ratufa_indica\inat_64855461_148669.wav,audio,Ratufa indica,iNaturalist,64855461,cc-by,"(c) P Jeganathan, some rights reserved (CC BY)",11.2309681,76.7394237,2020-10-05,19:31:00,,known,mammal,,,
+audio\Ratufa_indica\inat_318185450_1655478.wav,audio,Ratufa indica,iNaturalist,318185450,cc-by-nc,"(c) metalquip, some rights reserved (CC BY-NC)",15.292001,74.520861,2023-03-14,08:15:00,,known,mammal,,,
+audio\Ratufa_indica\inat_198566338_890843.wav,audio,Ratufa indica,iNaturalist,198566338,cc-by,"(c) Karthik Thrikkadeeri, some rights reserved (CC BY)",11.4186867,76.7308864,2023-11-24,08:00:00,,known,mammal,,,
+audio\Ratufa_indica\inat_68747026_161139.wav,audio,Ratufa indica,iNaturalist,68747026,cc-by-nc,"(c) J. Burke Korol, some rights reserved (CC BY-NC)",11.98261,75.95156,2019-03-01,09:11:00,,known,mammal,,,
+audio\Ratufa_indica\inat_126803617_502069.wav,audio,Ratufa indica,iNaturalist,126803617,cc-by-nc,"(c) abhijith_av, some rights reserved (CC BY-NC)",11.6685755842,76.3150476497,2022-04-20,18:22:00,,known,mammal,,,
+audio\Ratufa_indica\inat_318185477_1655487.wav,audio,Ratufa indica,iNaturalist,318185477,cc-by-nc,"(c) metalquip, some rights reserved (CC BY-NC)",15.292001,74.520861,2023-03-14,08:15:00,,known,mammal,,,
+audio\Ratufa_indica\inat_202000880_924926.wav,audio,Ratufa indica,iNaturalist,202000880,cc-by,"(c) Tejas M, some rights reserved (CC BY)",13.1322554783,75.4470671341,2024-03-08,08:24:00,,known,mammal,,,
+audio\Ratufa_indica\inat_91531460_292839.wav,audio,Ratufa indica,iNaturalist,91531460,cc-by-nc,"(c) Aravind_PS, some rights reserved (CC BY-NC)",10.2315994031,77.4898428869,2021-08-17,18:04:00,,known,mammal,,,
+audio\Ratufa_indica\inat_152492920_625262.wav,audio,Ratufa indica,iNaturalist,152492920,cc-by,"(c) Karthik Thrikkadeeri, some rights reserved (CC BY)",9.443211,77.082034,2023-01-27,16:58:00,,known,mammal,,,
+audio\Ratufa_indica\inat_278328276_1439413.wav,audio,Ratufa indica,iNaturalist,278328276,cc-by-nc,"(c) Ankush Sahani, some rights reserved (CC BY-NC)",15.3639854518,74.2002536729,2025-04-28,,,known,mammal,,,
+audio\Funambulus_tristriatus\inat_151120744_614772.mp3,audio,Funambulus tristriatus,iNaturalist,151120744,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.0587868413,76.3283947483,2023-03-14,15:06:00,,known,mammal,,,
+audio\Funambulus_tristriatus\inat_260222824_1297093.mp3,audio,Funambulus tristriatus,iNaturalist,260222824,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.0588226955,76.3280035143,2025-01-26,09:17:00,,known,mammal,,,
+audio\Funambulus_tristriatus\inat_151810564_619642.mp3,audio,Funambulus tristriatus,iNaturalist,151810564,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.0587290698,76.3281349093,2023-03-21,13:45:31,,known,mammal,,,
+audio\Funambulus_tristriatus\inat_151810608_619643.mp3,audio,Funambulus tristriatus,iNaturalist,151810608,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.0587574604,76.3281359151,2023-03-21,,,known,mammal,,,
+audio\Funambulus_tristriatus\inat_151276365_615715.mp3,audio,Funambulus tristriatus,iNaturalist,151276365,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.0587709954,76.3279008865,2023-03-16,08:09:00,,known,mammal,,,
+audio\Funambulus_tristriatus\inat_260222825_1297092.mp3,audio,Funambulus tristriatus,iNaturalist,260222825,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.0587688836,76.3280253583,2025-01-26,09:17:00,,known,mammal,,,
+audio\Funambulus_tristriatus\inat_151280761_615741.mp3,audio,Funambulus tristriatus,iNaturalist,151280761,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.0588581477,76.3280873001,2023-03-16,15:02:00,,known,mammal,,,
+audio\Funambulus_tristriatus\inat_156205744_653376.mp3,audio,Funambulus tristriatus,iNaturalist,156205744,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.05779152,76.3281144574,2023-04-23,12:31:00,,known,mammal,,,
+audio\Funambulus_tristriatus\inat_133155249_529399.mp3,audio,Funambulus tristriatus,iNaturalist,133155249,cc0,no rights reserved,9.3219360789,76.8088772893,2022-09-01,06:10:00,,known,mammal,,,
+audio\Funambulus_tristriatus\inat_247899377_1232125.wav,audio,Funambulus tristriatus,iNaturalist,247899377,cc-by,"(c) Ashwin A, some rights reserved (CC BY)",10.0982591685,76.3648925722,2024-10-18,18:05:00,,known,mammal,,,
+audio\Funambulus_tristriatus\inat_167177845_736790.wav,audio,Funambulus tristriatus,iNaturalist,167177845,cc-by-nc,"(c) Sidharth S Kumar, some rights reserved (CC BY-NC)",9.5322266355,76.5455500782,2023-06-13,,,known,mammal,,,
+audio\Funambulus_tristriatus\inat_107863735_365114.wav,audio,Funambulus tristriatus,iNaturalist,107863735,cc-by-nc-sa,"(c) harshithjv, some rights reserved (CC BY-NC-SA)",12.8389079116,74.9874112047,2022-03-04,,,known,mammal,,,
+audio\Funambulus_tristriatus\inat_56106790_129317.wav,audio,Funambulus tristriatus,iNaturalist,56106790,cc-by-nc,"(c) Suyash Sawant, some rights reserved (CC BY-NC)",16.9942966871,73.3041826263,2020-06-26,13:05:00,,known,mammal,,,
+audio\Funambulus_tristriatus\inat_58929221_135114.wav,audio,Funambulus tristriatus,iNaturalist,58929221,cc-by-nc,"(c) Harikrishnan C P, some rights reserved (CC BY-NC)",10.6725823,75.992221,2020-09-08,12:07:09,,known,mammal,,,
+audio\Funambulus_tristriatus\inat_92089144_295142.wav,audio,Funambulus tristriatus,iNaturalist,92089144,cc-by-sa,"(c) Hrishikesh Bhaskaran, some rights reserved (CC BY-SA)",11.43727803,75.89436419,2021-08-22,17:48:28,,known,mammal,,,
+audio\Funambulus_tristriatus\inat_67034106_155176.wav,audio,Funambulus tristriatus,iNaturalist,67034106,cc-by,"(c) Navaneeth Sini George, some rights reserved (CC BY)",9.5761211433,76.4373802766,2020-12-25,09:11:00,,known,mammal,,,
+audio\Funambulus_tristriatus\inat_96358939_310106.wav,audio,Funambulus tristriatus,iNaturalist,96358939,cc-by-sa,"(c) Manoj Karingamadathil, some rights reserved (CC BY-SA)",11.8554293087,75.3748812068,2021-09-26,,,known,mammal,,,
+audio\Funambulus_tristriatus\inat_91493045_292708.wav,audio,Funambulus tristriatus,iNaturalist,91493045,cc-by-nc,"(c) Aravind_PS, some rights reserved (CC BY-NC)",11.2869633053,76.2717577647,2019-05-04,12:36:00,,known,mammal,,,
+audio\Pseudophilautus_wynaadensis\inat_164013325_714516.mp3,audio,Pseudophilautus wynaadensis,iNaturalist,164013325,cc0,no rights reserved,9.3217304308,76.8088108791,2023-05-27,21:24:00,,known,amphibian,,,
+audio\Pseudophilautus_wynaadensis\inat_220942015_1080768.mp3,audio,Pseudophilautus wynaadensis,iNaturalist,220942015,cc-by-nc,"(c) Anoop Nair, some rights reserved (CC BY-NC)",12.4587683455,75.2978980914,2024-06-07,00:09:00,,known,amphibian,,,
+audio\Pseudophilautus_wynaadensis\inat_250749627_1245942.mp3,audio,Pseudophilautus wynaadensis,iNaturalist,250749627,cc-by,"(c) Oleg Kosterin, some rights reserved (CC BY)",10.0950183,76.93196945,2024-06-03,19:22:00,,known,amphibian,,,
+audio\Pseudophilautus_wynaadensis\inat_243900829_1210772.mp3,audio,Pseudophilautus wynaadensis,iNaturalist,243900829,cc-by,"(c) Ashwin, some rights reserved (CC BY)",10.0982591685,76.3648925722,2024-09-24,23:53:00,,known,amphibian,,,
+audio\Pseudophilautus_wynaadensis\inat_116715826_435555.mp3,audio,Pseudophilautus wynaadensis,iNaturalist,116715826,cc-by,"(c) Afsar Nayakkan, some rights reserved (CC BY)",11.9446843155,75.3849381208,2022-05-12,22:06:58,,known,amphibian,,,
+audio\Pseudophilautus_wynaadensis\inat_218190994_1058875.mp3,audio,Pseudophilautus wynaadensis,iNaturalist,218190994,cc0,no rights reserved,9.3188555556,76.8081194444,2024-05-25,22:53:00,,known,amphibian,,,
+audio\Pseudophilautus_wynaadensis\inat_121965766_473004.mp3,audio,Pseudophilautus wynaadensis,iNaturalist,121965766,cc-by,"(c) Seema Merchant, some rights reserved (CC BY)",9.6471570275,77.1766227321,2022-06-14,21:22:03,,known,amphibian,,,
+audio\Pseudophilautus_wynaadensis\inat_284810890_1490040.mp3,audio,Pseudophilautus wynaadensis,iNaturalist,284810890,cc-by,"(c) Ashwin A, some rights reserved (CC BY)",10.7641402158,76.2485742196,2025-05-28,19:18:00,,known,amphibian,,,
+audio\Pseudophilautus_wynaadensis\inat_292815929_1542183.mp3,audio,Pseudophilautus wynaadensis,iNaturalist,292815929,cc-by,"(c) Ashwin A, some rights reserved (CC BY)",10.7626784383,76.274355948,2025-06-25,20:02:00,,known,amphibian,,,
+audio\Pseudophilautus_wynaadensis\inat_397375298_2146979.wav,audio,Pseudophilautus wynaadensis,iNaturalist,397375298,cc-by-nc,"(c) Abhishek Jamalabad, some rights reserved (CC BY-NC)",13.4587486,74.9911459,2014-06-15,12:14:00,,known,amphibian,,,
+audio\Pseudophilautus_wynaadensis\inat_397375307_2146980.wav,audio,Pseudophilautus wynaadensis,iNaturalist,397375307,cc-by-nc,"(c) Abhishek Jamalabad, some rights reserved (CC BY-NC)",12.6595958,75.6079223,2014-06-30,12:14:00,,known,amphibian,,,
+audio\Pseudophilautus_wynaadensis\inat_214788001_1029404.wav,audio,Pseudophilautus wynaadensis,iNaturalist,214788001,cc-by,"(c) Ashwin, some rights reserved (CC BY)",10.0982591685,76.3648925722,2024-05-10,19:33:00,,known,amphibian,,,
+audio\Pseudophilautus_wynaadensis\inat_397375317_2146981.wav,audio,Pseudophilautus wynaadensis,iNaturalist,397375317,cc-by-nc,"(c) Abhishek Jamalabad, some rights reserved (CC BY-NC)",12.6657601,75.3688771,2014-06-25,12:14:00,,known,amphibian,,,
+audio\Pseudophilautus_wynaadensis\inat_168076534_743201.wav,audio,Pseudophilautus wynaadensis,iNaturalist,168076534,cc-by,"(c) P Jeganathan, some rights reserved (CC BY)",10.3269730392,76.9553966448,2023-06-18,18:50:00,,known,amphibian,,,
+audio\Pseudophilautus_wynaadensis\inat_221466240_1084515.wav,audio,Pseudophilautus wynaadensis,iNaturalist,221466240,cc-by,"(c) Ashwin, some rights reserved (CC BY)",10.545588,76.273109,2024-06-09,07:30:00,,known,amphibian,,,
+audio\Indopurana_cheeveeda\inat_233446928_1151171.mp3,audio,Indopurana cheeveeda,iNaturalist,233446928,cc-by-nc,"(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC)",10.0592239233,76.3284621388,2024-08-02,14:19:00,,known,insect,,,
+audio\Indopurana_cheeveeda\inat_299504596_1575441.mp3,audio,Indopurana cheeveeda,iNaturalist,299504596,cc-by,"(c) 🪶🐾☘️Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY)",10.0588301059,76.3281123263,2025-07-18,20:55:00,,known,insect,,,
+audio\Indopurana_cheeveeda\inat_131308688_522440.wav,audio,Indopurana cheeveeda,iNaturalist,131308688,cc-by-nc-sa,"(c) harshithjv, some rights reserved (CC BY-NC-SA)",12.9012912838,74.9856806899,2022-08-18,08:46:00,,known,insect,,,
+audio\Indopurana_cheeveeda\inat_226650587_1118437.wav,audio,Indopurana cheeveeda,iNaturalist,226650587,cc-by,"(c) Ashwin A, some rights reserved (CC BY)",10.0982591685,76.3648925722,2024-07-02,15:56:00,,known,insect,,,
+audio\Indopurana_cheeveeda\inat_47366750_96484.wav,audio,Indopurana cheeveeda,iNaturalist,47366750,cc-by,"(c) renjus box, some rights reserved (CC BY)",9.79044681,76.30463176,2020-05-26,09:43:35,,known,insect,,,
+audio\Indopurana_cheeveeda\inat_277105653_1429203.wav,audio,Indopurana cheeveeda,iNaturalist,277105653,cc-by,"(c) Alen A P, some rights reserved (CC BY)",9.1652420241,76.8040281609,2025-04-27,15:02:00,,known,insect,,,
+audio\Indopurana_cheeveeda\inat_272874446_1395022.wav,audio,Indopurana cheeveeda,iNaturalist,272874446,cc-by,"(c) Ashwin A, some rights reserved (CC BY)",10.0982591685,76.3648925722,2025-04-25,07:26:00,,known,insect,,,
+audio\Indopurana_cheeveeda\inat_272874357_1395021.wav,audio,Indopurana cheeveeda,iNaturalist,272874357,cc-by,"(c) Ashwin A, some rights reserved (CC BY)",10.0982591685,76.3648925722,2025-04-25,07:18:00,,known,insect,,,
+audio\Indopurana_cheeveeda\inat_274662397_1412127.wav,audio,Indopurana cheeveeda,iNaturalist,274662397,cc-by,"(c) Ashwin A, some rights reserved (CC BY)",9.964767,76.840443,2025-04-27,14:50:00,,known,insect,,,
+audio\Indopurana_cheeveeda\inat_225781820_1112750.wav,audio,Indopurana cheeveeda,iNaturalist,225781820,cc-by,"(c) Ashwin A, some rights reserved (CC BY)",9.9685910601,76.2841875851,2024-06-28,15:54:00,,known,insect,,,
+audio\Strix_ocellata\inat_334890193_1742072.wav,audio,Strix ocellata,iNaturalist,334890193,cc-by-nc,"(c) A Emmerson, some rights reserved (CC BY-NC)",23.7161570038,81.022656567,2025-10-23,17:35:00,,unknown,bird,,,
+audio\Strix_ocellata\inat_392117264_2123195.wav,audio,Strix ocellata,iNaturalist,392117264,cc-by,"(c) Firos AK, some rights reserved (CC BY)",11.5773879861,75.6308101863,2026-08-17,21:16:00,,unknown,bird,,,
+audio\Strix_ocellata\inat_92915885_298846.wav,audio,Strix ocellata,iNaturalist,92915885,cc-by-nc,"(c) Vivek Kumar Patel, some rights reserved (CC BY-NC)",21.8103726558,83.3095916727,2021-07-21,07:19:00,,unknown,bird,,,
+audio\Strix_ocellata\inat_92915884_298845.wav,audio,Strix ocellata,iNaturalist,92915884,cc-by-nc,"(c) Vivek Kumar Patel, some rights reserved (CC BY-NC)",21.8105557183,83.3099547669,2021-08-28,08:49:00,,unknown,bird,,,
+audio\Strix_ocellata\inat_77745869_213475.wav,audio,Strix ocellata,iNaturalist,77745869,cc-by-nc,"(c) Dr Adil A, some rights reserved (CC BY-NC)",10.6107689479,76.1960857362,2021-04-20,20:49:00,,unknown,bird,,,
+audio\Strix_ocellata\inat_337347633_1758084.wav,audio,Strix ocellata,iNaturalist,337347633,cc-by-nc,"(c) A Emmerson, some rights reserved (CC BY-NC)",23.7391715197,81.0371209484,2025-10-26,03:33:00,,unknown,bird,,,
+audio\Strix_ocellata\inat_331148069_1719192.wav,audio,Strix ocellata,iNaturalist,331148069,cc-by-nc,"(c) David McCorquodale, some rights reserved (CC BY-NC)",20.9106502578,73.6393737018,2025-11-30,18:38:00,,unknown,bird,,,
+audio\Strix_ocellata\inat_338081827_1763192.wav,audio,Strix ocellata,iNaturalist,338081827,cc-by-nc,"(c) S Yashas, some rights reserved (CC BY-NC)",13.2759078616,77.195014134,2026-02-10,20:49:00,,unknown,bird,,,
+audio\Strix_ocellata\inat_92915813_298812.wav,audio,Strix ocellata,iNaturalist,92915813,cc-by-nc,"(c) Vivek Kumar Patel, some rights reserved (CC BY-NC)",21.8100631319,83.3092546051,2021-08-28,18:21:00,,unknown,bird,,,
+audio\Strix_ocellata\inat_247924572_1232232.wav,audio,Strix ocellata,iNaturalist,247924572,cc-by-nc,"(c) Vijayalakshmi, some rights reserved (CC BY-NC)",12.046612007,76.626830399,2024-10-18,18:15:00,,unknown,bird,,,
+audio\Strix_ocellata\inat_154270011_638353.wav,audio,Strix ocellata,iNaturalist,154270011,cc-by-nc,"(c) Michaelsen, some rights reserved (CC BY-NC)",12.3777884835,76.662315031,2023-04-10,19:24:00,,unknown,bird,,,
+audio\Muntiacus_vaginalis\inat_360054295_1939551.mp3,audio,Muntiacus vaginalis,iNaturalist,360054295,cc-by-nc,"(c) Kapish Garg, some rights reserved (CC BY-NC)",31.4189444979,76.7354179546,2026-05-10,06:38:00,,unknown,mammal,,,
+audio\Muntiacus_vaginalis\inat_362038909_1954588.mp3,audio,Muntiacus vaginalis,iNaturalist,362038909,cc-by-nc,"(c) cool_nature, some rights reserved (CC BY-NC)",22.1936694082,80.6400581445,2026-04-10,17:09:00,,unknown,mammal,,,
+audio\Muntiacus_vaginalis\inat_369874444_2011098.wav,audio,Muntiacus vaginalis,iNaturalist,369874444,cc-by-nc,"(c) Kapish Garg, some rights reserved (CC BY-NC)",31.4177602504,76.7359634489,2026-06-09,05:24:00,,unknown,mammal,,,
+audio\Muntiacus_vaginalis\inat_362240486_1956208.wav,audio,Muntiacus vaginalis,iNaturalist,362240486,cc-by-nc,"(c) cool_nature, some rights reserved (CC BY-NC)",18.3629094513,73.7331805006,2026-05-17,09:00:00,,unknown,mammal,,,
+audio\Muntiacus_vaginalis\inat_198816026_892734.wav,audio,Muntiacus vaginalis,iNaturalist,198816026,cc-by,"(c) P Jeganathan, some rights reserved (CC BY)",11.4307350529,76.8591740727,2024-02-09,21:41:00,,unknown,mammal,,,
+audio\Muntiacus_vaginalis\inat_318664571_1657511.wav,audio,Muntiacus vaginalis,iNaturalist,318664571,cc-by-nc,"(c) capepolly, some rights reserved (CC BY-NC)",26.5787829688,93.4064243501,2025-04-07,06:48:00,,unknown,mammal,,,
+audio\Muntiacus_vaginalis\inat_93876089_302207.wav,audio,Muntiacus vaginalis,iNaturalist,93876089,cc-by-nc,"(c) Karan Matalia, some rights reserved (CC BY-NC)",26.8907262579,88.3989946248,2021-02-22,23:36:00,,unknown,mammal,,,
+audio\Muntiacus_vaginalis\inat_340302954_1781052.wav,audio,Muntiacus vaginalis,iNaturalist,340302954,cc-by-nc-sa,"(c) Shivam Bhatt, some rights reserved (CC BY-NC-SA)",20.905,73.655,2026-02-18,10:44:00,,unknown,mammal,,,
+audio\Muntiacus_vaginalis\inat_359107177_1984438.wav,audio,Muntiacus vaginalis,iNaturalist,359107177,cc-by-nc,"(c) Kapish Garg, some rights reserved (CC BY-NC)",31.4230911062,76.7356026918,2026-05-07,06:43:00,,unknown,mammal,,,
+audio\Muntiacus_vaginalis\inat_292336419_1539731.wav,audio,Muntiacus vaginalis,iNaturalist,292336419,cc-by,"(c) Arbor Chetia, some rights reserved (CC BY)",11.4226491922,76.8619424738,2025-05-20,21:30:00,,unknown,mammal,,,
+audio\Ocyceros_griseus\inat_236648467_1167388.mp3,audio,Ocyceros griseus,iNaturalist,236648467,cc-by-nc,"(c) sarath6725, some rights reserved (CC BY-NC)",9.393854463,76.8497736924,2024-08-19,07:55:00,,unknown,bird,,,
+audio\Ocyceros_griseus\inat_266246258_1343327.mp3,audio,Ocyceros griseus,iNaturalist,266246258,cc-by-nc,"(c) P. S. Sivaprasad, some rights reserved (CC BY-NC)",10.4453119,76.9822435,1992-10-15,,,unknown,bird,,,
+audio\Ocyceros_griseus\inat_408502462_2197431.mp3,audio,Ocyceros griseus,iNaturalist,408502462,cc-by-nc,"(c) Mandar Gaude, some rights reserved (CC BY-NC)",15.4057808,73.9796151,2026-10-04,07:35:00,,unknown,bird,,,
+audio\Ocyceros_griseus\inat_213642725_1018914.mp3,audio,Ocyceros griseus,iNaturalist,213642725,cc-by-nc,"(c) Paul Pop, some rights reserved (CC BY-NC)",10.1315480781,76.685447054,2024-04-27,09:58:00,,unknown,bird,,,
+audio\Ocyceros_griseus\inat_135353522_536985.mp3,audio,Ocyceros griseus,iNaturalist,135353522,cc0,no rights reserved,9.3217862046,76.8088695779,2022-09-17,07:03:00,,unknown,bird,,,
+audio\Ocyceros_griseus\inat_407466096_2192563.mp3,audio,Ocyceros griseus,iNaturalist,407466096,cc-by-nc,"(c) Mandar Gaude, some rights reserved (CC BY-NC)",14.9760305,74.2061931,2026-10-07,08:47:00,,unknown,bird,,,
+audio\Ocyceros_griseus\inat_65406993_150273.mp3,audio,Ocyceros griseus,iNaturalist,65406993,cc-by-nc,"(c) Ashwit Shetty, some rights reserved (CC BY-NC)",13.5800433333,74.9345516667,2020-10-26,09:33:00,,unknown,bird,,,
+audio\Ocyceros_griseus\inat_134410100_533462.mp3,audio,Ocyceros griseus,iNaturalist,134410100,cc0,no rights reserved,9.321785212,76.8088246509,2022-09-10,17:36:00,,unknown,bird,,,
+audio\Ocyceros_griseus\inat_218052963_1057421.wav,audio,Ocyceros griseus,iNaturalist,218052963,cc-by,"(c) Ashwin, some rights reserved (CC BY)",10.1298124875,76.68706242,2024-05-11,08:55:00,,unknown,bird,,,
+audio\Ocyceros_griseus\inat_149298643_601549.wav,audio,Ocyceros griseus,iNaturalist,149298643,cc-by-sa,"(c) premchand, some rights reserved (CC BY-SA)",11.3066329637,76.4477507025,2023-02-12,09:53:00,,unknown,bird,,,
+audio\Ocyceros_griseus\inat_248449704_1234875.wav,audio,Ocyceros griseus,iNaturalist,248449704,cc-by-nc,"(c) shivaprakash, some rights reserved (CC BY-NC)",13.47709,75.0177302,2024-10-19,15:32:00,,unknown,bird,,,
+audio\Ocyceros_griseus\inat_97981575_315599.wav,audio,Ocyceros griseus,iNaturalist,97981575,cc0,no rights reserved,12.9183415546,75.6731733307,2021-10-12,11:56:00,,unknown,bird,,,
+audio\Ocyceros_griseus\inat_367926318_1998434.wav,audio,Ocyceros griseus,iNaturalist,367926318,cc-by,"(c) Ashwin A, some rights reserved (CC BY)",10.1391167857,76.6853290424,2026-05-23,10:55:00,,unknown,bird,,,
+audio\Ocyceros_griseus\inat_72025457_176713.wav,audio,Ocyceros griseus,iNaturalist,72025457,cc-by-sa,"(c) Manoj Karingamadathil, some rights reserved (CC BY-SA)",11.4986474211,76.1124475262,2021-03-13,06:48:00,,unknown,bird,,,
+audio\Ocyceros_griseus\inat_269635732_1369234.wav,audio,Ocyceros griseus,iNaturalist,269635732,cc0,no rights reserved,14.1847633333,74.800675,2024-06-16,18:00:00,,unknown,bird,,,
+audio\Ocyceros_griseus\inat_313348142_1633880.wav,audio,Ocyceros griseus,iNaturalist,313348142,cc-by-nc,"(c) Gaurav S. Soman., some rights reserved (CC BY-NC)",13.1227552161,74.9933205172,2025-09-12,,,unknown,bird,,,
+audio\Ocyceros_griseus\inat_377372428_2053116.wav,audio,Ocyceros griseus,iNaturalist,377372428,cc-by-nc,"(c) Anjoe Shaiju, some rights reserved (CC BY-NC)",10.5306755462,76.3710623235,2026-07-02,13:16:00,,unknown,bird,,,
+audio\Ocyceros_griseus\inat_70260719_167206.wav,audio,Ocyceros griseus,iNaturalist,70260719,cc-by-nc,"(c) J. Burke Korol, some rights reserved (CC BY-NC)",12.2465944957,75.8042561902,2019-02-27,,,unknown,bird,,,
+audio\Ocyceros_griseus\inat_103094252_337683.wav,audio,Ocyceros griseus,iNaturalist,103094252,cc-by,"(c) Hopeland, some rights reserved (CC BY)",12.5827278328,75.7915861641,2021-12-15,,,unknown,bird,,,
+noise\esc50\1-101296-A-19.wav,audio,,ESC-50,1-101296-A-19.wav,CC BY-NC 3.0,,,,,,,,,thunderstorm,weather,1.0
+noise\esc50\1-101296-B-19.wav,audio,,ESC-50,1-101296-B-19.wav,CC BY-NC 3.0,,,,,,,,,thunderstorm,weather,1.0
+noise\esc50\1-115521-A-19.wav,audio,,ESC-50,1-115521-A-19.wav,CC BY-NC 3.0,,,,,,,,,thunderstorm,weather,1.0
+noise\esc50\1-116765-A-41.wav,audio,,ESC-50,1-116765-A-41.wav,CC BY-NC 3.0,,,,,,,,,chainsaw,anthropogenic,1.0
+noise\esc50\1-11687-A-47.wav,audio,,ESC-50,1-11687-A-47.wav,CC BY-NC 3.0,,,,,,,,,airplane,anthropogenic,1.0
+noise\esc50\1-118559-A-17.wav,audio,,ESC-50,1-118559-A-17.wav,CC BY-NC 3.0,,,,,,,,,pouring_water,environment,1.0
+noise\esc50\1-12653-A-15.wav,audio,,ESC-50,1-12653-A-15.wav,CC BY-NC 3.0,,,,,,,,,water_drops,weather,1.0
+noise\esc50\1-12654-B-15.wav,audio,,ESC-50,1-12654-B-15.wav,CC BY-NC 3.0,,,,,,,,,water_drops,weather,1.0
+noise\esc50\1-16746-A-15.wav,audio,,ESC-50,1-16746-A-15.wav,CC BY-NC 3.0,,,,,,,,,water_drops,weather,1.0
+noise\esc50\1-17150-A-12.wav,audio,,ESC-50,1-17150-A-12.wav,CC BY-NC 3.0,,,,,,,,,crackling_fire,environment,1.0
+noise\esc50\1-172649-A-40.wav,audio,,ESC-50,1-172649-A-40.wav,CC BY-NC 3.0,,,,,,,,,helicopter,anthropogenic,1.0
+noise\esc50\1-172649-B-40.wav,audio,,ESC-50,1-172649-B-40.wav,CC BY-NC 3.0,,,,,,,,,helicopter,anthropogenic,1.0
+noise\esc50\1-172649-C-40.wav,audio,,ESC-50,1-172649-C-40.wav,CC BY-NC 3.0,,,,,,,,,helicopter,anthropogenic,1.0
+noise\esc50\1-172649-E-40.wav,audio,,ESC-50,1-172649-E-40.wav,CC BY-NC 3.0,,,,,,,,,helicopter,anthropogenic,1.0
+noise\esc50\1-172649-F-40.wav,audio,,ESC-50,1-172649-F-40.wav,CC BY-NC 3.0,,,,,,,,,helicopter,anthropogenic,1.0
+noise\esc50\1-17367-A-10.wav,audio,,ESC-50,1-17367-A-10.wav,CC BY-NC 3.0,,,,,,,,,rain,weather,1.0
+noise\esc50\1-17565-A-12.wav,audio,,ESC-50,1-17565-A-12.wav,CC BY-NC 3.0,,,,,,,,,crackling_fire,environment,1.0
+noise\esc50\1-17742-A-12.wav,audio,,ESC-50,1-17742-A-12.wav,CC BY-NC 3.0,,,,,,,,,crackling_fire,environment,1.0
+noise\esc50\1-17808-B-12.wav,audio,,ESC-50,1-17808-B-12.wav,CC BY-NC 3.0,,,,,,,,,crackling_fire,environment,1.0
+noise\esc50\1-181071-A-40.wav,audio,,ESC-50,1-181071-A-40.wav,CC BY-NC 3.0,,,,,,,,,helicopter,anthropogenic,1.0
+noise\esc50\1-181071-B-40.wav,audio,,ESC-50,1-181071-B-40.wav,CC BY-NC 3.0,,,,,,,,,helicopter,anthropogenic,1.0
+noise\esc50\1-18527-A-44.wav,audio,,ESC-50,1-18527-A-44.wav,CC BY-NC 3.0,,,,,,,,,engine,anthropogenic,1.0
+noise\esc50\1-18527-B-44.wav,audio,,ESC-50,1-18527-B-44.wav,CC BY-NC 3.0,,,,,,,,,engine,anthropogenic,1.0
+noise\esc50\1-18810-A-49.wav,audio,,ESC-50,1-18810-A-49.wav,CC BY-NC 3.0,,,,,,,,,hand_saw,anthropogenic,1.0
+noise\esc50\1-19026-A-43.wav,audio,,ESC-50,1-19026-A-43.wav,CC BY-NC 3.0,,,,,,,,,car_horn,anthropogenic,1.0
+noise\esc50\1-19898-A-41.wav,audio,,ESC-50,1-19898-A-41.wav,CC BY-NC 3.0,,,,,,,,,chainsaw,anthropogenic,1.0
+noise\esc50\1-19898-B-41.wav,audio,,ESC-50,1-19898-B-41.wav,CC BY-NC 3.0,,,,,,,,,chainsaw,anthropogenic,1.0
+noise\esc50\1-19898-C-41.wav,audio,,ESC-50,1-19898-C-41.wav,CC BY-NC 3.0,,,,,,,,,chainsaw,anthropogenic,1.0
+noise\esc50\1-21189-A-10.wav,audio,,ESC-50,1-21189-A-10.wav,CC BY-NC 3.0,,,,,,,,,rain,weather,1.0
+noise\esc50\1-22882-A-44.wav,audio,,ESC-50,1-22882-A-44.wav,CC BY-NC 3.0,,,,,,,,,engine,anthropogenic,1.0
+noise\esc50\1-23094-A-15.wav,audio,,ESC-50,1-23094-A-15.wav,CC BY-NC 3.0,,,,,,,,,water_drops,weather,1.0
+noise\esc50\1-23222-A-19.wav,audio,,ESC-50,1-23222-A-19.wav,CC BY-NC 3.0,,,,,,,,,thunderstorm,weather,1.0
+noise\esc50\1-23706-A-49.wav,audio,,ESC-50,1-23706-A-49.wav,CC BY-NC 3.0,,,,,,,,,hand_saw,anthropogenic,1.0
+noise\esc50\1-24074-A-43.wav,audio,,ESC-50,1-24074-A-43.wav,CC BY-NC 3.0,,,,,,,,,car_horn,anthropogenic,1.0
+noise\esc50\1-24076-A-43.wav,audio,,ESC-50,1-24076-A-43.wav,CC BY-NC 3.0,,,,,,,,,car_horn,anthropogenic,1.0
+noise\esc50\1-24524-A-19.wav,audio,,ESC-50,1-24524-A-19.wav,CC BY-NC 3.0,,,,,,,,,thunderstorm,weather,1.0
+noise\esc50\1-24524-C-19.wav,audio,,ESC-50,1-24524-C-19.wav,CC BY-NC 3.0,,,,,,,,,thunderstorm,weather,1.0
+noise\esc50\1-24796-A-47.wav,audio,,ESC-50,1-24796-A-47.wav,CC BY-NC 3.0,,,,,,,,,airplane,anthropogenic,1.0
+noise\esc50\1-254507-A-43.wav,audio,,ESC-50,1-254507-A-43.wav,CC BY-NC 3.0,,,,,,,,,car_horn,anthropogenic,1.0
+noise\esc50\1-26176-A-43.wav,audio,,ESC-50,1-26176-A-43.wav,CC BY-NC 3.0,,,,,,,,,car_horn,anthropogenic,1.0
+noise\esc50\1-26177-A-43.wav,audio,,ESC-50,1-26177-A-43.wav,CC BY-NC 3.0,,,,,,,,,car_horn,anthropogenic,1.0
+noise\esc50\1-26222-A-10.wav,audio,,ESC-50,1-26222-A-10.wav,CC BY-NC 3.0,,,,,,,,,rain,weather,1.0
+noise\esc50\1-28808-A-43.wav,audio,,ESC-50,1-28808-A-43.wav,CC BY-NC 3.0,,,,,,,,,car_horn,anthropogenic,1.0
+noise\esc50\1-29561-A-10.wav,audio,,ESC-50,1-29561-A-10.wav,CC BY-NC 3.0,,,,,,,,,rain,weather,1.0
+noise\esc50\1-36929-A-47.wav,audio,,ESC-50,1-36929-A-47.wav,CC BY-NC 3.0,,,,,,,,,airplane,anthropogenic,1.0
+noise\esc50\1-4211-A-12.wav,audio,,ESC-50,1-4211-A-12.wav,CC BY-NC 3.0,,,,,,,,,crackling_fire,environment,1.0
+noise\esc50\1-43807-A-47.wav,audio,,ESC-50,1-43807-A-47.wav,CC BY-NC 3.0,,,,,,,,,airplane,anthropogenic,1.0
+noise\esc50\1-43807-B-47.wav,audio,,ESC-50,1-43807-B-47.wav,CC BY-NC 3.0,,,,,,,,,airplane,anthropogenic,1.0
+noise\esc50\1-43807-C-47.wav,audio,,ESC-50,1-43807-C-47.wav,CC BY-NC 3.0,,,,,,,,,airplane,anthropogenic,1.0
+noise\esc50\1-43807-D-47.wav,audio,,ESC-50,1-43807-D-47.wav,CC BY-NC 3.0,,,,,,,,,airplane,anthropogenic,1.0
+noise\esc50\1-46272-A-12.wav,audio,,ESC-50,1-46272-A-12.wav,CC BY-NC 3.0,,,,,,,,,crackling_fire,environment,1.0
+noise\esc50\1-46353-A-49.wav,audio,,ESC-50,1-46353-A-49.wav,CC BY-NC 3.0,,,,,,,,,hand_saw,anthropogenic,1.0
+noise\esc50\1-47250-A-41.wav,audio,,ESC-50,1-47250-A-41.wav,CC BY-NC 3.0,,,,,,,,,chainsaw,anthropogenic,1.0
+noise\esc50\1-47250-B-41.wav,audio,,ESC-50,1-47250-B-41.wav,CC BY-NC 3.0,,,,,,,,,chainsaw,anthropogenic,1.0
+noise\esc50\1-47709-A-16.wav,audio,,ESC-50,1-47709-A-16.wav,CC BY-NC 3.0,,,,,,,,,wind,weather,1.0
+noise\esc50\1-47714-A-16.wav,audio,,ESC-50,1-47714-A-16.wav,CC BY-NC 3.0,,,,,,,,,wind,weather,1.0
+noise\esc50\1-50060-A-10.wav,audio,,ESC-50,1-50060-A-10.wav,CC BY-NC 3.0,,,,,,,,,rain,weather,1.0
+noise\esc50\1-50454-A-44.wav,audio,,ESC-50,1-50454-A-44.wav,CC BY-NC 3.0,,,,,,,,,engine,anthropogenic,1.0
+noise\esc50\1-50455-A-44.wav,audio,,ESC-50,1-50455-A-44.wav,CC BY-NC 3.0,,,,,,,,,engine,anthropogenic,1.0
+noise\esc50\1-50623-A-15.wav,audio,,ESC-50,1-50623-A-15.wav,CC BY-NC 3.0,,,,,,,,,water_drops,weather,1.0
+noise\esc50\1-50625-A-17.wav,audio,,ESC-50,1-50625-A-17.wav,CC BY-NC 3.0,,,,,,,,,pouring_water,environment,1.0
+noise\esc50\1-50661-A-44.wav,audio,,ESC-50,1-50661-A-44.wav,CC BY-NC 3.0,,,,,,,,,engine,anthropogenic,1.0
+noise\esc50\1-51035-A-16.wav,audio,,ESC-50,1-51035-A-16.wav,CC BY-NC 3.0,,,,,,,,,wind,weather,1.0
+noise\esc50\1-51036-A-16.wav,audio,,ESC-50,1-51036-A-16.wav,CC BY-NC 3.0,,,,,,,,,wind,weather,1.0
+noise\esc50\1-51433-A-17.wav,audio,,ESC-50,1-51433-A-17.wav,CC BY-NC 3.0,,,,,,,,,pouring_water,environment,1.0
+noise\esc50\1-51436-A-17.wav,audio,,ESC-50,1-51436-A-17.wav,CC BY-NC 3.0,,,,,,,,,pouring_water,environment,1.0
+noise\esc50\1-53467-A-47.wav,audio,,ESC-50,1-53467-A-47.wav,CC BY-NC 3.0,,,,,,,,,airplane,anthropogenic,1.0
+noise\esc50\1-54958-A-10.wav,audio,,ESC-50,1-54958-A-10.wav,CC BY-NC 3.0,,,,,,,,,rain,weather,1.0
+noise\esc50\1-56311-A-10.wav,audio,,ESC-50,1-56311-A-10.wav,CC BY-NC 3.0,,,,,,,,,rain,weather,1.0
+noise\esc50\1-61221-A-17.wav,audio,,ESC-50,1-61221-A-17.wav,CC BY-NC 3.0,,,,,,,,,pouring_water,environment,1.0
+noise\esc50\1-61261-A-44.wav,audio,,ESC-50,1-61261-A-44.wav,CC BY-NC 3.0,,,,,,,,,engine,anthropogenic,1.0
+noise\esc50\1-62565-A-44.wav,audio,,ESC-50,1-62565-A-44.wav,CC BY-NC 3.0,,,,,,,,,engine,anthropogenic,1.0
+noise\esc50\1-63871-A-10.wav,audio,,ESC-50,1-63871-A-10.wav,CC BY-NC 3.0,,,,,,,,,rain,weather,1.0
+noise\esc50\1-64398-A-41.wav,audio,,ESC-50,1-64398-A-41.wav,CC BY-NC 3.0,,,,,,,,,chainsaw,anthropogenic,1.0
+noise\esc50\1-64398-B-41.wav,audio,,ESC-50,1-64398-B-41.wav,CC BY-NC 3.0,,,,,,,,,chainsaw,anthropogenic,1.0
+noise\esc50\1-7057-A-12.wav,audio,,ESC-50,1-7057-A-12.wav,CC BY-NC 3.0,,,,,,,,,crackling_fire,environment,1.0
+noise\esc50\1-79220-A-17.wav,audio,,ESC-50,1-79220-A-17.wav,CC BY-NC 3.0,,,,,,,,,pouring_water,environment,1.0
+noise\esc50\1-7974-A-49.wav,audio,,ESC-50,1-7974-A-49.wav,CC BY-NC 3.0,,,,,,,,,hand_saw,anthropogenic,1.0
+noise\esc50\1-90797-A-15.wav,audio,,ESC-50,1-90797-A-15.wav,CC BY-NC 3.0,,,,,,,,,water_drops,weather,1.0
+noise\esc50\1-9886-A-49.wav,audio,,ESC-50,1-9886-A-49.wav,CC BY-NC 3.0,,,,,,,,,hand_saw,anthropogenic,1.0
+noise\esc50\1-9887-A-49.wav,audio,,ESC-50,1-9887-A-49.wav,CC BY-NC 3.0,,,,,,,,,hand_saw,anthropogenic,1.0
+noise\esc50\1-9887-B-49.wav,audio,,ESC-50,1-9887-B-49.wav,CC BY-NC 3.0,,,,,,,,,hand_saw,anthropogenic,1.0
+noise\esc50\2-100648-A-43.wav,audio,,ESC-50,2-100648-A-43.wav,CC BY-NC 3.0,,,,,,,,,car_horn,anthropogenic,2.0
+noise\esc50\2-101676-A-10.wav,audio,,ESC-50,2-101676-A-10.wav,CC BY-NC 3.0,,,,,,,,,rain,weather,2.0
+noise\esc50\2-102414-A-17.wav,audio,,ESC-50,2-102414-A-17.wav,CC BY-NC 3.0,,,,,,,,,pouring_water,environment,2.0
+noise\esc50\2-102414-B-17.wav,audio,,ESC-50,2-102414-B-17.wav,CC BY-NC 3.0,,,,,,,,,pouring_water,environment,2.0
+noise\esc50\2-102414-D-17.wav,audio,,ESC-50,2-102414-D-17.wav,CC BY-NC 3.0,,,,,,,,,pouring_water,environment,2.0
+noise\esc50\2-102414-E-17.wav,audio,,ESC-50,2-102414-E-17.wav,CC BY-NC 3.0,,,,,,,,,pouring_water,environment,2.0
+noise\esc50\2-102414-F-17.wav,audio,,ESC-50,2-102414-F-17.wav,CC BY-NC 3.0,,,,,,,,,pouring_water,environment,2.0
+noise\esc50\2-102414-G-17.wav,audio,,ESC-50,2-102414-G-17.wav,CC BY-NC 3.0,,,,,,,,,pouring_water,environment,2.0
+noise\esc50\2-104105-A-19.wav,audio,,ESC-50,2-104105-A-19.wav,CC BY-NC 3.0,,,,,,,,,thunderstorm,weather,2.0
+noise\esc50\2-105270-A-47.wav,audio,,ESC-50,2-105270-A-47.wav,CC BY-NC 3.0,,,,,,,,,airplane,anthropogenic,2.0
+noise\esc50\2-106014-A-44.wav,audio,,ESC-50,2-106014-A-44.wav,CC BY-NC 3.0,,,,,,,,,engine,anthropogenic,2.0
+noise\esc50\2-106015-A-44.wav,audio,,ESC-50,2-106015-A-44.wav,CC BY-NC 3.0,,,,,,,,,engine,anthropogenic,2.0
+noise\esc50\2-106015-B-44.wav,audio,,ESC-50,2-106015-B-44.wav,CC BY-NC 3.0,,,,,,,,,engine,anthropogenic,2.0
+noise\esc50\2-106487-A-44.wav,audio,,ESC-50,2-106487-A-44.wav,CC BY-NC 3.0,,,,,,,,,engine,anthropogenic,2.0
+noise\esc50\2-106849-A-47.wav,audio,,ESC-50,2-106849-A-47.wav,CC BY-NC 3.0,,,,,,,,,airplane,anthropogenic,2.0
+noise\esc50\2-107228-A-44.wav,audio,,ESC-50,2-107228-A-44.wav,CC BY-NC 3.0,,,,,,,,,engine,anthropogenic,2.0
+noise\esc50\2-107228-B-44.wav,audio,,ESC-50,2-107228-B-44.wav,CC BY-NC 3.0,,,,,,,,,engine,anthropogenic,2.0
+noise\esc50\2-109371-A-16.wav,audio,,ESC-50,2-109371-A-16.wav,CC BY-NC 3.0,,,,,,,,,wind,weather,2.0
+noise\esc50\2-109371-B-16.wav,audio,,ESC-50,2-109371-B-16.wav,CC BY-NC 3.0,,,,,,,,,wind,weather,2.0
+noise\esc50\2-109371-D-16.wav,audio,,ESC-50,2-109371-D-16.wav,CC BY-NC 3.0,,,,,,,,,wind,weather,2.0
+noise\esc50\2-109374-A-16.wav,audio,,ESC-50,2-109374-A-16.wav,CC BY-NC 3.0,,,,,,,,,wind,weather,2.0
+noise\esc50\2-117625-A-10.wav,audio,,ESC-50,2-117625-A-10.wav,CC BY-NC 3.0,,,,,,,,,rain,weather,2.0
+noise\esc50\2-124564-A-15.wav,audio,,ESC-50,2-124564-A-15.wav,CC BY-NC 3.0,,,,,,,,,water_drops,weather,2.0
+noise\esc50\2-125520-A-43.wav,audio,,ESC-50,2-125520-A-43.wav,CC BY-NC 3.0,,,,,,,,,car_horn,anthropogenic,2.0
+noise\esc50\2-126433-A-17.wav,audio,,ESC-50,2-126433-A-17.wav,CC BY-NC 3.0,,,,,,,,,pouring_water,environment,2.0
+noise\esc50\2-128465-A-43.wav,audio,,ESC-50,2-128465-A-43.wav,CC BY-NC 3.0,,,,,,,,,car_horn,anthropogenic,2.0
+noise\esc50\2-128465-B-43.wav,audio,,ESC-50,2-128465-B-43.wav,CC BY-NC 3.0,,,,,,,,,car_horn,anthropogenic,2.0
+noise\esc50\2-135860-A-49.wav,audio,,ESC-50,2-135860-A-49.wav,CC BY-NC 3.0,,,,,,,,,hand_saw,anthropogenic,2.0
+noise\esc50\2-138465-A-43.wav,audio,,ESC-50,2-138465-A-43.wav,CC BY-NC 3.0,,,,,,,,,car_horn,anthropogenic,2.0
+noise\esc50\2-139748-B-15.wav,audio,,ESC-50,2-139748-B-15.wav,CC BY-NC 3.0,,,,,,,,,water_drops,weather,2.0
+noise\esc50\2-144137-A-43.wav,audio,,ESC-50,2-144137-A-43.wav,CC BY-NC 3.0,,,,,,,,,car_horn,anthropogenic,2.0
+noise\esc50\2-160888-A-47.wav,audio,,ESC-50,2-160888-A-47.wav,CC BY-NC 3.0,,,,,,,,,airplane,anthropogenic,2.0
+noise\esc50\2-184077-A-49.wav,audio,,ESC-50,2-184077-A-49.wav,CC BY-NC 3.0,,,,,,,,,hand_saw,anthropogenic,2.0
+noise\esc50\2-18766-A-12.wav,audio,,ESC-50,2-18766-A-12.wav,CC BY-NC 3.0,,,,,,,,,crackling_fire,environment,2.0
+noise\esc50\2-18766-B-12.wav,audio,,ESC-50,2-18766-B-12.wav,CC BY-NC 3.0,,,,,,,,,crackling_fire,environment,2.0
+noise\esc50\2-188822-A-40.wav,audio,,ESC-50,2-188822-A-40.wav,CC BY-NC 3.0,,,,,,,,,helicopter,anthropogenic,2.0
+noise\esc50\2-188822-C-40.wav,audio,,ESC-50,2-188822-C-40.wav,CC BY-NC 3.0,,,,,,,,,helicopter,anthropogenic,2.0
+noise\esc50\2-188822-D-40.wav,audio,,ESC-50,2-188822-D-40.wav,CC BY-NC 3.0,,,,,,,,,helicopter,anthropogenic,2.0
+noise\esc50\2-28314-A-12.wav,audio,,ESC-50,2-28314-A-12.wav,CC BY-NC 3.0,,,,,,,,,crackling_fire,environment,2.0
+noise\esc50\2-28314-B-12.wav,audio,,ESC-50,2-28314-B-12.wav,CC BY-NC 3.0,,,,,,,,,crackling_fire,environment,2.0
+noise\esc50\2-30322-A-12.wav,audio,,ESC-50,2-30322-A-12.wav,CC BY-NC 3.0,,,,,,,,,crackling_fire,environment,2.0
+noise\esc50\2-30322-B-12.wav,audio,,ESC-50,2-30322-B-12.wav,CC BY-NC 3.0,,,,,,,,,crackling_fire,environment,2.0
+noise\esc50\2-37806-A-40.wav,audio,,ESC-50,2-37806-A-40.wav,CC BY-NC 3.0,,,,,,,,,helicopter,anthropogenic,2.0
+noise\esc50\2-37806-B-40.wav,audio,,ESC-50,2-37806-B-40.wav,CC BY-NC 3.0,,,,,,,,,helicopter,anthropogenic,2.0
+noise\esc50\2-37806-C-40.wav,audio,,ESC-50,2-37806-C-40.wav,CC BY-NC 3.0,,,,,,,,,helicopter,anthropogenic,2.0
+noise\esc50\2-37806-D-40.wav,audio,,ESC-50,2-37806-D-40.wav,CC BY-NC 3.0,,,,,,,,,helicopter,anthropogenic,2.0
+noise\esc50\2-39441-A-19.wav,audio,,ESC-50,2-39441-A-19.wav,CC BY-NC 3.0,,,,,,,,,thunderstorm,weather,2.0
+noise\esc50\2-39443-A-19.wav,audio,,ESC-50,2-39443-A-19.wav,CC BY-NC 3.0,,,,,,,,,thunderstorm,weather,2.0
+noise\esc50\2-39945-A-19.wav,audio,,ESC-50,2-39945-A-19.wav,CC BY-NC 3.0,,,,,,,,,thunderstorm,weather,2.0
+noise\esc50\2-39945-B-19.wav,audio,,ESC-50,2-39945-B-19.wav,CC BY-NC 3.0,,,,,,,,,thunderstorm,weather,2.0
+noise\esc50\2-39945-C-19.wav,audio,,ESC-50,2-39945-C-19.wav,CC BY-NC 3.0,,,,,,,,,thunderstorm,weather,2.0
+noise\esc50\2-42101-A-43.wav,audio,,ESC-50,2-42101-A-43.wav,CC BY-NC 3.0,,,,,,,,,car_horn,anthropogenic,2.0
+noise\esc50\2-50667-A-41.wav,audio,,ESC-50,2-50667-A-41.wav,CC BY-NC 3.0,,,,,,,,,chainsaw,anthropogenic,2.0
+noise\esc50\2-50667-B-41.wav,audio,,ESC-50,2-50667-B-41.wav,CC BY-NC 3.0,,,,,,,,,chainsaw,anthropogenic,2.0
+noise\esc50\2-50668-A-41.wav,audio,,ESC-50,2-50668-A-41.wav,CC BY-NC 3.0,,,,,,,,,chainsaw,anthropogenic,2.0
+noise\esc50\2-50668-B-41.wav,audio,,ESC-50,2-50668-B-41.wav,CC BY-NC 3.0,,,,,,,,,chainsaw,anthropogenic,2.0
+noise\esc50\2-51630-A-49.wav,audio,,ESC-50,2-51630-A-49.wav,CC BY-NC 3.0,,,,,,,,,hand_saw,anthropogenic,2.0
+noise\esc50\2-51630-B-49.wav,audio,,ESC-50,2-51630-B-49.wav,CC BY-NC 3.0,,,,,,,,,hand_saw,anthropogenic,2.0
+noise\esc50\2-54086-A-43.wav,audio,,ESC-50,2-54086-A-43.wav,CC BY-NC 3.0,,,,,,,,,car_horn,anthropogenic,2.0
+noise\esc50\2-59321-A-49.wav,audio,,ESC-50,2-59321-A-49.wav,CC BY-NC 3.0,,,,,,,,,hand_saw,anthropogenic,2.0
+noise\esc50\2-60180-A-49.wav,audio,,ESC-50,2-60180-A-49.wav,CC BY-NC 3.0,,,,,,,,,hand_saw,anthropogenic,2.0
+noise\esc50\2-60180-B-49.wav,audio,,ESC-50,2-60180-B-49.wav,CC BY-NC 3.0,,,,,,,,,hand_saw,anthropogenic,2.0
+noise\esc50\2-61311-A-12.wav,audio,,ESC-50,2-61311-A-12.wav,CC BY-NC 3.0,,,,,,,,,crackling_fire,environment,2.0
+noise\esc50\2-64962-A-15.wav,audio,,ESC-50,2-64962-A-15.wav,CC BY-NC 3.0,,,,,,,,,water_drops,weather,2.0
+noise\esc50\2-64963-A-15.wav,audio,,ESC-50,2-64963-A-15.wav,CC BY-NC 3.0,,,,,,,,,water_drops,weather,2.0
+noise\esc50\2-65747-A-12.wav,audio,,ESC-50,2-65747-A-12.wav,CC BY-NC 3.0,,,,,,,,,crackling_fire,environment,2.0
+noise\esc50\2-68391-A-41.wav,audio,,ESC-50,2-68391-A-41.wav,CC BY-NC 3.0,,,,,,,,,chainsaw,anthropogenic,2.0
+noise\esc50\2-68391-B-41.wav,audio,,ESC-50,2-68391-B-41.wav,CC BY-NC 3.0,,,,,,,,,chainsaw,anthropogenic,2.0
+noise\esc50\2-68595-A-15.wav,audio,,ESC-50,2-68595-A-15.wav,CC BY-NC 3.0,,,,,,,,,water_drops,weather,2.0
+noise\esc50\2-68595-B-15.wav,audio,,ESC-50,2-68595-B-15.wav,CC BY-NC 3.0,,,,,,,,,water_drops,weather,2.0
+noise\esc50\2-72970-A-10.wav,audio,,ESC-50,2-72970-A-10.wav,CC BY-NC 3.0,,,,,,,,,rain,weather,2.0
+noise\esc50\2-73027-A-10.wav,audio,,ESC-50,2-73027-A-10.wav,CC BY-NC 3.0,,,,,,,,,rain,weather,2.0
+noise\esc50\2-73260-A-10.wav,audio,,ESC-50,2-73260-A-10.wav,CC BY-NC 3.0,,,,,,,,,rain,weather,2.0
+noise\esc50\2-74361-A-47.wav,audio,,ESC-50,2-74361-A-47.wav,CC BY-NC 3.0,,,,,,,,,airplane,anthropogenic,2.0
+noise\esc50\2-77945-A-41.wav,audio,,ESC-50,2-77945-A-41.wav,CC BY-NC 3.0,,,,,,,,,chainsaw,anthropogenic,2.0
+noise\esc50\2-77945-B-41.wav,audio,,ESC-50,2-77945-B-41.wav,CC BY-NC 3.0,,,,,,,,,chainsaw,anthropogenic,2.0
+noise\esc50\2-78651-A-44.wav,audio,,ESC-50,2-78651-A-44.wav,CC BY-NC 3.0,,,,,,,,,engine,anthropogenic,2.0
+noise\esc50\2-78781-A-47.wav,audio,,ESC-50,2-78781-A-47.wav,CC BY-NC 3.0,,,,,,,,,airplane,anthropogenic,2.0
+noise\esc50\2-81731-A-10.wav,audio,,ESC-50,2-81731-A-10.wav,CC BY-NC 3.0,,,,,,,,,rain,weather,2.0
+noise\esc50\2-82367-A-10.wav,audio,,ESC-50,2-82367-A-10.wav,CC BY-NC 3.0,,,,,,,,,rain,weather,2.0
+noise\esc50\2-84693-A-49.wav,audio,,ESC-50,2-84693-A-49.wav,CC BY-NC 3.0,,,,,,,,,hand_saw,anthropogenic,2.0
+noise\esc50\2-87781-A-10.wav,audio,,ESC-50,2-87781-A-10.wav,CC BY-NC 3.0,,,,,,,,,rain,weather,2.0
+noise\esc50\2-96654-A-47.wav,audio,,ESC-50,2-96654-A-47.wav,CC BY-NC 3.0,,,,,,,,,airplane,anthropogenic,2.0
+noise\esc50\2-98866-A-47.wav,audio,,ESC-50,2-98866-A-47.wav,CC BY-NC 3.0,,,,,,,,,airplane,anthropogenic,2.0
+noise\esc50\3-102583-A-49.wav,audio,,ESC-50,3-102583-A-49.wav,CC BY-NC 3.0,,,,,,,,,hand_saw,anthropogenic,3.0
+noise\esc50\3-102583-C-49.wav,audio,,ESC-50,3-102583-C-49.wav,CC BY-NC 3.0,,,,,,,,,hand_saw,anthropogenic,3.0
+noise\esc50\3-103051-A-19.wav,audio,,ESC-50,3-103051-A-19.wav,CC BY-NC 3.0,,,,,,,,,thunderstorm,weather,3.0
+noise\esc50\3-103051-B-19.wav,audio,,ESC-50,3-103051-B-19.wav,CC BY-NC 3.0,,,,,,,,,thunderstorm,weather,3.0
+noise\esc50\3-103051-C-19.wav,audio,,ESC-50,3-103051-C-19.wav,CC BY-NC 3.0,,,,,,,,,thunderstorm,weather,3.0
+noise\esc50\3-104632-A-12.wav,audio,,ESC-50,3-104632-A-12.wav,CC BY-NC 3.0,,,,,,,,,crackling_fire,environment,3.0
+noise\esc50\3-104958-A-12.wav,audio,,ESC-50,3-104958-A-12.wav,CC BY-NC 3.0,,,,,,,,,crackling_fire,environment,3.0
+noise\esc50\3-108451-A-17.wav,audio,,ESC-50,3-108451-A-17.wav,CC BY-NC 3.0,,,,,,,,,pouring_water,environment,3.0
+noise\esc50\3-108451-B-17.wav,audio,,ESC-50,3-108451-B-17.wav,CC BY-NC 3.0,,,,,,,,,pouring_water,environment,3.0
+noise\esc50\3-115382-A-44.wav,audio,,ESC-50,3-115382-A-44.wav,CC BY-NC 3.0,,,,,,,,,engine,anthropogenic,3.0
+noise\esc50\3-115387-A-47.wav,audio,,ESC-50,3-115387-A-47.wav,CC BY-NC 3.0,,,,,,,,,airplane,anthropogenic,3.0
+noise\esc50\3-115387-B-47.wav,audio,,ESC-50,3-115387-B-47.wav,CC BY-NC 3.0,,,,,,,,,airplane,anthropogenic,3.0
+noise\esc50\3-115387-C-47.wav,audio,,ESC-50,3-115387-C-47.wav,CC BY-NC 3.0,,,,,,,,,airplane,anthropogenic,3.0
+noise\esc50\3-117504-B-16.wav,audio,,ESC-50,3-117504-B-16.wav,CC BY-NC 3.0,,,,,,,,,wind,weather,3.0
+noise\esc50\3-118656-A-41.wav,audio,,ESC-50,3-118656-A-41.wav,CC BY-NC 3.0,,,,,,,,,chainsaw,anthropogenic,3.0
+noise\esc50\3-118657-A-41.wav,audio,,ESC-50,3-118657-A-41.wav,CC BY-NC 3.0,,,,,,,,,chainsaw,anthropogenic,3.0
+noise\esc50\3-118657-B-41.wav,audio,,ESC-50,3-118657-B-41.wav,CC BY-NC 3.0,,,,,,,,,chainsaw,anthropogenic,3.0
+noise\esc50\3-118658-A-41.wav,audio,,ESC-50,3-118658-A-41.wav,CC BY-NC 3.0,,,,,,,,,chainsaw,anthropogenic,3.0
+noise\esc50\3-120644-A-12.wav,audio,,ESC-50,3-120644-A-12.wav,CC BY-NC 3.0,,,,,,,,,crackling_fire,environment,3.0
+noise\esc50\3-127874-A-17.wav,audio,,ESC-50,3-127874-A-17.wav,CC BY-NC 3.0,,,,,,,,,pouring_water,environment,3.0
+noise\esc50\3-128160-A-44.wav,audio,,ESC-50,3-128160-A-44.wav,CC BY-NC 3.0,,,,,,,,,engine,anthropogenic,3.0
+noise\esc50\3-128512-A-47.wav,audio,,ESC-50,3-128512-A-47.wav,CC BY-NC 3.0,,,,,,,,,airplane,anthropogenic,3.0
+noise\esc50\3-132852-A-10.wav,audio,,ESC-50,3-132852-A-10.wav,CC BY-NC 3.0,,,,,,,,,rain,weather,3.0
+noise\esc50\3-134699-B-16.wav,audio,,ESC-50,3-134699-B-16.wav,CC BY-NC 3.0,,,,,,,,,wind,weather,3.0
+noise\esc50\3-140774-A-10.wav,audio,,ESC-50,3-140774-A-10.wav,CC BY-NC 3.0,,,,,,,,,rain,weather,3.0
+noise\esc50\3-141240-A-44.wav,audio,,ESC-50,3-141240-A-44.wav,CC BY-NC 3.0,,,,,,,,,engine,anthropogenic,3.0
+noise\esc50\3-142005-A-10.wav,audio,,ESC-50,3-142005-A-10.wav,CC BY-NC 3.0,,,,,,,,,rain,weather,3.0
+noise\esc50\3-142006-A-10.wav,audio,,ESC-50,3-142006-A-10.wav,CC BY-NC 3.0,,,,,,,,,rain,weather,3.0
+noise\esc50\3-142349-A-17.wav,audio,,ESC-50,3-142349-A-17.wav,CC BY-NC 3.0,,,,,,,,,pouring_water,environment,3.0
+noise\esc50\3-145577-A-43.wav,audio,,ESC-50,3-145577-A-43.wav,CC BY-NC 3.0,,,,,,,,,car_horn,anthropogenic,3.0
+noise\esc50\3-145774-A-12.wav,audio,,ESC-50,3-145774-A-12.wav,CC BY-NC 3.0,,,,,,,,,crackling_fire,environment,3.0
+noise\esc50\3-146697-A-43.wav,audio,,ESC-50,3-146697-A-43.wav,CC BY-NC 3.0,,,,,,,,,car_horn,anthropogenic,3.0
+noise\esc50\3-150979-A-40.wav,audio,,ESC-50,3-150979-A-40.wav,CC BY-NC 3.0,,,,,,,,,helicopter,anthropogenic,3.0
+noise\esc50\3-150979-C-40.wav,audio,,ESC-50,3-150979-C-40.wav,CC BY-NC 3.0,,,,,,,,,helicopter,anthropogenic,3.0
+noise\esc50\3-153057-A-43.wav,audio,,ESC-50,3-153057-A-43.wav,CC BY-NC 3.0,,,,,,,,,car_horn,anthropogenic,3.0
+noise\esc50\3-154926-A-40.wav,audio,,ESC-50,3-154926-A-40.wav,CC BY-NC 3.0,,,,,,,,,helicopter,anthropogenic,3.0
+noise\esc50\3-155130-A-43.wav,audio,,ESC-50,3-155130-A-43.wav,CC BY-NC 3.0,,,,,,,,,car_horn,anthropogenic,3.0
+noise\esc50\3-156907-A-15.wav,audio,,ESC-50,3-156907-A-15.wav,CC BY-NC 3.0,,,,,,,,,water_drops,weather,3.0
+noise\esc50\3-164592-A-15.wav,audio,,ESC-50,3-164592-A-15.wav,CC BY-NC 3.0,,,,,,,,,water_drops,weather,3.0
+noise\esc50\3-164593-A-15.wav,audio,,ESC-50,3-164593-A-15.wav,CC BY-NC 3.0,,,,,,,,,water_drops,weather,3.0
+noise\esc50\3-208820-A-49.wav,audio,,ESC-50,3-208820-A-49.wav,CC BY-NC 3.0,,,,,,,,,hand_saw,anthropogenic,3.0
+background\Tamil_Nadu\00001_tamilNadu_20250106_904638a5,audio,,India Ecoacoustics Network,00001_tamilNadu_20250106_904638a5,CC BY-NC 4.0,,,,,,,,,,,
+background\Tamil_Nadu\00002_tamilNadu_20250106_25b021bd,audio,,India Ecoacoustics Network,00002_tamilNadu_20250106_25b021bd,CC BY-NC 4.0,,,,,,,,,,,
+background\Tamil_Nadu\00003_tamilNadu_20250118_3b7180f3,audio,,India Ecoacoustics Network,00003_tamilNadu_20250118_3b7180f3,CC BY-NC 4.0,,,,,,,,,,,
+background\Tamil_Nadu\00008_tamilNadu_20250510_95cc39c1,audio,,India Ecoacoustics Network,00008_tamilNadu_20250510_95cc39c1,CC BY-NC 4.0,,,,,,,,,,,
+background\Tamil_Nadu\00010_tamilNadu_20250511_5137de2b,audio,,India Ecoacoustics Network,00010_tamilNadu_20250511_5137de2b,CC BY-NC 4.0,,,,,,,,,,,
+background\Tamil_Nadu\00021_tamilNadu_20250514_56efcb36,audio,,India Ecoacoustics Network,00021_tamilNadu_20250514_56efcb36,CC BY-NC 4.0,,,,,,,,,,,
+background\Tamil_Nadu\00028_tamilNadu_20250510_0af5fe33,audio,,India Ecoacoustics Network,00028_tamilNadu_20250510_0af5fe33,CC BY-NC 4.0,,,,,,,,,,,
+background\Tamil_Nadu\00031_tamilNadu_20251102_ccc7411b,audio,,India Ecoacoustics Network,00031_tamilNadu_20251102_ccc7411b,CC BY-NC 4.0,,,,,,,,,,,
+background\Tamil_Nadu\00032_tamilNadu_20251102_584adb00,audio,,India Ecoacoustics Network,00032_tamilNadu_20251102_584adb00,CC BY-NC 4.0,,,,,,,,,,,
+background\Tamil_Nadu\00033_tamilNadu_20240319_6c6599f0,audio,,India Ecoacoustics Network,00033_tamilNadu_20240319_6c6599f0,CC BY-NC 4.0,,,,,,,,,,,
+background\Tamil_Nadu\00054_tamilNadu_20240312_a3783c99,audio,,India Ecoacoustics Network,00054_tamilNadu_20240312_a3783c99,CC BY-NC 4.0,,,,,,,,,,,
+background\Tamil_Nadu\00058_tamilNadu_20240317_b39ca3be,audio,,India Ecoacoustics Network,00058_tamilNadu_20240317_b39ca3be,CC BY-NC 4.0,,,,,,,,,,,
+background\Tamil_Nadu\00059_tamilNadu_20250106_3f42ee86,audio,,India Ecoacoustics Network,00059_tamilNadu_20250106_3f42ee86,CC BY-NC 4.0,,,,,,,,,,,
+background\Tamil_Nadu\00060_tamilNadu_20250106_095f57aa,audio,,India Ecoacoustics Network,00060_tamilNadu_20250106_095f57aa,CC BY-NC 4.0,,,,,,,,,,,
+background\Tamil_Nadu\00061_tamilNadu_20250106_e0c60fbb,audio,,India Ecoacoustics Network,00061_tamilNadu_20250106_e0c60fbb,CC BY-NC 4.0,,,,,,,,,,,
+background\Tamil_Nadu\00063_tamilNadu_20250106_0e24a426,audio,,India Ecoacoustics Network,00063_tamilNadu_20250106_0e24a426,CC BY-NC 4.0,,,,,,,,,,,

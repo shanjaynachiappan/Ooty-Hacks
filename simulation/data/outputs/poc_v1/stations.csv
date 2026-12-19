@@ -1,0 +1,13 @@
+station_id,lat,lon,elevation_m,habitat,artefact_hum,artefact_eq,gain_db
+ST01,11.40605,76.92208,1284.0,evergreen forest / plantation mosaic,True,none,1.8
+ST02,11.29496,76.86279,416.0,dry/moist deciduous forest,True,none,-0.7
+ST03,11.41481,76.73621,2356.0,shola forest-grassland,True,none,-5.6
+ST04,11.23111,76.74727,534.0,dry/moist deciduous forest,False,bright,-5.5
+ST05,11.25132,76.47392,2209.0,shola forest-grassland,False,bright,2.9
+ST06,11.22314,76.73035,559.0,dry/moist deciduous forest,False,dull,-0.4
+ST07,11.3129,76.56485,2208.0,shola forest-grassland,False,none,-4.1
+ST08,11.24521,76.94423,370.0,dry/moist deciduous forest,False,none,-2.9
+ST09,11.29431,76.67824,1809.0,shola forest-grassland,False,none,-5.7
+ST10,11.38231,76.74668,2128.0,shola forest-grassland,False,none,3.8
+ST11,11.40009,76.64197,2290.0,shola forest-grassland,False,none,5.3
+ST12,11.42916,76.48797,1158.0,evergreen forest / plantation mosaic,False,none,1.9
