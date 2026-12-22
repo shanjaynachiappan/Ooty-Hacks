@@ -1,0 +1,9 @@
+modality,split,true_label,role,files,flagged_unfamiliar,most_common_known_answer,share
+audio,test_unknown,Dicrurus leucophaeus,unknown_near,22,0,Orthotomus sutorius,0.22727272727272727
+audio,test_unknown,Halcyon smyrnensis,unknown_far,41,5,Pellorneum ruficeps,0.2926829268292683
+audio,val_unknown,Acridotheres fuscus,unknown_near,8,0,Dicrurus macrocercus,0.25
+audio,val_unknown,Ocyceros griseus,unknown_far,25,3,Pavo cristatus,0.32
+image,test_unknown,Dicrurus leucophaeus,unknown_near,38,1,Dicrurus macrocercus,0.5263157894736842
+image,test_unknown,Halcyon smyrnensis,unknown_far,32,6,Centropus sinensis,0.25
+image,val_unknown,Acridotheres fuscus,unknown_near,38,0,Acridotheres tristis,0.6052631578947368
+image,val_unknown,Ocyceros griseus,unknown_far,30,5,Pomatorhinus horsfieldii,0.3

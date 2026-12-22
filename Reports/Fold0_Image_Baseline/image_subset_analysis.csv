@@ -1,0 +1,11 @@
+split,subset,images,groups,correct_seed0,correct_seed1,correct_seed2,mean_accuracy
+test,all,113,95,77,81,83,0.7109144542772861
+test,clean_quality,113,95,77,81,83,0.7109144542772861
+test,usable_with_caution,0,0,0,0,0,
+test,species_with_under_5_test_images,11,11,8,9,9,0.7878787878787878
+test,not_in_fold1_test,82,73,54,57,59,0.6910569105691057
+val,all,114,94,85,84,84,0.739766081871345
+val,clean_quality,112,92,83,82,82,0.7351190476190476
+val,usable_with_caution,2,2,2,2,2,1.0
+val,species_with_under_5_test_images,20,19,10,10,10,0.5
+val,not_in_fold1_test,114,94,85,84,84,0.739766081871345

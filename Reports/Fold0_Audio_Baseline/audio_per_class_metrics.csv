@@ -1,0 +1,21 @@
+species,train,val,test_support,precision,recall,f1,low_support
+Acridotheres tristis,25,8,6,0.6,0.5,0.5454545454545454,False
+Aegithina tiphia,18,6,16,0.5384615384615384,0.4375,0.4827586206896552,False
+Argya affinis,8,1,1,0.25,1.0,0.4,True
+Centropus sinensis,30,4,6,0.6666666666666666,0.6666666666666666,0.6666666666666666,False
+Copsychus saularis,3,0,2,0.0,0.0,0.0,True
+Dicrurus macrocercus,25,8,4,1.0,0.25,0.4,True
+Dicrurus paradiseus,25,7,6,0.0,0.0,0.0,False
+Eudynamys scolopaceus,29,8,7,0.6,0.42857142857142855,0.5,False
+Gallus sonneratii,35,4,4,0.75,0.75,0.75,True
+Leptocoma zeylonica,26,4,6,0.8571428571428571,1.0,0.9230769230769231,False
+Myophonus horsfieldii,26,9,7,0.4166666666666667,0.7142857142857143,0.5263157894736842,False
+Orthotomus sutorius,25,5,8,0.7142857142857143,0.625,0.6666666666666666,False
+Pavo cristatus,17,11,6,1.0,0.3333333333333333,0.5,False
+Pellorneum ruficeps,23,2,6,0.6,1.0,0.75,True
+Pomatorhinus horsfieldii,23,4,4,1.0,0.75,0.8571428571428571,True
+Psilopogon haemacephalus,24,6,4,0.75,0.75,0.75,True
+Psilopogon viridis,31,8,5,0.4166666666666667,1.0,0.5882352941176471,False
+Psittacula krameri,28,3,9,0.8888888888888888,0.8888888888888888,0.8888888888888888,False
+Pycnonotus jocosus,32,6,6,0.2857142857142857,0.3333333333333333,0.3076923076923077,False
+Spilopelia chinensis,28,4,4,0.8,1.0,0.8888888888888888,True

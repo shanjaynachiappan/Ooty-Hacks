@@ -1,0 +1,9 @@
+modality,split,Ambiguous,Invalid or poor-quality observation,Known candidate,Potentially unfamiliar
+audio,test,31,1,74,11
+audio,test_unknown,21,4,33,5
+audio,val,31,1,70,6
+audio,val_unknown,13,1,16,3
+image,test,23,0,89,1
+image,test_unknown,30,3,30,7
+image,val,18,2,88,6
+image,val_unknown,26,1,36,5

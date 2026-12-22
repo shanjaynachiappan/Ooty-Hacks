@@ -1,0 +1,43 @@
+{
+ "config_sha256": "7da00cd2d0dfc719b4978bd9fac9f52d0370921ae8a4ce2fc07a221ff94e034b",
+ "manifest_sha256": "89cded4ddc2fe7ed09e685f5f1e697f159e58558773ed9ffc936d8fcef978912",
+ "checkpoints": {
+  "seed0": {
+   "file": "seed0_best.pt",
+   "sha256": "0587eb1655b9551a8e3c977d91b112e3ef485653f37158e7fb4098bb5433da34",
+   "stage": 2,
+   "epoch": 7,
+   "val": {
+    "val_macro_f1": 0.7385452047952048,
+    "val_bal_acc": 0.7679166666666667,
+    "val_top1": 0.7456140350877193,
+    "val_loss": 0.9818689823150635
+   }
+  },
+  "seed1": {
+   "file": "seed1_best.pt",
+   "sha256": "423253cc5bc6ebc7e01c7648138241a0cd82416a158637e8e39c75a4c803933c",
+   "stage": 2,
+   "epoch": 8,
+   "val": {
+    "val_macro_f1": 0.742550388208283,
+    "val_bal_acc": 0.76,
+    "val_top1": 0.7368421052631579,
+    "val_loss": 0.9871875047683716
+   }
+  },
+  "seed2": {
+   "file": "seed2_best.pt",
+   "sha256": "0bb8c45bb828d47fe76c87f8387c8b83f468b34a4f08aeb541026ac0f4894ab2",
+   "stage": 2,
+   "epoch": 8,
+   "val": {
+    "val_macro_f1": 0.7384433694960011,
+    "val_bal_acc": 0.7570238095238095,
+    "val_top1": 0.7368421052631579,
+    "val_loss": 0.9506926536560059
+   }
+  }
+ },
+ "test_evaluated": false
+}

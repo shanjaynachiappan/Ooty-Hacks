@@ -1,0 +1,53 @@
+{
+ "tests": {
+  "image: live result equals cached embedding result": true,
+  "audio: live result equals cached embedding result": true,
+  "valid image": true,
+  "valid audio": true,
+  "image only": true,
+  "audio only": true,
+  "genuine pair": true,
+  "conflicting predictions": true,
+  "synthetic pair not combined": true,
+  "unknown-like image files run": true,
+  "unknown-like audio files run": true,
+  "corrupted image": true,
+  "corrupted audio": true,
+  "empty files": true,
+  "silent recording": true,
+  "poor-quality image": true,
+  "good image + silent audio uses the image": true,
+  "good audio + poor image uses the audio": true,
+  "no unknown species in training": true
+ },
+ "log": {
+  "genuine pair (one validation observation)": {
+   "species": "Orthotomus sutorius",
+   "state": "AMBIGUOUS",
+   "predicted": null,
+   "by_modality": {
+    "image": "Psilopogon haemacephalus",
+    "audio": "Orthotomus sutorius"
+   },
+   "weights": {
+    "image": 0.4748582283361666,
+    "audio": 0.5251417716638334
+   },
+   "reason": "image and audio point to different species; more than one bird may be present"
+  },
+  "unknown-like image (6 development files)": {
+   "Ambiguous observation": 3,
+   "Potentially unfamiliar observation": 2,
+   "Known species": 1
+  },
+  "unknown-like audio (6 development files)": {
+   "Ambiguous observation": 4,
+   "Potentially unfamiliar observation": 1,
+   "Known species": 1
+  }
+ },
+ "heads": {
+  "image": "BioCLIP-logreg-fold0-v1",
+  "audio": "Perch-linearSVM-fold0-v1"
+ }
+}

@@ -1,0 +1,6 @@
+{
+ "selected_seed": 1,
+ "rule": "highest validation macro-F1, tie-break lower validation loss",
+ "file": "seed1_best.pt",
+ "sha256": "423253cc5bc6ebc7e01c7648138241a0cd82416a158637e8e39c75a4c803933c"
+}

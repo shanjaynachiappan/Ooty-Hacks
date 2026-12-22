@@ -1,0 +1,21 @@
+{
+ "perch": {
+  "repo": "justinchuby/Perch-onnx",
+  "revision": "da88bf8c37c0b3068fc706fe509f633b9fbd28c1",
+  "file": "perch_v2_no_dft.onnx",
+  "licence": "apache-2.0",
+  "sha256": "4dcf71c18a147198545944bb5149697e89e3ad2e16637fa8f0edf6d13035a017"
+ },
+ "bioclip": {
+  "repo": "imageomics/bioclip",
+  "revision": "ce901ab3c6a913f9e9ef94ce6d27761069f4f01c",
+  "licence": "mit",
+  "source_sha256": "e380384f0c30d425d8c6c40f24471f9dd497fbdfa734a89c461a94aee95f0ef4",
+  "file": "bioclip_vitb16_visual_fp16.pt",
+  "sha256": "a83a5dc85dc05480bf6163d35d7abffdea330799229a858212088e2a732766ac"
+ },
+ "dinov2": {
+  "name": "timm vit_small_patch14_dinov2.lvd142m",
+  "note": "comparison only, not stored"
+ }
+}

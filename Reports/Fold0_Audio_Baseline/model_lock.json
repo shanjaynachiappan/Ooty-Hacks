@@ -1,0 +1,11 @@
+{
+ "selected_model": "logistic_regression",
+ "checkpoints": {
+  "seed0": {
+   "file": "logistic_regression_seed0.joblib",
+   "sha256": "3804ce8b490af2338b673dfd8fd9042a93f67d14bc7e70fc1fabd7cf279d6a80"
+  }
+ },
+ "config_sha256": "06a6b2761cd00810b54f3ac41404acbe1b75c7692c749b485a17d1c970cf9e7c",
+ "test_evaluated": false
+}

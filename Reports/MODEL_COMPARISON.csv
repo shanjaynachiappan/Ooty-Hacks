@@ -1,0 +1,14 @@
+modality,model,setting,cv_macro_f1,val_macro_f1,val_accuracy,val_top3,selected,evidence
+image,BioCLIP ViT-B/16 + logistic regression,"both, C=10",0.8885469542109503,0.8987176712176712,0.9035087719298246,0.9473684210526315,True,validation
+image,BioCLIP ViT-B/16 + linear SVM,"both, C=0.1",0.8849275171139833,0.8889215441421324,0.8947368421052632,0.9473684210526315,False,validation
+image,BioCLIP ViT-B/16 + linear SVM,"both, C=1",0.8855815833337972,0.8921046110751993,0.8947368421052632,0.9473684210526315,False,validation
+image,BioCLIP ViT-B/16 + linear SVM,"both, C=10",0.8723514732914343,0.8779102841602843,0.8859649122807017,0.9298245614035088,False,validation
+image,BioCLIP ViT-B/16 + small MLP,"both, 128 units",0.8717423747389663,0.8553980741480742,0.868421052631579,0.9122807017543859,False,validation
+image,MobileNetV3 seed 1 (existing),saved checkpoint,,0.742550388208283,0.7368421052631579,0.8596491228070176,False,validation
+image,MobileNetV3 3-seed average,saved checkpoints,,0.7311175236871831,0.7280701754385965,0.8596491228070176,False,validation
+audio,Perch v2 + logistic regression,"both, C=100",0.8804583612123308,0.935967608152715,0.9351851851851852,1.0,False,validation
+audio,Perch v2 + linear SVM,"both, C=0.1",0.8933899426786202,0.9233537523255627,0.9259259259259259,0.9907407407407407,False,validation
+audio,Perch v2 + linear SVM,"both, C=1",0.9067512501141497,0.9484549669004614,0.9444444444444444,1.0,True,validation
+audio,Perch v2 + linear SVM,"both, C=10",0.9038630505926244,0.9484549669004614,0.9444444444444444,1.0,False,validation
+audio,Perch v2 + small MLP,"both, 128 units",0.8777001567773908,0.9209268010066447,0.9166666666666666,0.9722222222222222,False,validation
+audio,Handcrafted features + logistic regression (existing),saved model,,0.6,0.602,0.833,False,validation
