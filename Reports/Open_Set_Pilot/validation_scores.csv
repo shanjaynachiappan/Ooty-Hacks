@@ -1,0 +1,7 @@
+modality,score,val_auroc
+image,one_minus_max_softmax,0.7269091847265222
+image,entropy,0.7332301341589267
+image,knn5_cosine,0.6501547987616099
+audio,one_minus_max_softmax,0.6414141414141414
+audio,entropy,0.6425364758698092
+audio,knn5_cosine,0.436026936026936

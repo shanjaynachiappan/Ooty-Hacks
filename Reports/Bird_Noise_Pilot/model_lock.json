@@ -1,0 +1,15 @@
+{
+ "selected_model": "svm_rbf",
+ "file": "svm_rbf.joblib",
+ "sha256": "cfd1ac4f19fd7e88d5c875309743293884e601b8c899e1241f462a7c668b1ed0",
+ "threshold": 0.5,
+ "selection": "validation balanced accuracy, then AUC",
+ "candidates": {
+  "logistic_regression": "C=0.05 balanced, standardised",
+  "svm_rbf": "C=5 gamma=scale balanced, standardised",
+  "extra_trees": "600 trees, min leaf 2, balanced_subsample"
+ },
+ "manifest_sha256": "91f9974c50f47f72a64b4ab1230da72c44aaa2821768335c5a33cf5ee6aa4922",
+ "module_sha256": "fd34cf11002bd4b256c65ffb977d44dfac257138087d242f5c470e222227eca5",
+ "test_evaluated": false
+}

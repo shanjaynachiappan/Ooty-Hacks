@@ -1,0 +1,20 @@
+true_label,Acridotheres tristis,Aegithina tiphia,Argya affinis,Centropus sinensis,Dicrurus macrocercus,Dicrurus paradiseus,Eudynamys scolopaceus,Gallus sonneratii,Leptocoma zeylonica,Myophonus horsfieldii,Orthotomus sutorius,Pavo cristatus,Pellorneum ruficeps,Pomatorhinus horsfieldii,Psilopogon haemacephalus,Psilopogon viridis,Psittacula krameri,Pycnonotus jocosus,Spilopelia chinensis
+Acridotheres tristis,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Aegithina tiphia,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Argya affinis,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Centropus sinensis,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Dicrurus macrocercus,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Dicrurus paradiseus,1,0,0,0,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0
+Eudynamys scolopaceus,0,0,0,0,1,0,7,0,0,0,0,0,0,0,0,0,0,0,0
+Gallus sonneratii,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0
+Leptocoma zeylonica,0,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0,0,0,0
+Myophonus horsfieldii,0,0,0,0,0,0,0,0,0,9,0,0,0,0,0,0,0,0,0
+Orthotomus sutorius,0,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0,0,0,0
+Pavo cristatus,1,0,0,0,0,0,0,1,0,0,0,8,0,0,0,0,1,0,0
+Pellorneum ruficeps,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0
+Pomatorhinus horsfieldii,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0
+Psilopogon haemacephalus,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,0,0,0,0
+Psilopogon viridis,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,0,0,0
+Psittacula krameri,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0
+Pycnonotus jocosus,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,0
+Spilopelia chinensis,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,3

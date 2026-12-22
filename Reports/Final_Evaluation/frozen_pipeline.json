@@ -1,0 +1,45 @@
+{
+ "frozen_utc": "2026-12-22 07:33:23",
+ "files": {
+  "Models/Final/image_head.joblib": "1485ccd4118ab6a6e9d8c97e4c29a3cf2a1f19f33930a1f58853d9fba1333606",
+  "Models/Final/audio_head.joblib": "6b10df74ee83a02eab0a447b2d5f6c7322c639de1af52d2d01642975b7b1da3e",
+  "Models/Final/bird_noise_gate.joblib": "d83f026c0d91f9f74a8f7faa26a4c313345b6e9cd03cf84cf4db1b136f291559",
+  "Models/Backbones/bioclip_vitb16_visual_fp16.pt": "a83a5dc85dc05480bf6163d35d7abffdea330799229a858212088e2a732766ac",
+  "Models/Backbones/perch_v2_no_dft.onnx": "4dcf71c18a147198545944bb5149697e89e3ad2e16637fa8f0edf6d13035a017",
+  "src/classifiers/heads.py": "57bf3c91124cf590b181f6e92f54e361437ec68ed98595a82fab9a6bfdbbae40",
+  "src/embeddings/embed.py": "2fd138b9d9ca8878970ed3a421a01726148f7ed95766bf1387948f412948e18b",
+  "src/pipeline/inference.py": "54d02aaad03b4e0fe407c821f46a0912965384eddc02e12fd86bd20b7a0565df",
+  "src/fusion/reliability.py": "fa7afe70065021dbb2e6a61c8625363646f79c5cac9b5ab9f450366a2e5caac4",
+  "src/audio/audio_pipeline.py": "fd34cf11002bd4b256c65ffb977d44dfac257138087d242f5c470e222227eca5",
+  "src/image/image_inference.py": "e585bce55502d9158bed6654c5245a5677f72dd220cf5e04b3be5df995a622cb"
+ },
+ "heads": {
+  "image": {
+   "version": "BioCLIP-logreg-fold0-v1",
+   "score": "one_minus_max_prob",
+   "thresholds": {
+    "ambiguous": 0.21675250662271328,
+    "unfamiliar": 0.6577756655632783
+   },
+   "T": 0.4856370099235583
+  },
+  "audio": {
+   "version": "Perch-linearSVM-fold0-v1",
+   "score": "knn_energy",
+   "thresholds": {
+    "ambiguous": 0.717644685242123,
+    "unfamiliar": 1.1989830211653734
+   },
+   "T": 0.1470660810883633
+  }
+ },
+ "gate": {
+  "threshold": 0.5,
+  "val_birds_rejected": 0.0,
+  "val_noise_caught": 0.9954337899543378,
+  "val_unknown_birds_rejected": 0.030303030303030304,
+  "n_birds": 108,
+  "n_noise": 219
+ },
+ "public_copy_note": "List of the 151 reserved files removed for publication; everything else is unchanged."
+}

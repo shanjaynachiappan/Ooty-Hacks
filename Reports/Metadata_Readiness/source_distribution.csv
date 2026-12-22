@@ -1,0 +1,7 @@
+modality,category,source,files,in_zip
+audio,known,inaturalist,77,31
+audio,known,xeno-canto,1333,675
+audio,unknown,inaturalist,21,15
+audio,unknown,xeno-canto,319,156
+image,known,inaturalist,1500,748
+image,unknown,inaturalist,449,214

@@ -1,0 +1,13 @@
+streamlit
+torch
+torchvision
+scikit-learn==1.6.1
+librosa
+soundfile
+joblib
+pandas
+pillow
+onnxruntime
+open_clip_torch
+scipy
+matplotlib

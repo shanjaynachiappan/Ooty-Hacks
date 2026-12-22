@@ -1,0 +1,27 @@
+role,scientific_name,photos_reserved,photos_test,photos_train,photos_validation,recordings_reserved,recordings_test,recordings_train,recordings_validation
+held-out unknown,Acridotheres fuscus,0,0,0,38,0,0,0,8
+held-out unknown,Athene brama,37,0,0,0,33,0,0,0
+held-out unknown,Dicrurus leucophaeus,0,38,0,0,0,22,0,0
+held-out unknown,Halcyon smyrnensis,0,32,0,0,0,41,0,0
+held-out unknown,Ocyceros griseus,0,0,0,30,0,0,0,25
+held-out unknown,Pycnonotus cafer,39,0,0,0,42,0,0,0
+known,Acridotheres tristis,0,6,20,7,0,6,25,8
+known,Aegithina tiphia,0,7,28,5,0,16,18,6
+known,Argya affinis,0,5,29,4,0,1,8,1
+known,Centropus sinensis,0,6,29,6,0,6,30,4
+known,Copsychus saularis,0,9,26,5,0,2,3,0
+known,Dicrurus macrocercus,0,6,22,6,0,4,25,8
+known,Dicrurus paradiseus,0,6,25,6,0,6,25,7
+known,Eudynamys scolopaceus,0,8,22,6,0,7,29,8
+known,Gallus sonneratii,0,7,27,7,0,4,35,4
+known,Leptocoma zeylonica,0,5,28,4,0,6,26,4
+known,Myophonus horsfieldii,0,5,28,4,0,7,26,9
+known,Orthotomus sutorius,0,3,26,8,0,8,25,5
+known,Pavo cristatus,0,5,22,8,0,6,17,11
+known,Pellorneum ruficeps,0,4,28,5,0,6,23,2
+known,Pomatorhinus horsfieldii,0,7,28,2,0,4,23,4
+known,Psilopogon haemacephalus,0,5,25,5,0,4,24,6
+known,Psilopogon viridis,0,5,27,4,0,5,31,8
+known,Psittacula krameri,0,5,26,7,0,9,28,3
+known,Pycnonotus jocosus,0,5,26,8,0,6,32,6
+known,Spilopelia chinensis,0,4,29,7,0,4,28,4

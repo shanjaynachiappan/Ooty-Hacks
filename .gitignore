@@ -1,0 +1,65 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+.streamlit/secrets.toml
+
+# Python, notebooks, caches
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.cache/
+tmp/
+temp/
+logs/
+*.log
+
+# Data: never publish raw media, archives or per-file lists
+Datasets/
+DATASETS/Raw/
+DATASETS/Processed/
+Input_Datasets/*
+!Input_Datasets/Training_Additions/
+Input_Datasets/Training_Additions/*
+!Input_Datasets/Training_Additions/README.md
+!Input_Datasets/Training_Additions/_TEMPLATE/
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.m4a
+*.jpg
+*.jpeg
+*.png
+*.webp
+!Reports/Fold0_*/plot_*.png
+!assets/*.png
+
+# Models and generated features
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+*.joblib
+*.pkl
+Models/Embeddings/
+
+# Reports that name people, places or individual files
+Reports/**/manifest.csv
+Reports/**/*predictions*.csv
+Reports/**/*misclassification_review.csv
+Reports/**/*location*.csv

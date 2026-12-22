@@ -1,0 +1,9 @@
+noise_subtype,is_biological_nuisance,files,called_bird
+engine,False,26,0
+fire,False,1,0
+human,False,142,6
+insect_chorus,True,8,1
+rain,False,11,1
+vehicle,False,4,0
+water,False,5,0
+wind,False,4,0

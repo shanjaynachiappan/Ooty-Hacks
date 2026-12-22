@@ -1,0 +1,95 @@
+{
+ "experiment": "fold0_known_species_image_baseline",
+ "model": "torchvision mobilenet_v3_large",
+ "weights": "MobileNet_V3_Large_Weights.IMAGENET1K_V2",
+ "weights_url": "https://download.pytorch.org/models/mobilenet_v3_large-5c1a4163.pth",
+ "weights_sha256": "5c1a416349c4cf298f2a6a5e2600ed0ee55e604713578f5e74e6bc8bcaef7997",
+ "zip_sha256": "9f04bd75af0b66e753b90ccb8a76bc75bb8447eed24afa3bf24d363ff0f8824b",
+ "classes": [
+  "Acridotheres tristis",
+  "Aegithina tiphia",
+  "Argya affinis",
+  "Centropus sinensis",
+  "Copsychus saularis",
+  "Dicrurus macrocercus",
+  "Dicrurus paradiseus",
+  "Eudynamys scolopaceus",
+  "Gallus sonneratii",
+  "Leptocoma zeylonica",
+  "Myophonus horsfieldii",
+  "Orthotomus sutorius",
+  "Pavo cristatus",
+  "Pellorneum ruficeps",
+  "Pomatorhinus horsfieldii",
+  "Psilopogon haemacephalus",
+  "Psilopogon viridis",
+  "Psittacula krameri",
+  "Pycnonotus jocosus",
+  "Spilopelia chinensis"
+ ],
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "batch_size": 32,
+ "resize_short_side": 256,
+ "crop": 224,
+ "mean": [
+  0.485,
+  0.456,
+  0.406
+ ],
+ "std": [
+  0.229,
+  0.224,
+  0.225
+ ],
+ "augment": {
+  "random_resized_crop_scale": [
+   0.6,
+   1.0
+  ],
+  "hflip": 0.5,
+  "color_jitter": [
+   0.2,
+   0.2,
+   0.2,
+   0.02
+  ]
+ },
+ "stage1": {
+  "trainable": "final linear layer",
+  "lr": 0.001,
+  "max_epochs": 10,
+  "patience": 3
+ },
+ "stage2": {
+  "trainable": "features[13:] + classifier",
+  "lr_backbone": 0.0001,
+  "lr_head": 0.0005,
+  "max_epochs": 20,
+  "patience": 5
+ },
+ "optimizer": "AdamW",
+ "weight_decay": 0.01,
+ "label_smoothing": 0.05,
+ "class_weights": "inverse train frequency, mean 1",
+ "batchnorm": "running statistics frozen",
+ "selection": "highest val macro-F1; tie-break lower unweighted val cross-entropy",
+ "test_policy": "scored once per seed after checkpoints are hashed",
+ "bootstrap": {
+  "unit": "group_id",
+  "n": 2000,
+  "seed": 12345
+ },
+ "versions": {
+  "python": "3.13.18",
+  "torch": "2.14.1+cpu",
+  "torchvision": "0.29.1+cpu",
+  "sklearn": "1.6.1",
+  "numpy": "2.4.6"
+ },
+ "device": "cpu",
+ "threads": 2
+}
