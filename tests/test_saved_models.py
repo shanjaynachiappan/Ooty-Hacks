@@ -13,10 +13,13 @@ T = {}; fz = json.loads((R / "Reports/Final_Evaluation/frozen_pipeline.json").re
 rg = pd.read_csv(R / "Reports/EXPERIMENT_REGISTRY.csv")
 for r in rg.itertuples():
     if isinstance(r.checkpoint_path, str): ref.setdefault(r.checkpoint_path, r.checkpoint_sha256); src.setdefault(r.checkpoint_path, "original registry")
+RV = json.loads((R / "tests/reviewed_source_changes.json").read_text())["files"]   # code changed on purpose after the freeze; models can never be listed
+T["reviewed changes are source code and start from the frozen version"] = all(f.startswith("src/") and f.endswith(".py") and v["frozen"] == fz["files"].get(f) for f, v in RV.items())
+for f, v in RV.items(): ref[f], src[f] = v["now"], "reviewed change"
 rows = []
 for f in sorted(set([str(p.relative_to(R)) for p in (R / "Models").rglob("*") if p.is_file()]) | set(ref)):
     h = sha(R / f) if (R / f).is_file() else None; rows.append(dict(file=f, bytes=(R / f).stat().st_size if h else None, sha256=h, reference=src.get(f, "none recorded"), matches=(h == ref[f]) if f in ref else None))
-D = pd.DataFrame(rows); D.to_csv(R / "Reports/Final_Evaluation/model_hashes.csv", index=False)
+D = pd.DataFrame(rows); D.to_csv(R / "tests/saved_model_hashes.csv", index=False)   # the list in Reports/Final_Evaluation is history
 T[f"hashes match for all {len(ref)} files with a reference"] = bool((D.matches.dropna() == True).all()) and int(D.matches.notna().sum()) == len(ref)
 hd = {m: joblib.load(R / f"Models/Final/{m}_head.joblib") for m in ("image", "audio")}; gate = joblib.load(R / "Models/Final/bird_noise_gate.joblib")
 for m in hd: T[f"{m} head loads with frozen thresholds"] = hd[m]["thresholds"] == fz["heads"][m]["thresholds"] and hd[m]["T"] == fz["heads"][m]["T"] and len(hd[m]["classes"]) == 20

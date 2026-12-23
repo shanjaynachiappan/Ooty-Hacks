@@ -39,9 +39,9 @@ class Pipeline:
         elif p_bird is not None and self.gate and p_bird < self.gate["threshold"]: out, why = HD.OUTCOMES[3], "sounds like background noise, not a bird (exploratory check)"
         else: out, why = HD.outcome("ok", [], p, score, h["thresholds"])
         sim = X[0] @ h["model"]["prototypes"].T; q = np.argsort(-sim)[:3]
-        return dict(modality=mod, status="ok", probs=p, top5=[(h["classes"][i], float(p[i])) for i in o], outcome=out, reason=why, unfamiliarity=score, score_name=h["score"], thresholds=h["thresholds"], quality_level=level, quality_score=LEVELS[level], quality_flags=bad if level == "poor" else [], quality_notes=list(flags), nearest_known=[(h["classes"][i], float(sim[i])) for i in q], p_bird=p_bird, version=h["version"], error=None)
+        return dict(modality=mod, track="birds", status="ok", probs=p, classes=list(h["classes"]), top5=[(h["classes"][i], float(p[i])) for i in o], outcome=out, reason=why, unfamiliarity=score, score_name=h["score"], thresholds=h["thresholds"], quality_level=level, quality_score=LEVELS[level], quality_flags=bad if level == "poor" else [], quality_notes=list(flags), nearest_known=[(h["classes"][i], float(sim[i])) for i in q], p_bird=p_bird, version=h["version"], error=None)
 
-    def invalid(self, mod, e): return dict(modality=mod, status="invalid", probs=None, top5=[], outcome=HD.OUTCOMES[3], reason="the file could not be read", unfamiliarity=None, score_name=None, thresholds=None, quality_level="invalid", quality_score=0.0, quality_flags=["unreadable"], quality_notes=["unreadable"], nearest_known=[], p_bird=None, version=self.heads[mod]["version"], error=repr(e)[:200])
+    def invalid(self, mod, e): return dict(modality=mod, track="birds", status="invalid", probs=None, top5=[], outcome=HD.OUTCOMES[3], reason="the file could not be read", unfamiliarity=None, score_name=None, thresholds=None, quality_level="invalid", quality_score=0.0, quality_flags=["unreadable"], quality_notes=["unreadable"], nearest_known=[], p_bird=None, version=self.heads[mod]["version"], error=repr(e)[:200])
 
     def image(self, data):
         from PIL import Image, ImageOps

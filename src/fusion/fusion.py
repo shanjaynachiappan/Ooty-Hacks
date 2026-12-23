@@ -11,7 +11,7 @@ def report(obs: Observation):
     missing = [n + (": not supplied" if m is None else ": unusable (" + str(m.error) + ")") for n, m, u in (("image", img, ui), ("audio", aud, ua)) if not u]
     agree = (img.predicted_class == aud.predicted_class) if ui and ua else None
     if ui and ua:
-        evidence = "Synthetic evaluation pair" if obs.is_synthetic else "Genuine multimodal observation" if obs.pair_type == "genuine" else "Unverified pair"
+        evidence = "Synthetic evaluation pair" if obs.is_synthetic else "Genuine multimodal observation" if obs.pair_type == "genuine" else "Pair declared by the user, not verified" if obs.pair_type == "user_declared_same_observation" else "Unverified pair"
     else:
         evidence = "Image-only" if ui else "Audio-only" if ua else "Insufficient evidence"
     status = "Insufficient evidence" if not (ui or ua) else "Conflicting modalities" if agree is False else "Modalities agree" if agree else "Single modality"

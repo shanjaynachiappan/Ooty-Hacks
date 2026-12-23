@@ -1,11 +1,13 @@
-# Other animals: photo recognition
+# Other animals: photo recognition in the app
+
+This page is about the earlier 20-species model. The app also has a newer 55-species photo model, which is the default: [report](../Reports/EXPERIMENTAL_IMAGE_MODELS.md).
 
 A separate, experimental model for 20 mammals, reptiles and amphibians. It shares only the frozen BioCLIP encoder with the bird system. Bird and animal species are never in one classifier.
 
-> It may misidentify unfamiliar or visually similar species. Predictions require expert verification.
+> It may misidentify unfamiliar or visually similar species. Predictions require expert verification. Never use a result to decide whether an animal is safe to approach, handle or eat, or for a medical decision. This model knows no snakes.
 
 ## Use it
-Run `streamlit run app/streamlit_app.py`, open **Animal Image Recognition** and upload a JPG, PNG or WEBP photo. The page shows the closest known species, confidence, unfamiliarity score, photo quality and warnings.
+Run `streamlit run app/streamlit_app.py`, open **Identify a photo**, choose **Other animal** and **Earlier models**, and upload a JPG, PNG or WEBP photo. The page shows the closest known species, confidence, unfamiliarity score, photo quality and warnings.
 
 | Result | Meaning |
 |---|---|
@@ -32,7 +34,7 @@ Do not combine these with the bird results: species and files differ.
 | Calotes versicolor | Salea horsfieldii | 78% of 49 |
 | Rhacophorus malabaricus | Raorchestes signatus | 12% of 90 |
 
-- Sound: noise is often given an animal name, and leopard and tiger are confused. See `Reports/Friend_Dataset/Canopy_X_Animal/Research/research_findings.md`.
+- Sound: noise is often given an animal name, and leopard and tiger are confused. See the [research findings](../Reports/Friend_Dataset/Canopy_X_Animal/Research/research_findings.md).
 - BioCLIP and Perch may have seen some of these public files before, so field results may be worse.
 - Photo and sound are never combined for animals.
 - The test list and the 6 reserved species are used up. New claims need new files.
