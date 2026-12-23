@@ -1,0 +1,72 @@
+[
+ {
+  "type": "real model",
+  "case": "20 species, none of them in the bird list",
+  "passed": true
+ },
+ {
+  "type": "real model",
+  "case": "live photos match the saved training features",
+  "passed": true
+ },
+ {
+  "type": "real model",
+  "case": "predictions are complete",
+  "passed": true
+ },
+ {
+  "type": "unit",
+  "case": "corrupt, empty and unsupported files are refused",
+  "passed": true
+ },
+ {
+  "type": "unit",
+  "case": "blank photo is poor quality, not unfamiliar",
+  "passed": true
+ },
+ {
+  "type": "unit",
+  "case": "lookalike species are never marked reliable",
+  "passed": true
+ },
+ {
+  "type": "unit",
+  "case": "a changed model file is refused",
+  "passed": true
+ },
+ {
+  "type": "simulated page",
+  "case": "disclaimer and failure rate always shown",
+  "passed": true
+ },
+ {
+  "type": "simulated page",
+  "case": "photo upload gives a result",
+  "passed": true
+ },
+ {
+  "type": "simulated page",
+  "case": "expert review and sourced facts shown",
+  "passed": true
+ },
+ {
+  "type": "simulated page",
+  "case": "page works without the graph file",
+  "passed": true
+ },
+ {
+  "type": "simulated page",
+  "case": "lookalike warning shown for a palm squirrel photo",
+  "passed": true
+ },
+ {
+  "type": "simulated page",
+  "case": "corrupt upload gives a clear message",
+  "passed": true
+ },
+ {
+  "type": "simulated page",
+  "case": "missing model: clear message, bird pages still open",
+  "passed": true
+ }
+]

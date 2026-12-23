@@ -1,0 +1,87 @@
+[
+ {
+  "type": "unit",
+  "case": "graph: every link has a source and both ends exist",
+  "passed": true
+ },
+ {
+  "type": "unit",
+  "case": "graph: every species has one genus and one family",
+  "passed": true
+ },
+ {
+  "type": "unit",
+  "case": "graph: 46 species, reserved ones marked not recognised",
+  "passed": true
+ },
+ {
+  "type": "unit",
+  "case": "graph: relatives",
+  "passed": true
+ },
+ {
+  "type": "unit",
+  "case": "graph: unknown name is not invented",
+  "passed": true
+ },
+ {
+  "type": "unit",
+  "case": "graph: rebuild gives the same graph",
+  "passed": true
+ },
+ {
+  "type": "unit",
+  "case": "priority: low confidence alone is not queued",
+  "passed": true
+ },
+ {
+  "type": "unit",
+  "case": "priority: unfamiliar file is queued",
+  "passed": true
+ },
+ {
+  "type": "unit",
+  "case": "priority: more novelty ranks higher",
+  "passed": true
+ },
+ {
+  "type": "unit",
+  "case": "priority: poor quality is never queued as novel",
+  "passed": true
+ },
+ {
+  "type": "unit",
+  "case": "priority: disagreement counts only for a confirmed pair",
+  "passed": true
+ },
+ {
+  "type": "unit",
+  "case": "priority: ecology ignored when its details are unreliable",
+  "passed": true
+ },
+ {
+  "type": "unit",
+  "case": "priority: experimental model ranks lower",
+  "passed": true
+ },
+ {
+  "type": "unit",
+  "case": "priority: budget respected and nothing hidden",
+  "passed": true
+ },
+ {
+  "type": "unit",
+  "case": "priority: unreadable files handled",
+  "passed": true
+ },
+ {
+  "type": "unit",
+  "case": "mixture: one species needs no second",
+  "passed": true
+ },
+ {
+  "type": "unit",
+  "case": "mixture: a clean mix is found",
+  "passed": true
+ }
+]

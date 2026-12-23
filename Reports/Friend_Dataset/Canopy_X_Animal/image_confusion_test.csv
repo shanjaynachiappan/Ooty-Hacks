@@ -1,0 +1,21 @@
+,Axis axis,Bos gaurus,Calotes versicolor,Cuon alpinus,Duttaphrynus melanostictus,Elephas maximus,Funambulus palmarum,Hoplobatrachus tigerinus,Macaca radiata,Macaca silenus,Melursus ursinus,Muntiacus vaginalis,Nilgiritragus hylocrius,Panthera pardus,Panthera tigris,Pteropus medius,Ratufa indica,Rhacophorus malabaricus,Rusa unicolor,Semnopithecus johnii
+Axis axis,26,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Bos gaurus,0,34,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+Calotes versicolor,0,0,35,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Cuon alpinus,1,0,0,31,0,0,0,0,0,0,0,2,0,0,1,0,0,0,0,0
+Duttaphrynus melanostictus,0,0,0,0,32,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0
+Elephas maximus,0,0,0,0,0,33,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+Funambulus palmarum,0,0,1,0,0,0,33,0,0,0,0,0,0,0,0,0,1,0,0,0
+Hoplobatrachus tigerinus,0,0,0,0,0,0,0,34,0,0,1,0,0,0,0,0,0,0,0,0
+Macaca radiata,0,0,0,0,0,0,0,0,35,0,0,0,0,0,0,0,0,0,0,0
+Macaca silenus,0,0,1,0,0,0,0,0,0,30,0,0,0,0,0,1,0,0,0,3
+Melursus ursinus,0,0,0,0,0,0,0,0,0,0,35,0,0,0,0,0,0,0,0,0
+Muntiacus vaginalis,0,0,0,2,0,0,0,0,0,0,0,31,1,0,0,0,0,0,1,0
+Nilgiritragus hylocrius,0,1,0,0,0,0,0,0,0,0,0,0,33,0,0,0,0,0,1,0
+Panthera pardus,0,0,0,0,0,0,0,0,0,0,0,1,0,31,2,1,0,0,0,0
+Panthera tigris,0,0,0,0,0,1,0,0,0,0,0,0,0,1,31,0,0,0,2,0
+Pteropus medius,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,34,0,0,0,0
+Ratufa indica,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,28,0,0,0
+Rhacophorus malabaricus,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,35,0,0
+Rusa unicolor,0,1,1,1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,30,0
+Semnopithecus johnii,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,35

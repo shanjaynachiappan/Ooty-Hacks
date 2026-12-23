@@ -1,0 +1,13 @@
+species,test_files,precision,recall,f1
+Axis axis,3,0.6667,0.6667,0.6667
+Duttaphrynus melanostictus,2,0.6667,1.0,0.8
+Elephas maximus,1,1.0,1.0,1.0
+Funambulus palmarum,12,0.9231,1.0,0.96
+Hoplobatrachus tigerinus,3,0.75,1.0,0.8571
+Muntiacus vaginalis,13,0.8667,1.0,0.9286
+Panthera pardus,2,0.3333,0.5,0.4
+Panthera tigris,2,0.0,0.0,0.0
+Pteropus medius,3,0.75,1.0,0.8571
+Ratufa indica,3,1.0,1.0,1.0
+Rhacophorus malabaricus,0,0.0,0.0,0.0
+Rusa unicolor,10,1.0,0.5,0.6667

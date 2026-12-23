@@ -6,12 +6,12 @@ import streamlit as st
 
 ROOT = Path(__file__).resolve().parents[1]
 R, M = ROOT / "Reports", ROOT / "Models"
-for d in ("image", "audio", "open_set", "pipeline"):
+for d in ("image", "audio", "open_set", "pipeline", "ecology", "friend_dataset"):
     if str(ROOT / "src" / d) not in sys.path: sys.path.insert(0, str(ROOT / "src" / d))
 st.set_page_config(page_title="Biodiversity Discovery AI", layout="wide")
-PAGES = ["Overview", "Identify a photo", "Identify a recording", "Species model results", "Bird versus noise", "Open-set pilot", "Audio-image evidence", "Experiments", "Similar unfamiliar files"]
+PAGES = ["Overview", "Identify a photo", "Identify a recording", "Species model results", "Bird versus noise", "Open-set pilot", "Audio-image evidence", "Experiments", "Similar unfamiliar files", "Animal Image Recognition"]
 page = st.sidebar.radio("Page", PAGES)
-st.sidebar.caption("Pilot on about half of the CANOPY-X files. Predictions cover 20 known species only.")
+st.sidebar.caption("Separate model for 20 other animals. Experimental." if page == "Animal Image Recognition" else "Pilot on about half of the CANOPY-X files. Predictions cover 20 known species only.")
 
 
 @st.cache_data
@@ -33,8 +33,8 @@ def audio_model():
 def pipeline():
     """New pipeline, or None when its files are missing (the original models are then used)."""
     try:
-        from inference import Pipeline
-        p = Pipeline(ROOT); need = [ROOT / "Models/Backbones" / f for f in ("bioclip_vitb16_visual_fp16.pt", "perch_v2_no_dft.onnx")]
+        from inference_v2 import PipelineV2
+        p = PipelineV2(ROOT); need = [ROOT / "Models/Backbones" / f for f in ("bioclip_vitb16_visual_fp16.pt", "perch_v2_no_dft.onnx")]
         return p if all(f.exists() for f in need) else None
     except Exception: return None
 
@@ -93,6 +93,7 @@ elif page == "Identify a recording":
         result(res, f.getvalue()) if new else show(res, "audio")
 elif page == "Species model results":
     st.title(page); q = R / "MODEL_COMPARISON.csv"
+    if (R / "UPDATED_MODEL_COMPARISON.md").exists(): st.markdown((R / "UPDATED_MODEL_COMPARISON.md").read_text()); st.divider()
     if q.exists(): st.subheader("Model comparison"); st.dataframe(pd.read_csv(q)); st.subheader("Original models")
     t1, t2 = st.tabs(["Photos", "Audio"])
     with t1: st.markdown((R / "Fold0_Image_Baseline/image_baseline_summary.md").read_text()); st.image(str(R / "Fold0_Image_Baseline/plot_confusion_matrix_normalized.png")); st.image(str(R / "Fold0_Image_Baseline/plot_training_curves.png"))
@@ -107,14 +108,34 @@ elif page == "Open-set pilot":
     if q.exists(): st.markdown(q.read_text()); st.divider(); st.subheader("Earlier pilot")
     st.markdown((R / "Open_Set_Pilot/open_set_summary.md").read_text())
 elif page == "Audio-image evidence":
-    st.title("Photo and recording together"); a = st.file_uploader("Photo", type=["jpg", "jpeg", "png"], key="fp"); b = st.file_uploader("Recording", type=["wav", "mp3", "flac", "ogg"], key="fr"); same = st.checkbox("Both files are from the same bird, place and time")
+    st.title("Photo, recording and location together"); a = st.file_uploader("Photo", type=["jpg", "jpeg", "png"], key="fp"); b = st.file_uploader("Recording", type=["wav", "mp3", "flac", "ogg"], key="fr"); same = st.checkbox("Both files are from the same bird, place and time")
+    meta = {}
+    with st.expander("Place and season (optional)"):
+        st.caption("Leave anything you do not know empty. Missing details never count against a species. Nothing entered here leaves this app.")
+        c1, c2, c3 = st.columns(3); meta["latitude"] = c1.number_input("Latitude", -90.0, 90.0, value=None, format="%.4f"); meta["longitude"] = c2.number_input("Longitude", -180.0, 180.0, value=None, format="%.4f"); meta["elevation_m"] = c3.number_input("Height above sea level (m)", -100, 9000, value=None)
+        MN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]; c4, c5 = st.columns(2); q = c4.selectbox("Month", ["Not known"] + MN); meta["month"] = MN.index(q) + 1 if q in MN else None
+        from compat import HABITATS, label
+        q = c5.selectbox("Habitat", ["Not known"] + list(HABITATS)); meta["habitat"] = q if q in HABITATS else None; meta["obscured"] = st.checkbox("The location is only approximate")
+    meta = {k: v for k, v in meta.items() if v not in (None, False)}; meta = meta if set(meta) - {"obscured"} else None
     if (a or b) and pipeline() is None: st.error("The new model files are missing, so combined analysis is unavailable.")
     elif a or b:
-        P_ = pipeline(); i, u = P_.image(a.getvalue()) if a else None, P_.audio(b.getvalue()) if b else None; z = P_.fuse(i, u, "user_declared_same_observation" if same and a and b else "single")
+        P_ = pipeline()
+        if meta and P_.ecology is None: meta = None; st.info("Place and season were not used: their reference data file is not installed.")
+        i, u = P_.image(a.getvalue()) if a else None, P_.audio(b.getvalue()) if b else None; z = P_.fuse_with_ecology(i, u, meta, "user_declared_same_observation" if same and a and b else "single")
         st.subheader(z["state"] + (f": {z['species']}" if z["species"] else "")); st.write("Why: " + z["reason"] + ".")
+        if z["state"] == "POTENTIALLY_UNFAMILIAR": st.info("Unlike the training files. This is not evidence of a new species; an expert must check it.")
         if z["conflict"]: st.warning("The photo and the recording point to different species.")
+        if z["probs"] is not None: c1, c2, c3 = st.columns(3); c1.metric("Closest known species", z["best_candidate"]); c2.metric("Confidence among the 20", f"{max(z['probs']):.0%}"); c3.metric("Fit with place and season", "not supplied" if meta is None else label(z["ecology"]))
         st.table(pd.DataFrame([(n, z["top_by_modality"][k] or "none", z["state_by_modality"][k], f"{z['reliability'][k]:.2f}", f"{z['weights'][k]:.0%}") for n, k in (("Photo", "image"), ("Recording", "audio"))], columns=["Source", "Closest known species", "Result alone", "Reliability", "Share of decision"]))
-        for n in z["notes"]: st.write("- " + n)
-        st.caption("Pilot rules. Too few genuine pairs exist to measure how accurate the combination is.")
+        if meta:
+            e = P_.ecology.assess(meta); st.write(f"**Place and season.** Reliability {e['reliability']:.2f} of 1 ({e['location_note']})."); show_ = [s for s in dict.fromkeys([z["best_candidate"], z["top_by_modality"]["image"], z["top_by_modality"]["audio"]]) if s]
+            for s in show_:
+                st.write(f"{s}: **{label(e['scores'][s])}**"); d = e["detail"][s]; st.table(pd.DataFrame([({"range": "Recorded nearby", "elevation": "Height", "season": "Month", "habitat": "Habitat"}[k], "no information" if v is None else f"{v:.2f}", d["why"].get(k, "not supplied")) for k, v in d["parts"].items()], columns=["Check", "Fit (0 to 1)", "Based on"]))
+        st.write("**How this result was reached**")
+        for n in z["trace"]: st.write("- " + n)
+        st.caption("Place and season only support the photo and sound. They cannot make a bird unfamiliar, and an unusual place does not mean a new species. Reference data: eBird through GBIF (CC BY 4.0), AWS Terrain Tiles, AVONET. Too few genuine pairs exist to measure how accurate the combination is.")
     st.divider(); st.markdown((R / "Multimodal_Readiness/multimodal_readiness.md").read_text())
+elif page == "Animal Image Recognition":
+    from animal_page import render
+    render(pipeline)
 else: st.title(page); st.dataframe(csv("Reports/EXPERIMENT_REGISTRY.csv"))

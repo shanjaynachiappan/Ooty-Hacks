@@ -1,5 +1,5 @@
 {
- "pages": 9,
+ "pages": 10,
  "uploads": "simulated, not a real browser",
  "results": [
   {
@@ -52,6 +52,12 @@
   },
   {
    "case": "page: Similar unfamiliar files",
+   "passed": true,
+   "shown": null,
+   "exceptions": []
+  },
+  {
+   "case": "page: Animal Image Recognition",
    "passed": true,
    "shown": null,
    "exceptions": []

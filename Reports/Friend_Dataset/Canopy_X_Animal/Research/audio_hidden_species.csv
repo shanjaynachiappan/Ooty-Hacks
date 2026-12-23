@@ -1,0 +1,13 @@
+hidden_species,recordings,wrongly_named,ambiguous,flagged_unfamiliar,auroc_one_minus_max_prob,auroc_energy,auroc_knn5,auroc_prototype,auroc_knn_energy
+Axis axis,10,0.5,0.5,0.0,0.813,0.487,0.645,0.702,0.563
+Duttaphrynus melanostictus,9,0.778,0.222,0.0,0.661,0.187,0.811,0.779,0.484
+Elephas maximus,5,0.6,0.4,0.0,0.778,0.519,0.555,0.542,0.583
+Funambulus palmarum,38,0.395,0.605,0.0,0.774,0.247,0.899,0.887,0.796
+Hoplobatrachus tigerinus,10,1.0,0.0,0.0,0.618,0.1,0.774,0.75,0.289
+Muntiacus vaginalis,52,0.712,0.288,0.0,0.821,0.342,0.628,0.629,0.441
+Panthera pardus,9,0.778,0.222,0.0,0.842,0.367,0.737,0.756,0.597
+Panthera tigris,8,0.625,0.375,0.0,0.861,0.413,0.606,0.658,0.52
+Pteropus medius,14,0.571,0.429,0.0,0.732,0.471,0.728,0.801,0.727
+Ratufa indica,15,0.667,0.333,0.0,0.718,0.495,0.738,0.787,0.718
+Rhacophorus malabaricus,6,1.0,0.0,0.0,0.585,0.175,0.677,0.671,0.28
+Rusa unicolor,38,0.5,0.5,0.0,0.872,0.306,0.828,0.864,0.659

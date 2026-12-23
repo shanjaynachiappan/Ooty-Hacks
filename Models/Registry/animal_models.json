@@ -1,0 +1,141 @@
+{
+ "track": "other animals",
+ "note": "Test and reserved unfamiliar files are used up. Do not tune on them.",
+ "licences": "Training media: iNaturalist, Xeno-canto and GBIF files under their own licences, mostly CC BY-NC. Credit the authors.",
+ "lookalikes": {
+  "Funambulus palmarum": {
+   "unfamiliar_relative": "Funambulus tristriatus",
+   "files": 175,
+   "wrongly_named": 0.7943
+  },
+  "Calotes versicolor": {
+   "unfamiliar_relative": "Salea horsfieldii",
+   "files": 49,
+   "wrongly_named": 0.7755
+  },
+  "Rhacophorus malabaricus": {
+   "unfamiliar_relative": "Raorchestes signatus",
+   "files": 90,
+   "wrongly_named": 0.1222
+  }
+ },
+ "lookalike_source": "near_to column of the dataset's labels.csv",
+ "models": [
+  {
+   "modality": "image",
+   "file": "Models/Friend_Dataset/Canopy_X_Animal/image_head.joblib",
+   "sha256": "eb3a7767d8422552fcad8ec1e2de272d200d3a8d457c08907750defb4ff8caff",
+   "backbone": "BioCLIP ViT-B/16, frozen",
+   "backbone_file": "Models/Backbones/bioclip_vitb16_visual_fp16.pt",
+   "backbone_sha256": "a83a5dc85dc05480bf6163d35d7abffdea330799229a858212088e2a732766ac",
+   "backbone_licence": "MIT",
+   "preprocessing": "whole photo and centre crop, 224 px (src/embeddings/embed.py: views)",
+   "embedding_code_sha256": "2fd138b9d9ca8878970ed3a421a01726148f7ed95766bf1387948f412948e18b",
+   "name": "animal-image",
+   "version": "canopy-x-animal-image-v1",
+   "active": true,
+   "status": "in the dashboard, experimental",
+   "classifier": "logistic, C=10.0",
+   "classes": [
+    "Axis axis",
+    "Bos gaurus",
+    "Calotes versicolor",
+    "Cuon alpinus",
+    "Duttaphrynus melanostictus",
+    "Elephas maximus",
+    "Funambulus palmarum",
+    "Hoplobatrachus tigerinus",
+    "Macaca radiata",
+    "Macaca silenus",
+    "Melursus ursinus",
+    "Muntiacus vaginalis",
+    "Nilgiritragus hylocrius",
+    "Panthera pardus",
+    "Panthera tigris",
+    "Pteropus medius",
+    "Ratufa indica",
+    "Rhacophorus malabaricus",
+    "Rusa unicolor",
+    "Semnopithecus johnii"
+   ],
+   "training_data": "canopy_x_animal_dataset train.csv (2804 files)",
+   "training_manifest_sha256": "dc45eb66240df2d4ce80be6c72a4b29ecf0c6562dd7d5661124e5bd2ba9c5226",
+   "trained": "2026-12-23",
+   "metrics": {
+    "test_scored_once": {
+     "files": 686,
+     "accuracy": 0.9417,
+     "macro_f1": 0.942,
+     "weighted_f1": 0.9415
+    },
+    "reserved_unfamiliar": {
+     "files": 415,
+     "auroc": 0.7563,
+     "wrongly_named": 0.4627,
+     "flagged_unfamiliar": 0.2169,
+     "ambiguous": 0.3205
+    }
+   },
+   "limitations": [
+    "46.3% of files of the reserved unfamiliar species were given a known species name",
+    "not a multimodal model: photo and sound are never combined for animals",
+    "lookalike species are confused"
+   ]
+  },
+  {
+   "modality": "audio",
+   "file": "Models/Friend_Dataset/Canopy_X_Animal/audio_head.joblib",
+   "sha256": "fb3268b12a1c098c32ebec8d82f2ca12958361c1f2e3e8a5d7745789a318e8e4",
+   "backbone": "Perch v2, frozen",
+   "backbone_file": "Models/Backbones/perch_v2_no_dft.onnx",
+   "backbone_sha256": "4dcf71c18a147198545944bb5149697e89e3ad2e16637fa8f0edf6d13035a017",
+   "backbone_licence": "Apache-2.0",
+   "preprocessing": "up to six 5 s windows at 32 kHz (src/embeddings/embed.py: windows)",
+   "embedding_code_sha256": "2fd138b9d9ca8878970ed3a421a01726148f7ed95766bf1387948f412948e18b",
+   "name": "animal-audio",
+   "version": "canopy-x-animal-audio-v1",
+   "active": false,
+   "status": "experimental, not in the dashboard",
+   "classifier": "svm, C=0.1",
+   "classes": [
+    "Axis axis",
+    "Duttaphrynus melanostictus",
+    "Elephas maximus",
+    "Funambulus palmarum",
+    "Hoplobatrachus tigerinus",
+    "Muntiacus vaginalis",
+    "Panthera pardus",
+    "Panthera tigris",
+    "Pteropus medius",
+    "Ratufa indica",
+    "Rhacophorus malabaricus",
+    "Rusa unicolor"
+   ],
+   "training_data": "canopy_x_animal_dataset train.csv (214 files)",
+   "training_manifest_sha256": "dc45eb66240df2d4ce80be6c72a4b29ecf0c6562dd7d5661124e5bd2ba9c5226",
+   "trained": "2026-12-23",
+   "metrics": {
+    "test_scored_once": {
+     "files": 54,
+     "accuracy": 0.8333,
+     "macro_f1": 0.7397,
+     "weighted_f1": 0.8111
+    },
+    "reserved_unfamiliar": {
+     "files": 28,
+     "auroc": 0.6958,
+     "wrongly_named": 1.0,
+     "flagged_unfamiliar": 0.0,
+     "ambiguous": 0.0
+    }
+   },
+   "limitations": [
+    "100.0% of files of the reserved unfamiliar species were given a known species name",
+    "not a multimodal model: photo and sound are never combined for animals",
+    "experimental: not offered in the dashboard and not ready for unfamiliar animals",
+    "54 test recordings only",
+    "no model for: Macaca radiata, Semnopithecus johnii, Macaca silenus"
+   ]
+  }
+ ]
+}
