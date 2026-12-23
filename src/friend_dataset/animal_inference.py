@@ -28,7 +28,7 @@ class AnimalPhotos:
             encoder = embed.BioCLIP(str(root / self.card["backbone_file"]))
         self.encoder = encoder
 
-    def _invalid(self, why): return dict(status="invalid", state="NOISE_OR_INVALID", reason=why, top5=[], confidence=None, unfamiliarity=None, thresholds=self.head["thresholds"], quality_level="invalid", quality_notes=[], reliable=False, lookalike=None, version=self.head["version"])
+    def _invalid(self, why): return dict(track="animals", status="invalid", state="NOISE_OR_INVALID", reason=why, top5=[], confidence=None, unfamiliarity=None, thresholds=self.head["thresholds"], quality_level="invalid", quality_notes=[], reliable=False, lookalike=None, version=self.head["version"])
 
     def predict(self, data):
         from PIL import Image, ImageOps
@@ -44,4 +44,4 @@ class AnimalPhotos:
     def decide(self, X, level="good", notes=()):
         h = self.head; p, s = HD.raw_scores(h["model"], X, h["T"]); u = float(HD.combine(s, h["ref"])[h["score"]][0]); p = p[0]; o = np.argsort(-p)[:5]
         out, why = HD.outcome("ok", list(notes) if level == "poor" else [], p, u, h["thresholds"]); top = self.classes[o[0]]
-        return dict(status="ok", state=STATE[out], reason=why.replace("_", " "), top5=[(self.classes[i], float(p[i])) for i in o], confidence=float(p[o[0]]), unfamiliarity=u, thresholds=h["thresholds"], quality_level=level, quality_notes=[n.replace("_", " ") for n in notes], reliable=out == HD.OUTCOMES[0] and level == "good" and top not in self.registry["lookalikes"], lookalike=self.registry["lookalikes"].get(top), version=h["version"], probs=p)
+        return dict(track="animals", status="ok", state=STATE[out], reason=why.replace("_", " "), top5=[(self.classes[i], float(p[i])) for i in o], confidence=float(p[o[0]]), unfamiliarity=u, thresholds=h["thresholds"], quality_level=level, quality_notes=[n.replace("_", " ") for n in notes], reliable=out == HD.OUTCOMES[0] and level == "good" and top not in self.registry["lookalikes"], lookalike=self.registry["lookalikes"].get(top), version=h["version"], probs=p, classes=list(self.classes))

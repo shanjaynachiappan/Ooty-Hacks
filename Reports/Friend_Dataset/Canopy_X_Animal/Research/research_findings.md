@@ -41,7 +41,7 @@ Other weaknesses:
 | Link with photographer or recordist | 0.05 | 0.61 |
 | Link with place | 0.22 | 0.68 |
 
-- **Photo groups are stable and follow species.** Two groups each merge a pair or more of species.
+- **Photo groups are stable and follow species.** In four groups (5, 9, 14 and 19 in `cluster_groups.csv`) no species makes up half of the files.
 - **Recording groups are unstable and follow the recordist and place almost as much as the species.** 3 of 9 come mostly from one person or place. Do not read them as biology.
 - People and places often recorded only one species, so these links overlap. Only 79 recordings could be checked for recordist and 33 for place.
 - Camera and recorder models are not in the metadata and could not be checked.

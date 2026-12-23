@@ -1,141 +1,107 @@
-"""Biodiversity Discovery AI pilot dashboard. Shows saved results only. Run: streamlit run app/streamlit_app.py (FFmpeg needed for some MP3s)."""
-import json, sys
+"""Biodiversity Discovery AI dashboard. Run from the project folder: streamlit run app/streamlit_app.py (FFmpeg needed for some MP3s)."""
+import sys
 from pathlib import Path
+from types import SimpleNamespace
 import pandas as pd
 import streamlit as st
-
-ROOT = Path(__file__).resolve().parents[1]
-R, M = ROOT / "Reports", ROOT / "Models"
-for d in ("image", "audio", "open_set", "pipeline", "ecology", "friend_dataset"):
-    if str(ROOT / "src" / d) not in sys.path: sys.path.insert(0, str(ROOT / "src" / d))
+if str(Path(__file__).resolve().parent) not in sys.path: sys.path.insert(0, str(Path(__file__).resolve().parent))
 st.set_page_config(page_title="Biodiversity Discovery AI", layout="wide")
-PAGES = ["Overview", "Identify a photo", "Identify a recording", "Species model results", "Bird versus noise", "Open-set pilot", "Audio-image evidence", "Experiments", "Similar unfamiliar files", "Animal Image Recognition"]
-page = st.sidebar.radio("Page", PAGES)
-st.sidebar.caption("Separate model for 20 other animals. Experimental." if page == "Animal Image Recognition" else "Pilot on about half of the CANOPY-X files. Predictions cover 20 known species only.")
+import dash_core as D, dash_info as I
+PHOTO, SOUND = ["jpg", "jpeg", "png", "webp"], ["wav", "mp3", "flac", "ogg"]
+PAGES = ["Overview", "Identify a photo", "Identify a recording", "Photo and sound together", "Bird species", "Other animal species", "Potentially unfamiliar", "Ambiguous", "History", "Data quality and models"]
 
 
-@st.cache_data
-def csv(p): return pd.read_csv(ROOT / p)
-@st.cache_data
-def js(p): return json.loads((ROOT / p).read_text())
-@st.cache_resource
-def image_model():
-    from image_inference import ImageClassifier
-    s = js("Models/Fold0_Image_Baseline/selected_checkpoint.json")
-    return ImageClassifier(str(M / "Fold0_Image_Baseline" / s["file"]), str(R / "Fold0_Image_Baseline/config.json"), s["sha256"])
-@st.cache_resource
-def audio_model():
-    from audio_pipeline import AudioClassifier
-    return AudioClassifier(str(M / "Fold0_Audio_Baseline" / js("Reports/Fold0_Audio_Baseline/model_lock.json")["checkpoints"]["seed0"]["file"]))
+def sealed_note(track):
+    c = D.XP.card(track, D.ROOT); s = c["sealed_test"]; st.caption(f"{D.NAMES[track]}: {c['species']} species, {s['accuracy']:.1%} right on {s['photos']} sealed test photos of {s['species_tested']} species.")
 
 
-@st.cache_resource
-def pipeline():
-    """New pipeline, or None when its files are missing (the original models are then used)."""
-    try:
-        from inference_v2 import PipelineV2
-        p = PipelineV2(ROOT); need = [ROOT / "Models/Backbones" / f for f in ("bioclip_vitb16_visual_fp16.pt", "perch_v2_no_dft.onnx")]
-        return p if all(f.exists() for f in need) else None
-    except Exception: return None
+def photo_page():
+    st.title("Identify a photo"); group = st.radio("What is in the photo?", ["Bird", "Other animal", "Not sure"], horizontal=True); model = D.NEW if group == "Not sure" else st.radio("Model", [D.NEW, D.OLD], horizontal=True, captions=["More species, tested once on sealed photos", "20 birds or 20 other animals"])
+    if group == "Other animal" and model == D.OLD:
+        from animal_page import render
+        render(lambda: SimpleNamespace(bioclip=D.encoder()), D.record); return
+    tracks = {"Bird": ["birds"], "Other animal": ["animals"]}.get(group, ["birds", "animals"]); f = st.file_uploader("Photo", type=PHOTO)
+    if model == D.NEW:
+        got = {t: D.experimental(t) if f else (None, "") for t in tracks}
+        for t in tracks:
+            if got[t][1]: D.cannot(D.NAMES[t], got[t][1])
+            else: sealed_note(t)
+    if not f: return
+    data = f.getvalue(); key = "photo " + D.fingerprint(data); D.photo_check(f)
+    if model == D.OLD: D.earlier("image", data, "Photo", key + " earlier"); return
+    if any(m is None for m, _ in got.values()): return
+    if group != "Not sure": t = tracks[0]; r = D.analyse(t, data, got[t][0].image)
+    else:
+        both = D.analyse("both", data, lambda b: D.XP.identify_both(b, got["birds"][0], got["animals"][0]))
+        if both is None: return
+        guess, res = both; t = guess or "birds"
+        if guess: st.info(f"Suggestion: this photo looks more like the known {'birds' if t == 'birds' else 'other animals'}. It is only a suggestion. Change it below if it is wrong."); t = st.radio("Show the result of", tracks, index=tracks.index(t), format_func=D.NAMES.get, horizontal=True, key="choice " + key)
+        r = res[t]
+    if r: D.attempt("The result could not be shown", D.result, r, data, D.NAMES[t], "Photo", f"{key} {group}", got[t][0])
 
 
-STATE = {"Known species": "KNOWN_SPECIES", "Potentially unfamiliar observation": "POTENTIALLY_UNFAMILIAR", "Ambiguous observation": "AMBIGUOUS", "Noise or invalid observation": "NOISE_OR_INVALID"}
+def sound_page():
+    st.title("Identify a recording"); st.info("This page uses the existing bird sound model, which knows 20 birds. The team's new sound models are pending and are not connected. Sounds of other animals are not offered.")
+    f = st.file_uploader("Recording", type=SOUND)
+    if f: st.audio(f); D.earlier("audio", f.getvalue(), "Recording", "sound " + D.fingerprint(f.getvalue()))
 
 
-def result(r, data):
-    st.subheader(STATE[r["outcome"]]); st.write("Why: " + r["reason"] + ".")
-    if r["status"] != "ok": return
-    if r["outcome"].startswith("Potentially"): st.info("Unlike the training files. This is not evidence of a new species; an expert must check it.")
-    a, b, c = st.columns(3); a.metric("Closest known species", r["top5"][0][0]); b.metric("Confidence among the 20", f"{r['top5'][0][1]:.0%}"); c.metric("Quality", {"good": "Good", "caution": "Use with caution", "poor": "Poor"}[r["quality_level"]])
-    st.write(f"Unfamiliarity score: {r['unfamiliarity']:.2f}. Ambiguous above {r['thresholds']['ambiguous']:.2f}, potentially unfamiliar above {r['thresholds']['unfamiliar']:.2f}.")
-    if r["quality_notes"]: st.write("Quality notes: " + ", ".join(r["quality_notes"]).replace("_", " "))
-    st.table(pd.DataFrame([(s, f"{p:.1%}") for s, p in r["top5"]], columns=["Known species", "Confidence"])); st.write("Most similar known species: " + ", ".join(f"{s} ({v:.2f})" for s, v in r["nearest_known"]))
-    if r["modality"] == "audio":
-        import matplotlib.pyplot as plt, numpy as np, mel
-        f, ax = plt.subplots(2, 1, figsize=(9, 4.5), layout="constrained"); m = r["waveform"]; ax[0].plot(np.arange(len(m)) / r["sample_rate"], m, lw=.4); ax[0].set_xlim(0, len(m) / r["sample_rate"]); ax[0].set_ylabel("level"); mel.plot(mel.log_mel(m), "Mel spectrogram", ax[1]); st.pyplot(f); plt.close(f)
-        w = pd.DataFrame(r["windows"]); w["support"] = w.support.map("{:.0%}".format); w.columns = ["From (s)", "To (s)", "Confidence in the top species"]; st.write("Where in the recording the top species is supported:"); st.table(w)
-    elif st.button("Show which areas mattered (about 30 seconds)"):
-        import matplotlib.pyplot as plt
-        v, h, s = pipeline().occlusion(data); f, ax = plt.subplots(figsize=(4, 4)); ax.imshow(v); q = max(float(abs(h).max()), 1e-6); ax.imshow(h, cmap="RdBu_r", vmin=-q, vmax=q, alpha=.5, extent=[0, 224, 224, 0]); ax.axis("off"); st.pyplot(f); plt.close(f); st.caption(f"Red: hiding this area lowers the score for {s}. This shows what the model responds to, not that it is right.")
-    st.caption(f"Model: {r['version']}. The pretrained model may have seen some public wildlife files before, so real-world results may be worse than in our tests.")
+def pair_page():
+    st.title("Photo and sound together"); st.write("Birds only. One file is enough. Two files are combined only if you confirm that they show the same bird."); model = st.radio("Bird photo model", [D.NEW, D.OLD], horizontal=True)
+    a = st.file_uploader("Photo", type=PHOTO, key="fp"); b = st.file_uploader("Recording", type=SOUND, key="fr"); same = st.checkbox("Both files are from the same bird, place and time"); meta = place()
+    if not (a or b): return
+    p, why = D.pipeline(photo=bool(a) and model == D.OLD); x, no = D.experimental("birds") if a and model == D.NEW else (None, "")
+    if no: D.cannot(D.NAMES["birds"], no); return
+    if why and (b or model == D.OLD): D.cannot("The bird sound model" if b else "The earlier bird photo model", why); return
+    D.attempt(D.FAIL, combined, p, x, a, b, same, meta)
 
 
-def show(res, kind):
-    from decision import decide
-    d = decide(res, res.get("entropy_normalised"), js("Reports/Open_Set_Pilot/open_set_lock.json")["thresholds"][kind])
-    st.subheader(d["category"]); st.write("Reason: " + d["reason"])
-    st.warning("Exploratory. In testing, most unfamiliar species were not flagged, so \"Known candidate\" does not confirm the species.")
-    if res["status"] == "ok":
-        t = pd.DataFrame(res["top5"]); t["confidence"] = t.confidence.map("{:.1%}".format); st.table(t)
-        st.caption("Confidence compares the 20 known species with each other and is not calibrated. Model: " + res["model_version"])
-    if res.get("quality_warnings"): st.write("Quality warnings: " + ", ".join(res["quality_warnings"]))
-
-
-if page == "Overview":
-    st.title("Biodiversity Discovery AI: pilot results")
-    a, b = csv("Reports/Fold0_Image_Baseline/image_seed_comparison.csv"), csv("Reports/Fold0_Audio_Baseline/audio_baseline_metrics.csv"); b = b[b.split.eq("test")].set_index("metric").value
-    c1, c2 = st.columns(2)
-    c1.metric("Photo model test accuracy, mean of 3 seeds", f"{a.test_accuracy.mean():.1%}"); c2.metric("Audio model test accuracy", f"{b['accuracy']:.1%}")
-    st.write("Each test set has fewer than 120 files, so treat these as rough estimates."); st.subheader("Files available per species"); st.dataframe(csv("Reports/CANOPY_X_Audit/species_media_availability.csv"))
-elif page == "Identify a photo":
-    st.title(page); f = st.file_uploader("Photo", type=["jpg", "jpeg", "png"])
-    if f:
-        new = pipeline(); res = new.image(f.getvalue()) if new else image_model().predict(f.getvalue())
-        if res["status"] == "ok": st.image(f, width=360)
-        else: st.error("This photo could not be read. Try another JPG or PNG file.")
-        result(res, f.getvalue()) if new else show(res, "image")
-elif page == "Identify a recording":
-    st.title(page); f = st.file_uploader("Recording", type=["wav", "mp3", "flac", "ogg"])
-    if f:
-        new = pipeline(); res = new.audio(f.getvalue()) if new else audio_model().predict(f.getvalue())
-        if res["status"] == "ok": st.audio(f)
-        else: st.error("This recording could not be read. Try another WAV, MP3, FLAC or OGG file.")
-        result(res, f.getvalue()) if new else show(res, "audio")
-elif page == "Species model results":
-    st.title(page); q = R / "MODEL_COMPARISON.csv"
-    if (R / "UPDATED_MODEL_COMPARISON.md").exists(): st.markdown((R / "UPDATED_MODEL_COMPARISON.md").read_text()); st.divider()
-    if q.exists(): st.subheader("Model comparison"); st.dataframe(pd.read_csv(q)); st.subheader("Original models")
-    t1, t2 = st.tabs(["Photos", "Audio"])
-    with t1: st.markdown((R / "Fold0_Image_Baseline/image_baseline_summary.md").read_text()); st.image(str(R / "Fold0_Image_Baseline/plot_confusion_matrix_normalized.png")); st.image(str(R / "Fold0_Image_Baseline/plot_training_curves.png"))
-    with t2: st.markdown((R / "Fold0_Audio_Baseline/audio_baseline_summary.md").read_text()); st.image(str(R / "Fold0_Audio_Baseline/plot_confusion_matrix.png"))
-elif page == "Similar unfamiliar files":
-    st.title(page); p = R / "Clustering/cluster_summary.csv"
-    if not p.exists(): st.info("No grouping results have been saved yet.")
-    else: st.markdown((R / "Clustering/clustering_summary.md").read_text()); st.dataframe(pd.read_csv(p))
-elif page == "Bird versus noise": st.markdown((R / "Bird_Noise_Pilot/bird_noise_summary.md").read_text())
-elif page == "Open-set pilot":
-    q = R / "FINAL_ML_STATUS.md"
-    if q.exists(): st.markdown(q.read_text()); st.divider(); st.subheader("Earlier pilot")
-    st.markdown((R / "Open_Set_Pilot/open_set_summary.md").read_text())
-elif page == "Audio-image evidence":
-    st.title("Photo, recording and location together"); a = st.file_uploader("Photo", type=["jpg", "jpeg", "png"], key="fp"); b = st.file_uploader("Recording", type=["wav", "mp3", "flac", "ogg"], key="fr"); same = st.checkbox("Both files are from the same bird, place and time")
-    meta = {}
+def place():
+    from compat import HABITATS
+    m = {}; MN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
     with st.expander("Place and season (optional)"):
         st.caption("Leave anything you do not know empty. Missing details never count against a species. Nothing entered here leaves this app.")
-        c1, c2, c3 = st.columns(3); meta["latitude"] = c1.number_input("Latitude", -90.0, 90.0, value=None, format="%.4f"); meta["longitude"] = c2.number_input("Longitude", -180.0, 180.0, value=None, format="%.4f"); meta["elevation_m"] = c3.number_input("Height above sea level (m)", -100, 9000, value=None)
-        MN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]; c4, c5 = st.columns(2); q = c4.selectbox("Month", ["Not known"] + MN); meta["month"] = MN.index(q) + 1 if q in MN else None
-        from compat import HABITATS, label
-        q = c5.selectbox("Habitat", ["Not known"] + list(HABITATS)); meta["habitat"] = q if q in HABITATS else None; meta["obscured"] = st.checkbox("The location is only approximate")
-    meta = {k: v for k, v in meta.items() if v not in (None, False)}; meta = meta if set(meta) - {"obscured"} else None
-    if (a or b) and pipeline() is None: st.error("The new model files are missing, so combined analysis is unavailable.")
-    elif a or b:
-        P_ = pipeline()
-        if meta and P_.ecology is None: meta = None; st.info("Place and season were not used: their reference data file is not installed.")
-        i, u = P_.image(a.getvalue()) if a else None, P_.audio(b.getvalue()) if b else None; z = P_.fuse_with_ecology(i, u, meta, "user_declared_same_observation" if same and a and b else "single")
-        st.subheader(z["state"] + (f": {z['species']}" if z["species"] else "")); st.write("Why: " + z["reason"] + ".")
-        if z["state"] == "POTENTIALLY_UNFAMILIAR": st.info("Unlike the training files. This is not evidence of a new species; an expert must check it.")
-        if z["conflict"]: st.warning("The photo and the recording point to different species.")
-        if z["probs"] is not None: c1, c2, c3 = st.columns(3); c1.metric("Closest known species", z["best_candidate"]); c2.metric("Confidence among the 20", f"{max(z['probs']):.0%}"); c3.metric("Fit with place and season", "not supplied" if meta is None else label(z["ecology"]))
-        st.table(pd.DataFrame([(n, z["top_by_modality"][k] or "none", z["state_by_modality"][k], f"{z['reliability'][k]:.2f}", f"{z['weights'][k]:.0%}") for n, k in (("Photo", "image"), ("Recording", "audio"))], columns=["Source", "Closest known species", "Result alone", "Reliability", "Share of decision"]))
-        if meta:
-            e = P_.ecology.assess(meta); st.write(f"**Place and season.** Reliability {e['reliability']:.2f} of 1 ({e['location_note']})."); show_ = [s for s in dict.fromkeys([z["best_candidate"], z["top_by_modality"]["image"], z["top_by_modality"]["audio"]]) if s]
-            for s in show_:
-                st.write(f"{s}: **{label(e['scores'][s])}**"); d = e["detail"][s]; st.table(pd.DataFrame([({"range": "Recorded nearby", "elevation": "Height", "season": "Month", "habitat": "Habitat"}[k], "no information" if v is None else f"{v:.2f}", d["why"].get(k, "not supplied")) for k, v in d["parts"].items()], columns=["Check", "Fit (0 to 1)", "Based on"]))
-        st.write("**How this result was reached**")
-        for n in z["trace"]: st.write("- " + n)
-        st.caption("Place and season only support the photo and sound. They cannot make a bird unfamiliar, and an unusual place does not mean a new species. Reference data: eBird through GBIF (CC BY 4.0), AWS Terrain Tiles, AVONET. Too few genuine pairs exist to measure how accurate the combination is.")
-    st.divider(); st.markdown((R / "Multimodal_Readiness/multimodal_readiness.md").read_text())
-elif page == "Animal Image Recognition":
-    from animal_page import render
-    render(pipeline)
-else: st.title(page); st.dataframe(csv("Reports/EXPERIMENT_REGISTRY.csv"))
+        c1, c2, c3 = st.columns(3); m["latitude"] = c1.number_input("Latitude", -90.0, 90.0, value=None, format="%.4f"); m["longitude"] = c2.number_input("Longitude", -180.0, 180.0, value=None, format="%.4f"); m["elevation_m"] = c3.number_input("Height above sea level (m)", -100, 9000, value=None)
+        c4, c5 = st.columns(2); q = c4.selectbox("Month", ["Not known"] + MN); m["month"] = MN.index(q) + 1 if q in MN else None; q = c5.selectbox("Habitat", ["Not known"] + list(HABITATS)); m["habitat"] = q if q in HABITATS else None; m["obscured"] = st.checkbox("The location is only approximate")
+    m = {k: v for k, v in m.items() if v is not None and v is not False}; return m if set(m) - {"obscured"} else None
+
+
+def combined(p, x, a, b, same, meta):
+    """p: earlier bird photo and sound models. x: new bird photo model, or None."""
+    from compat import Ecology, label
+    da, db = a.getvalue() if a else None, b.getvalue() if b else None; i = D.analyse("birds" if x else "earlier image", da, (x or p).image) if a else None; u = D.analyse("earlier audio", db, p.audio) if b else None
+    if (a and i is None) or (b and u is None): return
+    if p: eco = p.ecology
+    else:
+        try: eco = Ecology()
+        except FileNotFoundError: eco = None
+    if meta and eco is None: meta = None; st.info("Place and season were not used: their reference data file is not installed.")
+    pair = "user_declared_same_observation" if same and a and b else "single"; z = x.fuse_with_sound(i, u, p.heads["audio"]["classes"] if p else x.classes, meta, eco, pair) if x else p.fuse_with_ecology(i, u, meta, pair)
+    used = [m for m, k in ((i, "image"), (u, "audio")) if z["weights"][k] > 0]; n = len(used[0]["classes"] if len(used) == 1 else z["classes"]); noise = z["state"] == "NOISE_OR_INVALID"; best = None if noise or z["probs"] is None else z["best_candidate"]   # n: species known to the model or models that decided
+    top = {k: None if z["state_by_modality"][k] == "NOISE_OR_INVALID" else v for k, v in z["top_by_modality"].items()}; care = list(i.get("cautions", ())) if i and top["image"] else []
+    who = "; ".join(f"{q}: {m['version']}" for q, m in (("photo", i), ("sound", u)) if m); D.record("pair " + " ".join(D.fingerprint(q) for q in (da, db) if q), "Photo and sound" if a and b else "Photo" if a else "Recording", who, z["state"], z["reason"], best, max(z["probs"]) if best else None, care)
+    D.heading(z["state"], f": {z['species']}" if z["species"] else ""); st.write("Why: " + z["reason"] + ".")
+    if noise: st.warning(D.UNUSABLE)
+    elif z["state"] == "POTENTIALLY_UNFAMILIAR": st.info(D.UNFAMILIAR)
+    elif z["state"] == "KNOWN_SPECIES": st.info(f"This is the closest match among {n} species, not a confirmed identification.")
+    for q, m in (("photo", i), ("recording", u)):
+        if m is not None and m["status"] != "ok": st.error(f"The {q} could not be read, so it was not used.")
+    if z["conflict"]: st.warning("The photo and the recording point to different species.")
+    if z["comparable"] is False: st.warning("The photo and the recording cannot be compared, because one model does not know the species the other suggests. " + "; ".join(f"{s}: known to {w}" for s, w in z["known_by"].items()) + ".")
+    for q in care: st.warning(q)
+    if best: c1, c2, c3 = st.columns([2, 1, 1]); c1.metric("Closest known species", best); c2.metric(f"Confidence among the {n}", f"{max(z['probs']):.0%}"); c3.metric("Fit with place and season", "not supplied" if meta is None else label(z["ecology"]))
+    st.table(pd.DataFrame([(q, top[k] or "none", z["state_by_modality"][k] if m else "not supplied", f"{z['reliability'][k]:.2f}", f"{z['weights'][k]:.0%}") for q, k, m in (("Photo", "image", i), ("Recording", "audio", u))], columns=["Source", "Closest known species", "Result alone", "Reliability", "Share of decision"]))
+    if meta:
+        e = eco.assess(meta); st.write(f"**Place and season.** Reliability {e['reliability']:.2f} of 1 ({e['location_note']}).")
+        for s in [s for s in dict.fromkeys([best, top["image"], top["audio"]]) if s]:
+            st.write(f"{s}: **{label(e['scores'].get(s))}**"); d = e["detail"].get(s)
+            if d is None: st.write("This species is not in the place and season data, so they had no effect on it."); continue
+            st.table(pd.DataFrame([({"range": "Recorded nearby", "elevation": "Height", "season": "Month", "habitat": "Habitat"}[k], "no information" if v is None else f"{v:.2f}", d["why"].get(k, "not supplied")) for k, v in d["parts"].items()], columns=["Check", "Fit (0 to 1)", "Based on"]))
+    st.write("**How this result was reached**")
+    for q in z["trace"]: st.write("- " + q)
+    st.caption(f"Answered by: {who}. Place and season only support the photo and sound. They cannot make a bird unfamiliar, and an unusual place does not mean a new species. Reference data: eBird through GBIF (CC BY 4.0), AWS Terrain Tiles, AVONET. Too few genuine pairs exist to measure how accurate the combination is.")
+
+
+page = st.sidebar.radio("Page", PAGES); st.sidebar.caption(D.SAFETY)
+SHOW = [I.overview, photo_page, sound_page, pair_page, lambda: I.explorer("birds"), lambda: I.explorer("animals"), lambda: I.label_page("POTENTIALLY_UNFAMILIAR"), lambda: I.label_page("AMBIGUOUS"), I.history_page, I.data_page]
+SHOW[PAGES.index(page)]()

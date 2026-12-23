@@ -45,6 +45,7 @@ Input_Datasets/Training_Additions/*
 *.webp
 !Reports/Fold0_*/plot_*.png
 !assets/*.png
+!docs/screenshots/*.png
 
 # Models and generated features
 *.npz
@@ -63,3 +64,8 @@ Reports/**/manifest.csv
 Reports/**/*predictions*.csv
 Reports/**/*misclassification_review.csv
 Reports/**/*location*.csv
+
+# Lists that name people or individual files
+*_private.*
+*_private/
+Models/Experimental/**/*.csv

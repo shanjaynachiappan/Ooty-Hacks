@@ -1,0 +1,22 @@
+{
+ "note": "Source files changed on purpose after the pipeline was frozen on 2026-12-22. The freeze record itself is history and stays unchanged. A file passes only if \"frozen\" equals the freeze record and \"now\" equals the file. Review the change before adding an entry. Models are never listed here.",
+ "reviewed": "2026-12-23",
+ "evidence": "20,000 random valid results without noise gave the same fusion decision, and 20,000 gave the same outcome, as the frozen code. The recorded validation predictions are repeated by tests/test_saved_models.py.",
+ "files": {
+  "src/classifiers/heads.py": {
+   "frozen": "57bf3c91124cf590b181f6e92f54e361437ec68ed98595a82fab9a6bfdbbae40",
+   "now": "117ac4d238ef12ba8ca4fc94a3ccc2ef82a6f87457e121187b4b337b2e739de9",
+   "reason": "A score or probability that is not a number is reported as invalid instead of being compared with thresholds."
+  },
+  "src/fusion/reliability.py": {
+   "frozen": "fa7afe70065021dbb2e6a61c8625363646f79c5cac9b5ab9f450366a2e5caac4",
+   "now": "a0e46c1f9297dd2f8af8b0e7745288cb37c2852e59bfc84aafe3fc4e9853b939",
+   "reason": "A result judged noise or unusable gives no species evidence; results with invalid numbers or another species list are refused; species known to one model only are averaged over the models that know them."
+  },
+  "src/pipeline/inference.py": {
+   "frozen": "54d02aaad03b4e0fe407c821f46a0912965384eddc02e12fd86bd20b7a0565df",
+   "now": "1b978811e49af592808d8e169e0ccdd9da6d7d2e30192d1e24dbc90b0a919b6f",
+   "reason": "Results also state their species list and the label \"birds\". No calculation changed."
+  }
+ }
+}

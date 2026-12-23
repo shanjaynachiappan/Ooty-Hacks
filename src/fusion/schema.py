@@ -2,7 +2,7 @@
 from dataclasses import asdict, dataclass, field
 from typing import Any, Optional
 
-PAIR_TYPES = ("genuine", "synthetic_same_species", "synthetic_conflict", "synthetic_range_shift", "single")
+PAIR_TYPES = ("genuine", "user_declared_same_observation", "synthetic_same_species", "synthetic_conflict", "synthetic_range_shift", "single")
 
 
 @dataclass

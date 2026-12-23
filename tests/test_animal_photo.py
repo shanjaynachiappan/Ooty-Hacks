@@ -6,7 +6,7 @@ import numpy as np, pandas as pd, streamlit as st
 from PIL import Image
 from streamlit.testing.v1 import AppTest
 R = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(R / "src/friend_dataset")); import animal_inference as AI
-A = str(R / "app/streamlit_app.py"); PAGE = "Animal Image Recognition"; out = []
+A = str(R / "app/streamlit_app.py"); PAGE = "Identify a photo"; out = []
 def t(kind, n, ok): out.append(dict(type=kind, case=n, passed=bool(ok))); print("PASS" if ok else "FAIL", f"[{kind}]", n, flush=True)
 m = AI.AnimalPhotos(); d = pd.read_csv(R / "Datasets/Friend_Dataset/Canopy_X_Animal/Manifests/train.csv", dtype=str, keep_default_na=False); d = d[d.modality.eq("image")]; E = {}
 for p in sorted((R / "Models/Friend_Dataset/Canopy_X_Animal/Embeddings/image").glob("part_*.npz"))[:3]: z = np.load(p); E.update({str(f): (a, b) for f, a, b in zip(z["file_path"], z["a"], z["b"])})
@@ -25,7 +25,7 @@ with tempfile.TemporaryDirectory() as q:
     except ValueError: ok = True
     t("unit", "a changed model file is refused", ok)
 UP = {}; st.file_uploader = lambda label, **k: io.BytesIO(UP[label]) if label in UP else None
-def page(): at = AppTest.from_file(A, default_timeout=300).run(); at.sidebar.radio[0].set_value(PAGE).run(); return at
+def page(): at = AppTest.from_file(A, default_timeout=300).run(); at.sidebar.radio[0].set_value(PAGE).run(); at.main.radio[0].set_value("Other animal").run(); at.main.radio[1].set_value("Earlier models").run(); return at
 text = lambda at: " ".join(x.value for k in ("markdown", "warning", "error", "info", "caption") for x in getattr(at, k))
 at = page(); t("simulated page", "disclaimer and failure rate always shown", not at.exception and AI.DISCLAIMER in text(at) and "46.3%" in text(at))
 UP["Animal photo"] = (R / S.file_path.iloc[0]).read_bytes(); at = page(); t("simulated page", "photo upload gives a result", not at.exception and at.subheader[0].value in AI.STATE.values() and len(at.metric) == 3 and "46.3%" in text(at))

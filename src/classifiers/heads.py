@@ -46,6 +46,7 @@ def outcome(status, quality_flags, p, score, thr, margin=.10):
     """Order matters: unusable or poor input is reported as such and never as unfamiliar."""
     if status != "ok": return OUTCOMES[3], "the file could not be read"
     if quality_flags: return OUTCOMES[3], "poor quality: " + ", ".join(quality_flags)
+    if not (np.isfinite(score) and np.isfinite(p).all()): return OUTCOMES[3], "no valid score could be computed"
     if score > thr["unfamiliar"]: return OUTCOMES[1], "unlike the training files for the 20 known species"
     t = np.sort(p)[::-1]
     if score > thr["ambiguous"]: return OUTCOMES[2], "less similar to the known species than most known files"
