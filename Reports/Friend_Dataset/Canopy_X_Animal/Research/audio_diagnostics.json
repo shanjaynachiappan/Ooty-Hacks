@@ -1,0 +1,61 @@
+{
+ "recordings": 214,
+ "species": 12,
+ "cv_accuracy_by_recordist": 0.7850467289719626,
+ "cv_accuracy_random": 0.8878504672897196,
+ "species_mean_recall": 0.6418333333333334,
+ "hidden_species": {
+  "recordings": 214,
+  "wrongly_named": 0.6169953271028038,
+  "ambiguous": 0.38300467289719625,
+  "flagged": 0.0,
+  "mean_auroc": {
+   "one_minus_max_prob": 0.75625,
+   "energy": 0.34241666666666665,
+   "knn5": 0.7188333333333333,
+   "prototype": 0.7355,
+   "knn_energy": 0.55475
+  }
+ },
+ "noise": {
+  "clips": 64,
+  "given_animal_name": 0.828125,
+  "by_type": {
+   "engine": 1.0,
+   "fire": 0.75,
+   "human": 0.625,
+   "insect_chorus": 0.75,
+   "rain": 1.0,
+   "vehicle": 0.75,
+   "water": 0.875,
+   "wind": 0.875
+  }
+ },
+ "mixed_calls": {
+  "False": {
+   "files": 58,
+   "cv_accuracy": 0.6379310344827587
+  },
+  "True": {
+   "files": 13,
+   "cv_accuracy": 0.6923076923076923
+  },
+  "not stated": {
+   "files": 143,
+   "cv_accuracy": 0.8531468531468531
+  }
+ },
+ "by_source": {
+  "inaturalist": {
+   "files": 143,
+   "cv_accuracy": 0.8531468531468531
+  },
+  "xeno-canto": {
+   "files": 71,
+   "cv_accuracy": 0.647887323943662
+  }
+ },
+ "nearest_neighbour_same_recordist": 0.6354166666666666,
+ "files_with_same_recordist_and_species": 96,
+ "corr_recordings_recall": 0.5676607559805121
+}

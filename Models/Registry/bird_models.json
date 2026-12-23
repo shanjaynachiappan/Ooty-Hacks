@@ -1,0 +1,128 @@
+{
+ "track": "birds",
+ "selected_by": "Models/active_version.json",
+ "note": "Validation figures are development results, not an independent test.",
+ "licences": "Training media: iNaturalist and Xeno-canto files under their own licences, many non-commercial.",
+ "models": [
+  {
+   "modality": "image",
+   "file": "Models/Final/image_head.joblib",
+   "sha256": "1485ccd4118ab6a6e9d8c97e4c29a3cf2a1f19f33930a1f58853d9fba1333606",
+   "backbone": "BioCLIP ViT-B/16, frozen",
+   "backbone_file": "Models/Backbones/bioclip_vitb16_visual_fp16.pt",
+   "backbone_sha256": "a83a5dc85dc05480bf6163d35d7abffdea330799229a858212088e2a732766ac",
+   "backbone_licence": "MIT",
+   "preprocessing": "whole photo and centre crop, 224 px (src/embeddings/embed.py: views)",
+   "embedding_code_sha256": "2fd138b9d9ca8878970ed3a421a01726148f7ed95766bf1387948f412948e18b",
+   "name": "bird-image",
+   "version": "BioCLIP-logreg-fold0-v1",
+   "active": false,
+   "classifier": "logistic regression",
+   "training_data": "CANOPY-X fold 0 training files",
+   "training_manifest_sha256": null,
+   "trained": "2026-12-22 07:33:23",
+   "metrics": {
+    "development_validation": {
+     "n": 405,
+     "accuracy": 0.8914,
+     "macro_f1": 0.8913
+    }
+   },
+   "limitations": [
+    "20 bird species only",
+    "lookalike species are often given a known name",
+    "BioCLIP and Perch may have seen some of these public files"
+   ]
+  },
+  {
+   "modality": "image",
+   "file": "Models/Updated/v2/image_head.joblib",
+   "sha256": "33efdde0c988bd6809841554ccd5ba87fd98a5e91eda3192495af97a9b2146b7",
+   "backbone": "BioCLIP ViT-B/16, frozen",
+   "backbone_file": "Models/Backbones/bioclip_vitb16_visual_fp16.pt",
+   "backbone_sha256": "a83a5dc85dc05480bf6163d35d7abffdea330799229a858212088e2a732766ac",
+   "backbone_licence": "MIT",
+   "preprocessing": "whole photo and centre crop, 224 px (src/embeddings/embed.py: views)",
+   "embedding_code_sha256": "2fd138b9d9ca8878970ed3a421a01726148f7ed95766bf1387948f412948e18b",
+   "name": "bird-image",
+   "version": "v2",
+   "active": true,
+   "classifier": "svm, C=0.1",
+   "training_data": "CANOPY-X fold 0 and expansion training files (2050)",
+   "training_manifest_sha256": "9199ad1175153de631013e0b5dc7a77bdd1c49083d2235eec2d8b892456871b5",
+   "trained": "2026-12-22 11:37",
+   "metrics": {
+    "development_validation": {
+     "n": 405,
+     "accuracy": 0.916,
+     "macro_f1": 0.9146
+    }
+   },
+   "limitations": [
+    "20 bird species only",
+    "lookalike species are often given a known name",
+    "BioCLIP and Perch may have seen some of these public files"
+   ]
+  },
+  {
+   "modality": "audio",
+   "file": "Models/Final/audio_head.joblib",
+   "sha256": "6b10df74ee83a02eab0a447b2d5f6c7322c639de1af52d2d01642975b7b1da3e",
+   "backbone": "Perch v2, frozen",
+   "backbone_file": "Models/Backbones/perch_v2_no_dft.onnx",
+   "backbone_sha256": "4dcf71c18a147198545944bb5149697e89e3ad2e16637fa8f0edf6d13035a017",
+   "backbone_licence": "Apache-2.0",
+   "preprocessing": "up to six 5 s windows at 32 kHz (src/embeddings/embed.py: windows)",
+   "embedding_code_sha256": "2fd138b9d9ca8878970ed3a421a01726148f7ed95766bf1387948f412948e18b",
+   "name": "bird-audio",
+   "version": "Perch-linearSVM-fold0-v1",
+   "active": true,
+   "classifier": "linear SVM",
+   "training_data": "CANOPY-X fold 0 training files",
+   "training_manifest_sha256": null,
+   "trained": "2026-12-22 07:33:23",
+   "metrics": {
+    "development_validation": {
+     "n": 145,
+     "accuracy": 0.9241,
+     "macro_f1": 0.9288
+    }
+   },
+   "limitations": [
+    "20 bird species only",
+    "lookalike species are often given a known name",
+    "BioCLIP and Perch may have seen some of these public files"
+   ]
+  },
+  {
+   "modality": "audio",
+   "file": "Models/Updated/v2/audio_head.joblib",
+   "sha256": "3e0a9d3847a8f5beae1939959601477c6191919387c034ddde5ce932348bf115",
+   "backbone": "Perch v2, frozen",
+   "backbone_file": "Models/Backbones/perch_v2_no_dft.onnx",
+   "backbone_sha256": "4dcf71c18a147198545944bb5149697e89e3ad2e16637fa8f0edf6d13035a017",
+   "backbone_licence": "Apache-2.0",
+   "preprocessing": "up to six 5 s windows at 32 kHz (src/embeddings/embed.py: windows)",
+   "embedding_code_sha256": "2fd138b9d9ca8878970ed3a421a01726148f7ed95766bf1387948f412948e18b",
+   "name": "bird-audio",
+   "version": "v2",
+   "active": false,
+   "classifier": "svm, C=1.0",
+   "training_data": "CANOPY-X fold 0 and expansion training files (1001)",
+   "training_manifest_sha256": "4bc3f1726becf846eab9e4029003eb3c1d4d5881d4836c0422418c63ecb1ea4e",
+   "trained": "2026-12-22 11:32",
+   "metrics": {
+    "development_validation": {
+     "n": 145,
+     "accuracy": 0.8966,
+     "macro_f1": 0.9093
+    }
+   },
+   "limitations": [
+    "20 bird species only",
+    "lookalike species are often given a known name",
+    "BioCLIP and Perch may have seen some of these public files"
+   ]
+  }
+ ]
+}

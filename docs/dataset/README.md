@@ -11,7 +11,7 @@ This folder is called `docs/dataset` because the repository already has a file n
 | Xeno-canto | 831 recordings |
 | Noise clips included in CANOPY-X | 933 clips for the bird or noise check |
 
-An expansion with new iNaturalist photos and iNatSounds 2024 recordings has been collected and is being checked. It has produced no model or result yet. iNatSounds recordings may not be redistributed.
+An expansion with new iNaturalist photos and iNatSounds 2024 recordings trained the `v2` photo classifier. Other animals use a separate dataset. See [all datasets and their status](../../Reports/DATASET_STATUS.md). iNatSounds recordings may not be redistributed.
 
 ## Species
 **Known (20):** *Acridotheres tristis*, *Aegithina tiphia*, *Argya affinis*, *Centropus sinensis*, *Copsychus saularis*, *Dicrurus macrocercus*, *Dicrurus paradiseus*, *Eudynamys scolopaceus*, *Gallus sonneratii*, *Leptocoma zeylonica*, *Myophonus horsfieldii*, *Orthotomus sutorius*, *Pavo cristatus*, *Pellorneum ruficeps*, *Pomatorhinus horsfieldii*, *Psilopogon haemacephalus*, *Psilopogon viridis*, *Psittacula krameri*, *Pycnonotus jocosus*, *Spilopelia chinensis*

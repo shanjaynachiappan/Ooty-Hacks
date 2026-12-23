@@ -19,7 +19,9 @@ Camera traps, phones and recorders collect more bird data than experts can revie
 - Quality checks for blur, size, light, silence, level and clipping.
 - Rule-based photo and audio fusion that reports conflicts.
 - Explanations: spectrogram, support by time window, photo sensitivity map.
-- Streamlit dashboard with nine pages.
+- Optional place, height, month and habitat as limited support for a bird result.
+- A separate, experimental photo model for 20 other animals.
+- Streamlit dashboard with ten pages: nine for birds and one for other animals.
 - A checking tool for new training data (copies, leakage, labels, licences).
 
 ## System architecture
@@ -42,6 +44,8 @@ flowchart TD
     F --> R3[POTENTIALLY_UNFAMILIAR]
     F --> R4[NOISE_OR_INVALID]
 ```
+
+Other animals use their own classifier and page. Only the frozen BioCLIP encoder is shared.
 
 More detail: [docs/architecture.md](docs/architecture.md)
 
@@ -74,12 +78,25 @@ CANOPY-X: public iNaturalist and Xeno-canto media, plus background noise. The av
 
 **The Fold 0 test is not an independent test set.** Earlier models had already been scored on it.
 
+This table describes the first version. The photo classifier now in use, `v2`, was trained on more photos and scored 91.6% on 405 validation photos, against 89.1% for the first version. The sound classifier did not improve, so the first version is still used. `v2` has no independent test result yet. See the [comparison](Reports/UPDATED_MODEL_COMPARISON.md).
+
 Telling unfamiliar species apart is a separate measure, from two species kept back until the system was frozen and scored once:
 
 | | Files | AUROC | Wrongly given a known species |
 |---|---:|---:|---:|
 | Photos | 76 | 0.88 | 17% |
 | Recordings | 75 | 0.90 | 15% |
+
+### Other animals (experimental)
+A separate model for mammals, reptiles and amphibians. **It cannot reliably notice unfamiliar animals.**
+
+| | Photos, in the dashboard | Recordings, not in the dashboard |
+|---|---:|---:|
+| Species | 20 | 12 |
+| Test accuracy, scored once | 94.2% of 686 | 83.3% of 54 |
+| **Unfamiliar species wrongly given a known name** | **46.3% of 415** | **100% of 28** |
+
+Details and failures: [docs/animal_track.md](docs/animal_track.md). Research modules and what does not work: [research status](Reports/RESEARCH_NOVELTY_STATUS.md).
 
 Full results: [final status](Reports/FINAL_ML_STATUS.md), [accuracy check](Reports/FINAL_ACCURACY_VERIFICATION.md), [experiment list](Reports/FINAL_EXPERIMENT_REGISTRY.csv).
 
@@ -115,15 +132,20 @@ python tests/test_fusion.py          # works in a fresh clone
 python tests/test_integration.py     # the rest need the private data and model files
 python tests/test_dashboard.py
 python tests/test_saved_models.py
-python tests/verify_accuracy.py
+python tests/test_ecology.py
+python tests/test_dashboard_ecology.py
+python tests/test_animal_photo.py
+python tests/test_animal_audio.py
+python tests/test_research.py
 ```
 
-[docs/installation.md](docs/installation.md) lists what each test needs.
+`tests/verify_accuracy.py` scores used-up test files again, so do not run it routinely. Latest results: [test report](Reports/TEST_REPORT.md). [docs/installation.md](docs/installation.md) lists what each test needs.
 
 ## Limitations
 - BioCLIP and Perch learned from public wildlife collections that may include these files or species, so field results may be worse.
 - Test sets are small: 113 photos and 117 recordings across 20 species.
-- Lookalike species are often mistaken for a known one.
+- Lookalike species are often mistaken for a known one, above all by the animal model.
+- Photo and sound are never combined for other animals: only 7 genuine pairs exist.
 - Only 7 genuine known-species photo and recording pairs were available, too few to measure fusion.
 - Uploads were tested by simulation, not in a real browser.
 
@@ -133,11 +155,14 @@ Full list: [docs/limitations.md](docs/limitations.md)
 | Part | Status |
 |---|---|
 | Photo and audio classifiers, open-set checks, fusion, dashboard | working prototype |
-| New training data (iNaturalist photos, iNatSounds recordings) | collected, quality checks not finished |
-| Improved classifiers and an independent test | not started, no results |
+| New bird training data (iNaturalist photos, iNatSounds recordings) | checked and used for the `v2` photo classifier |
+| Independent test of `v2` | not done; the test files are still sealed |
+| Other animals: photos | experimental, in the dashboard |
+| Other animals: sound | experimental, not in the dashboard |
+| Four more datasets | [listed, not processed](Reports/DATASET_STATUS.md) |
 | Field testing and expert review | not started |
 
-Next: finish the quality checks, train on the larger set, and test once on new files from other people. Rare species still need more recordings, and fusion needs more genuine pairs.
+Next: score `v2` once on the sealed files. Rare species still need more recordings, and fusion needs more genuine pairs.
 
 ## Repository guide
 | Folder | Contents |

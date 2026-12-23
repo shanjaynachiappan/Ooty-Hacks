@@ -48,6 +48,7 @@ def counts(out=None):
     o = Path(out) if out else R / "Reports"; T.rename_axis("species").to_csv(o / "TRAINING_COUNTS.csv"); return T
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); ap.add_argument("--dataset"); ap.add_argument("--check", action="store_true"); ap.add_argument("--counts", action="store_true"); ap.add_argument("--root", help=argparse.SUPPRESS); ap.add_argument("--work", help=argparse.SUPPRESS); ap.add_argument("--selftest", action="store_true", help=argparse.SUPPRESS); a = ap.parse_args()
+    if str(getattr(a, "dataset", "") or "").lower() == "friend_dataset": sys.exit("Friend_Dataset is kept separate. Use src/friend_dataset/split.py")
     if a.counts: print(counts().to_string()); return
     if not a.dataset or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]*", a.dataset) or a.dataset.upper().startswith("CANOPY"): ap.error("give --dataset a name made of letters, numbers, - and _")
     base = Path(a.root) if a.root else R / "Input_Datasets/Training_Additions"; src = next((p for p in (base / a.dataset, base / (a.dataset + ".zip")) if p.exists()), None)

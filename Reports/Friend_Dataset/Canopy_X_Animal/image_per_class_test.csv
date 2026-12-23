@@ -1,0 +1,21 @@
+species,test_files,precision,recall,f1
+Axis axis,28,0.963,0.9286,0.9455
+Bos gaurus,35,0.9444,0.9714,0.9577
+Calotes versicolor,35,0.9211,1.0,0.9589
+Cuon alpinus,35,0.8611,0.8857,0.8732
+Duttaphrynus melanostictus,35,1.0,0.9143,0.9552
+Elephas maximus,35,0.9706,0.9429,0.9565
+Funambulus palmarum,35,0.9706,0.9429,0.9565
+Hoplobatrachus tigerinus,35,0.9714,0.9714,0.9714
+Macaca radiata,35,1.0,1.0,1.0
+Macaca silenus,35,1.0,0.8571,0.9231
+Melursus ursinus,35,0.9211,1.0,0.9589
+Muntiacus vaginalis,35,0.8857,0.8857,0.8857
+Nilgiritragus hylocrius,35,0.9706,0.9429,0.9565
+Panthera pardus,35,0.9118,0.8857,0.8986
+Panthera tigris,35,0.8611,0.8857,0.8732
+Pteropus medius,35,0.9444,0.9714,0.9577
+Ratufa indica,28,0.9655,1.0,0.9825
+Rhacophorus malabaricus,35,1.0,1.0,1.0
+Rusa unicolor,35,0.8824,0.8571,0.8696
+Semnopithecus johnii,35,0.9211,1.0,0.9589
