@@ -95,7 +95,7 @@ from google.colab import drive; drive.mount('/content/drive')
 import subprocess, sys, time
 from google.colab import output
 address = output.eval_js('google.colab.kernel.proxyPort(8599)').rstrip('/')   # the private link; the app must accept it
-app = subprocess.Popen([sys.executable, '-m', 'streamlit', 'run', 'app/streamlit_app.py', '--server.headless', 'true', '--server.port', '8599', '--server.fileWatcherType', 'none', '--server.corsAllowedOrigins', address, '--server.xsrfCookieSameSite', 'none', '--server.xsrfCookiePartitioned', 'true'])
+app = subprocess.Popen([sys.executable, '-m', 'streamlit', 'run', 'frontend/streamlit_app.py', '--server.headless', 'true', '--server.port', '8599', '--server.fileWatcherType', 'none', '--server.corsAllowedOrigins', address, '--server.xsrfCookieSameSite', 'none', '--server.xsrfCookiePartitioned', 'true'])
 time.sleep(15); output.serve_kernel_port_as_iframe(8599, height=1000)
 ```
 The app appears inside the notebook page. It works only while the notebook is connected. Opening it in its own tab can fail, for example in Firefox.

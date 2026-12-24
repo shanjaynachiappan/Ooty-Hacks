@@ -4,7 +4,7 @@ from pathlib import Path
 import numpy as np, pandas as pd, soundfile as sf, streamlit as st
 from streamlit.testing.v1 import AppTest
 import dash_nav as NAV
-R = Path(__file__).resolve().parents[1]; A = str(R / "app/streamlit_app.py"); z = zipfile.ZipFile(next((R / "Input_Datasets").rglob("CANOPY_X_dataset*.zip"))); g = lambda p: z.read("CANOPY_X_dataset/" + p)
+R = Path(__file__).resolve().parents[1]; A = str(R / "frontend/streamlit_app.py"); z = zipfile.ZipFile(next((R / "Input_Datasets").rglob("CANOPY_X_dataset*.zip"))); g = lambda p: z.read("CANOPY_X_dataset/" + p)
 im = pd.read_csv(R / "Reports/Fold0_Image_Baseline/manifest.csv"); au = pd.read_csv(R / "Reports/Fold0_Audio_Baseline/manifest.csv"); p = g(im[im["split"].eq("val")].path.iloc[3]); a = g(au[au["split"].eq("val") & au.role.eq("known")].path.iloc[3])
 b = io.BytesIO(); sf.write(b, np.zeros(44100, "float32"), 22050, format="WAV"); sil = b.getvalue(); UP = {}; out = []; BAD = "NOISE_OR_INVALID"
 def up(label, **k): return io.BytesIO(UP[label]) if label in UP else None

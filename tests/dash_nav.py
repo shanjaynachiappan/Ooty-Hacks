@@ -28,5 +28,5 @@ def fresh(app, name, timeout=60, clear=True):
     from streamlit.testing.v1 import AppTest
     if clear:
         for m in MODULES: sys.modules.pop(m, None)
-        sys.path[:] = [p for p in sys.path if Path(p).name != "app"]; st.cache_resource.clear(); st.cache_data.clear()
+        sys.path[:] = [p for p in sys.path if Path(p).name != "frontend"]; st.cache_resource.clear(); st.cache_data.clear()
     return go(AppTest.from_file(str(app), default_timeout=timeout).run(), name)

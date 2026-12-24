@@ -48,7 +48,7 @@ def app():
     def save(label, data, name=None, *a, **k): SAVED[name] = data; return button(label, data, name, *a, **k)
     st.download_button = save
     import dash_nav as N
-    page = lambda n: N.fresh(R / "app/streamlit_app.py", n, 180, clear=False); by = lambda xs, l: next(x for x in xs if x.label == l)
+    page = lambda n: N.fresh(R / "frontend/streamlit_app.py", n, 180, clear=False); by = lambda xs, l: next(x for x in xs if x.label == l)
     def text(at): return " ".join(str(x.value) for k in ("title", "subheader", "markdown", "warning", "error", "info", "caption", "success") for x in getattr(at, k)) + " ".join(f" {x.label} {x.value}" for x in at.metric) + " ".join(x.value.to_string() for k in ("table", "dataframe") for x in getattr(at, k))
     at = page("Recording"); t("recording page: three groups, and the figures of the team's tests", list(at.main.radio[0].options) == ["Bird", "Other animal", "Not sure"] and "29 species" in text(at) and "No sealed test yet" in text(at), at)
     UP["Recording"] = SOUNDS / "magpie_robin_2.wav"; at = page("Recording"); x = text(at); t("bird recording: answered by the new model", "New bird sound model (experimental-birds-audio-v1)" in x and "among the 29" in x, at); at.main.radio[1].set_value("Existing bird sound model").run(); t("bird recording: the existing model can still be chosen", "Perch-linearSVM-fold0-v1" in text(at) and "Bird sound model (" in text(at), at)
@@ -74,10 +74,10 @@ def ecology():
     st.file_uploader = lambda label, **k: Upload(UP[label]) if label in UP else None
     def save(label, data, name=None, *a, **k): SAVED[name] = data; return button(label, data, name, *a, **k)
     st.download_button = save
-    sys.path[:0] = [str(R / "app"), str(R / "src/ecology"), str(R / "src/research")]
+    sys.path[:0] = [str(R / "frontend"), str(R / "src/ecology"), str(R / "src/research")]
     import dash_nav as N, observations as O, cases as K
     from context import Context
-    page = lambda n: N.fresh(R / "app/streamlit_app.py", n, 180, clear=False); by = lambda xs, l: next(x for x in xs if x.label == l)
+    page = lambda n: N.fresh(R / "frontend/streamlit_app.py", n, 180, clear=False); by = lambda xs, l: next(x for x in xs if x.label == l)
     def text(at): return " ".join(str(x.value) for k in ("title", "subheader", "markdown", "warning", "error", "info", "caption", "success") for x in getattr(at, k)) + " ".join(x.value.to_string() for k in ("table", "dataframe") for x in getattr(at, k))
     c = Context(R / "Input_Datasets/Ecological/Processed"); la, lo = 11.41, 76.70
     UP.update({"Photo": P / "8_sloth_bear.jpg", "Recording": SOUNDS / "wolf_1.wav"}); at = page("Photo and sound"); at.main.radio[0].set_value("Other animal").run(); at.checkbox[0].check().run(); before = [x.value.to_string() for x in at.table][0]
@@ -89,7 +89,7 @@ def ecology():
     UP.clear(); UP["Photo"] = P / "1_peafowl.jpg"; at = page("Photo"); by(at.button, "Save observation").click().run(); t("no coordinates: says that nothing can be looked up", "No coordinates were saved" in text(at) and "This says nothing about the species" in text(at), at)
     UP["Photo"] = P / "1_peafowl.jpg"; at = page("Photo and sound"); by(at.number_input, "Latitude").set_value(la); by(at.number_input, "Longitude").set_value(lo); at.run(); x = text(at); t("birds: the page shows what place and season changed", "What place and season changed" in x and "From the files alone" in x and "are not changed" in x, at)
     UP.clear(); UP["Photo"] = P / "3_koala.jpg"; at = page("Photo"); at.main.radio[0].set_value("Other animal").run(); y = [(m.label, m.value) for m in at.metric]; by(at.text_input, "Latitude (decimal)").set_value(str(la)); by(at.text_input, "Longitude (decimal)").set_value(str(lo)); by(at.button, "Save observation").click().run(); x = text(at); w = c.nearby("Lepus nigricollis", la, lo); t("photo alone: its context is shown, and its answer stays the same", y == [(m.label, m.value) for m in at.metric] and "Source: ESA WorldCover 2021" in x and f"{w['records']:,} in our sample of {w['searched']:,}" in x and "which may be wrong" in x, at)
-    import ast; bare = [n.lineno for n in ast.walk(ast.parse((R / "app/streamlit_app.py").read_text(encoding="utf-8"))) if isinstance(n, ast.Expr) and not isinstance(n.value, (ast.Call, ast.Constant))]; t("no bare expression in the main script, which Streamlit would print as 'None'", not bare)
+    import ast; bare = [n.lineno for n in ast.walk(ast.parse((R / "frontend/streamlit_app.py").read_text(encoding="utf-8"))) if isinstance(n, ast.Expr) and not isinstance(n.value, (ast.Call, ast.Constant))]; t("no bare expression in the main script, which Streamlit would print as 'None'", not bare)
     e = c.about([], la, lo); t("no species: land only, and nothing is made up", any(a.startswith("Land cover") for a, _ in e) and ("Public records of this species", "Not available") in e); t("a species without records is not called absent", c.nearby("Not a species", la, lo) is None)
 
 

@@ -10,7 +10,7 @@ python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\a
 pip install -r requirements.txt
 ```
 
-`requirements.txt` has the versions used for the recorded tests. scikit-learn must stay at 1.6.1 to match the recorded models. `app/requirements.txt` is the original, shorter list.
+`requirements.txt` has the versions used for the recorded tests. scikit-learn must stay at 1.6.1 to match the recorded models. `frontend/requirements.txt` is the original, shorter list.
 
 Use Python 3.13: scikit-learn 1.6.1 has no ready-made package for 3.14. On Linux, PyTorch also downloads several GB of graphics card files. To avoid that, run this before the last command above:
 ```bash
@@ -61,7 +61,7 @@ python scripts/verify_checksums.py
 ## 4. Run
 ```bash
 python scripts/check_ready.py            # what will work here, and what is missing
-streamlit run app/streamlit_app.py
+streamlit run frontend/streamlit_app.py
 ```
 `check_ready.py` changes nothing. It ends with "The photo part can run" when both new photo models are ready.
 
@@ -73,7 +73,7 @@ streamlit run app/streamlit_app.py
 | Startup problem | What to do |
 |---|---|
 | Activating `.venv` is blocked in PowerShell | Skip activation. Use `.venv\Scripts\python -m pip ...` and `.venv\Scripts\python -m streamlit ...` |
-| `streamlit` is not recognised | `python -m streamlit run app/streamlit_app.py` |
+| `streamlit` is not recognised | `python -m streamlit run frontend/streamlit_app.py` |
 | No matching version of scikit-learn 1.6.1 | Check `python --version`. Use 3.13 |
 | "Model files are missing" | Run `check_ready.py`. Start the app from the project folder |
 | "Does not match its recorded checksum" | The file is damaged or was replaced. Copy it again |

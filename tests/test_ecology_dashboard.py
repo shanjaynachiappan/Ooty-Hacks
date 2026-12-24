@@ -1,12 +1,12 @@
 """Opens the real dashboard pages with the public ecological data, and without it: python tests/test_ecology_dashboard.py. Needs saved or demo observations. It saves nothing."""
 import sys; from pathlib import Path
-R = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(R / "app"))
+R = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(R / "frontend"))
 from streamlit.testing.v1 import AppTest
 out = []
 def t(n, ok): out.append(bool(ok)); print("PASS" if ok else "FAIL", n)
 def text(at): return " ".join(str(x.value) for k in ("title", "subheader", "markdown", "warning", "error", "info", "caption") for x in getattr(at, k)) + " ".join(x.value.to_string() for k in ("table", "dataframe") for x in getattr(at, k))
 import dash_nav as N
-def page(name): return N.fresh(R / "app/streamlit_app.py", name, clear=False)
+def page(name): return N.fresh(R / "frontend/streamlit_app.py", name, clear=False)
 S = "Surroundings, from public maps and records"
 db = R / "Observations/observations.sqlite"; before = db.read_bytes() if db.exists() else b""
 if not before: print("SKIPPED: no saved observations on this computer"); sys.exit(0)

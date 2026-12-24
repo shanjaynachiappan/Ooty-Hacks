@@ -7,7 +7,7 @@ A separate, experimental model for 20 mammals, reptiles and amphibians. It share
 > It may misidentify unfamiliar or visually similar species. Predictions require expert verification. Never use a result to decide whether an animal is safe to approach, handle or eat, or for a medical decision. This model knows no snakes.
 
 ## Use it
-Run `streamlit run app/streamlit_app.py`, open **Identify a photo**, choose **Other animal** and **Earlier models**, and upload a JPG, PNG or WEBP photo. The page shows the closest known species, confidence, unfamiliarity score, photo quality and warnings.
+Run `streamlit run frontend/streamlit_app.py`, open **Identify a photo**, choose **Other animal** and **Earlier models**, and upload a JPG, PNG or WEBP photo. The page shows the closest known species, confidence, unfamiliarity score, photo quality and warnings.
 
 | Result | Meaning |
 |---|---|

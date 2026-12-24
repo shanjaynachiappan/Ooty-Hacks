@@ -55,7 +55,7 @@ def earlier_heads(R):
 
 
 def main(R):
-    if not (R / "requirements.txt").exists() or not (R / "app/streamlit_app.py").exists(): print(f"This is not the project folder: {R}"); return 1
+    if not (R / "requirements.txt").exists() or not (R / "frontend/streamlit_app.py").exists(): print(f"This is not the project folder: {R}"); return 1
     print(f"Python {platform.python_version()} on {platform.system()}" + ("" if sys.version_info[:2] == (3, 13) else " (the recorded tests used 3.13)"))
     P = packages(R); print("\nPackages")
     for n, (have, want) in P.items(): print(f"  {'OK       ' if have and have.split('+')[0] == want else 'MISSING  ' if have is None else 'DIFFERENT'} {n} {have or ''}" + ("" if have and have.split("+")[0] == want else f" (tested with {want})"))
@@ -84,7 +84,7 @@ def main(R):
         for w in dict.fromkeys(why): print(f"              {w}")
     if not shutil.which("ffmpeg"): print("  Note: FFmpeg was not found. Some sound files cannot be read. Photos are not affected.")
     photo = not (parts["New photo model, birds"] or parts["New photo model, other animals"])
-    print("\nThe photo part can run. Start: streamlit run app/streamlit_app.py" if photo else "\nThe photo part cannot run yet. See the reasons above and docs/installation.md."); return 0 if photo else 1
+    print("\nThe photo part can run. Start: streamlit run frontend/streamlit_app.py" if photo else "\nThe photo part cannot run yet. See the reasons above and docs/installation.md."); return 0 if photo else 1
 
 
 if __name__ == "__main__":

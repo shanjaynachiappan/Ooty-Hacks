@@ -77,14 +77,14 @@ def ecology_file(path):
 
 def install(tmp, weights=True, reports=True):
     """A copy of the app in a temporary project folder, with the stand-ins in place. Returns the app path. Project files are only read."""
-    tmp = Path(tmp); shutil.copytree(R / "app", tmp / "app", ignore=shutil.ignore_patterns("__pycache__")); shutil.copytree(R / "Models/Registry", tmp / "Models/Registry"); (tmp / "Models/Backbones").mkdir(); shutil.copy(R / "Models/Backbones/backbones.json", tmp / "Models/Backbones"); (tmp / "src/expansion").mkdir(parents=True); shutil.copy(R / "src/expansion/species_names.json", tmp / "src/expansion")
+    tmp = Path(tmp); shutil.copytree(R / "frontend", tmp / "frontend", ignore=shutil.ignore_patterns("__pycache__")); shutil.copytree(R / "Models/Registry", tmp / "Models/Registry"); (tmp / "Models/Backbones").mkdir(); shutil.copy(R / "Models/Backbones/backbones.json", tmp / "Models/Backbones"); (tmp / "src/expansion").mkdir(parents=True); shutil.copy(R / "src/expansion/species_names.json", tmp / "src/expansion")
     if reports: shutil.copytree(R / "Reports", tmp / "Reports")
     if weights:
         for f in ("Models/Backbones/bioclip_vitb16_visual_fp16.pt", "Models/Backbones/perch_v2_no_dft.onnx", *(XP.card(t)["file"] for t in XP.TRACKS)): (tmp / f).parent.mkdir(parents=True, exist_ok=True); (tmp / f).write_bytes(b"made-up")
     m = types.ModuleType("inference_v2"); m.PipelineV2 = Birds; sys.modules["inference_v2"] = m; e = types.ModuleType("embed"); e.BioCLIP = lambda path: object(); sys.modules["embed"] = e; AI.AnimalPhotos = Animals; XP.ExperimentalPhotos = New
     if importlib.util.find_spec("librosa") is None and "mel" not in sys.modules:   # only the drawing code needs it
         q = types.ModuleType("mel"); q.log_mel = lambda w: np.zeros((8, 8)); q.plot = lambda S, title="", ax=None: ax.imshow(S); sys.modules["mel"] = q
-    return str(tmp / "app/streamlit_app.py")
+    return str(tmp / "frontend/streamlit_app.py")
 
 
 import dash_nav as NAV
@@ -98,7 +98,7 @@ def main():
     class Upload(io.BytesIO): name = "=my photo.png"
     st.file_uploader = lambda label, **k: Upload(UP[label]) if label in UP else None
     def save(label, data, name, *a, **k): SAVED[name] = data; return button(label, data, name, *a, **k)
-    st.download_button = save; COMMON = json.loads((R / "app/common_names.json").read_text(encoding="utf-8")); given = {v: k for k, v in json.loads((R / "src/expansion/species_names.json").read_text(encoding="utf-8"))["common"].items()}
+    st.download_button = save; COMMON = json.loads((R / "frontend/common_names.json").read_text(encoding="utf-8")); given = {v: k for k, v in json.loads((R / "src/expansion/species_names.json").read_text(encoding="utf-8"))["common"].items()}
     def t(name, ok, at=None):
         bad = [str(e.value)[:200] for e in at.exception] if at is not None else []; out.append(bool(ok) and not bad); print("PASS" if out[-1] else "FAIL", name, bad or "", flush=True)
     def text(at): return " ".join(str(x.value) for k in ("title", "subheader", "markdown", "warning", "error", "info", "caption") for x in getattr(at, k))
@@ -207,7 +207,7 @@ def main():
         for when in ("absent", "present"):
             if when == "present": f.write_text(note, encoding="utf-8")
             for p, at in ((DA, fresh(app, DA)), ("earlier animal model", animal())): t(f"new-model report {when}: {p}", (TITLE in [e.label for e in at.expander]) == (note in text(at)) == (when == "present"), at)
-        f = tmp / "full/app/common_names.json"; q = f.read_bytes(); f.unlink(); UP["Photo"] = png(); New.SAY["birds"] = {}; at = photo(app); t("no common names file: scientific names only", at.metric[0].value == C[0] and "Common name: " not in text(at), at); f.write_bytes(q)
+        f = tmp / "full/frontend/common_names.json"; q = f.read_bytes(); f.unlink(); UP["Photo"] = png(); New.SAY["birds"] = {}; at = photo(app); t("no common names file: scientific names only", at.metric[0].value == C[0] and "Common name: " not in text(at), at); f.write_bytes(q)
         f = tmp / "full" / XP.REGISTRY; q = f.read_bytes(); f.unlink(); UP.clear(); at = photo(app); t("no model description file: clear message before an upload", "description file is missing" in text(at), at); f.write_bytes(q)
         # nothing installed
         bare = install(tmp / "bare", weights=False, reports=False)

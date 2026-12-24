@@ -6,7 +6,7 @@ import numpy as np, pandas as pd, streamlit as st
 from PIL import Image
 from streamlit.testing.v1 import AppTest
 R = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(R / "src/friend_dataset")); import animal_inference as AI
-A = str(R / "app/streamlit_app.py"); PAGE = "Identify a photo"; out = []
+A = str(R / "frontend/streamlit_app.py"); PAGE = "Identify a photo"; out = []
 def t(kind, n, ok): out.append(dict(type=kind, case=n, passed=bool(ok))); print("PASS" if ok else "FAIL", f"[{kind}]", n, flush=True)
 m = AI.AnimalPhotos(); d = pd.read_csv(R / "Datasets/Friend_Dataset/Canopy_X_Animal/Manifests/train.csv", dtype=str, keep_default_na=False); d = d[d.modality.eq("image")]; E = {}
 for p in sorted((R / "Models/Friend_Dataset/Canopy_X_Animal/Embeddings/image").glob("part_*.npz"))[:3]: z = np.load(p); E.update({str(f): (a, b) for f, a, b in zip(z["file_path"], z["a"], z["b"])})

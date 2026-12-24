@@ -33,5 +33,5 @@ if (-not $NoBrowser) {
         }
     }
 }
-python -m streamlit run app\streamlit_app.py --server.address localhost --server.port $Port --server.headless true
+python -m streamlit run frontend\streamlit_app.py --server.address localhost --server.port $Port --server.headless true
 if ($LASTEXITCODE -ne 0) { Write-Host "The dashboard stopped with an error. Read the message above. If port $Port is in use, try: .\run_dashboard.ps1 -Port 8502" -ForegroundColor Red }

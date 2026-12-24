@@ -1,5 +1,7 @@
 # Reports
 
+The dashboard folder was called `app/` until 24 December 2026 and is now `frontend/`. Older reports keep the old name.
+
 Evidence behind the project. Per-file lists, names and private predictions are left out.
 
 ## Current results

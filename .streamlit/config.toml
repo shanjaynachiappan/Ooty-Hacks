@@ -1,4 +1,4 @@
-# Dark walnut and brass theme. Component styles are in app/theme.css.
+# Dark walnut and brass theme. Component styles are in frontend/theme.css.
 [theme]
 base = "dark"
 primaryColor = "#d4a15a"
@@ -23,7 +23,7 @@ violetTextColor = "#f5b8c6"
 font = "Archivo, 'Segoe UI', sans-serif"
 headingFont = "Archivo, 'Segoe UI', sans-serif"
 
-# Both fonts are stored in app/static, so the look does not depend on the internet. Newsreader is used only for scientific names.
+# Both fonts are stored in frontend/static, so the look does not depend on the internet. Newsreader is used only for scientific names.
 [[theme.fontFaces]]
 family = "Archivo"
 url = "app/static/archivo.woff2"

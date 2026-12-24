@@ -21,7 +21,7 @@ SOUNDS, OLD_SOUND = {"birds": "New bird sound model", "animals": "New animal sou
 FAIL = "The file could not be analysed: a model or library failed"
 WRONG = "It can still be wrong, even at high confidence: a species the model does not know can get a known name."
 UNSURE = "Do not rely on the names below: the model is unsure."
-try: COMMON = json.loads((ROOT / "app/common_names.json").read_text(encoding="utf-8"))
+try: COMMON = json.loads((ROOT / "frontend/common_names.json").read_text(encoding="utf-8"))
 except (OSError, ValueError): COMMON = {}
 EXPANDER = "New experimental photo models (selectable in this app)"
 

@@ -6,7 +6,7 @@ Five minutes, with sound. For the final event, use the photo-only [final demo gu
 
 ## Before you start
 1. Install the app and models: [installation.md](installation.md). It lists what works without the trained classifiers.
-2. From the repository folder, run `streamlit run app/streamlit_app.py` and open every page once. The first photo and recording are slow while the models load.
+2. From the repository folder, run `streamlit run frontend/streamlit_app.py` and open every page once. The first photo and recording are slow while the models load.
 3. Prepare **your own fresh files**. Never use files from the project's training, validation, test or reserved lists.
 
 | File | What it should be |

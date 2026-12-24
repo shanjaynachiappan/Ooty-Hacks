@@ -3,7 +3,7 @@ Everything is written to a temporary folder. Run: python tests/test_cases.py [st
 import io, json, re, shutil, sqlite3, sys, tempfile
 from pathlib import Path
 import numpy as np, pandas as pd
-R = Path(__file__).resolve().parents[1]; sys.path[:0] = [str(R / "tests"), str(R / "app"), str(R / "src/research")]
+R = Path(__file__).resolve().parents[1]; sys.path[:0] = [str(R / "tests"), str(R / "frontend"), str(R / "src/research")]
 import test_dashboard_pages as T
 import cases as K, observations as O
 from test_observations import STATE, made
@@ -101,5 +101,5 @@ if __name__ == "__main__":
         if "pages" in what: app = T.install(x / "app"); filled(x / "app/Observations"); pages(app, O.Store(x / "app/Observations"), T.NAV)
         if "real" in what:
             import os
-            src = R / "Observations"; before = (src / "observations.sqlite").read_bytes(); shutil.copytree(src, x / "copy"); os.environ["CANOPY_RECORDS"] = str(x / "copy"); pages(R / "app/streamlit_app.py", O.Store(x / "copy"), T.NAV, True); t("this computer's own observations are unchanged", (src / "observations.sqlite").read_bytes() == before)
+            src = R / "Observations"; before = (src / "observations.sqlite").read_bytes(); shutil.copytree(src, x / "copy"); os.environ["CANOPY_RECORDS"] = str(x / "copy"); pages(R / "frontend/streamlit_app.py", O.Store(x / "copy"), T.NAV, True); t("this computer's own observations are unchanged", (src / "observations.sqlite").read_bytes() == before)
     print(f"{sum(out)} of {len(out)} passed"); sys.exit(0 if all(out) else 1)

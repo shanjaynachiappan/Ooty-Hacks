@@ -97,13 +97,13 @@ Only entropy (new photo and sound models), top confidence (earlier photo models)
 |---|---|---|---|
 | Intelligence Command Centre | one page | no | relief map of the observations, what needs attention, latest activity, which models are available |
 | Species Discovery Lab | Image intelligence, Audio intelligence, Multimodal analysis, Bird species, Other animals, This session | first three | one result with its evidence; which models know each species |
-| Investigation Workspace | Cases, Review queue, Unexplained patterns | no | cases with an interactive evidence board (`app/board.py`, drawn by `board.js`), linked evidence, single reviews, groups of similar files |
+| Investigation Workspace | Cases, Review queue, Unexplained patterns | no | cases with an interactive evidence board (`frontend/board.py`, drawn by `board.js`), linked evidence, single reviews, groups of similar files |
 | Ecological Intelligence | Landscape, Species records, Recorded observations | no | public map layers, cross-section, public sightings, saved observations |
 | Ghost Population Analysis | one page with nine tabs | no, saved results | raw and corrected change, sampling bias, uncertainty |
 | Field Operations | Field plan, Observed places | no | the exact field plan, and places with open questions |
 | Research Archive | All observations, Investigations, Analytics, Files and reports, Models, Method | only when importing files | search, import, export, sources, tests, checksums |
 
-`app/streamlit_app.py` holds the menu and the identification views. `cases.py` is the case engine and has no page code; `investigation.py` shows it. `ui.py` has the shared parts of the look, `terrain.py` draws the land, `dash_core.py` is the only link to the models, and `src/pipeline/sound_models.py` is where new sound models connect. The other files in `app/` are one workspace each. A view can be opened by address, for example `/discovery?discovery=Audio+intelligence`, and a case with `/investigation?case=CASE-...`.
+`frontend/streamlit_app.py` holds the menu and the identification views. `cases.py` is the case engine and has no page code; `investigation.py` shows it. `ui.py` has the shared parts of the look, `terrain.py` draws the land, `dash_core.py` is the only link to the models, and `src/pipeline/sound_models.py` is where new sound models connect. The other files in `frontend/` are one workspace each. A view can be opened by address, for example `/discovery?discovery=Audio+intelligence`, and a case with `/investigation?case=CASE-...`.
 
 ### Investigation cases
 A case links saved observations as exhibits A, B, C and so on. It shows them as evidence, on a timeline, as a network, side by side and on a map.
@@ -135,4 +135,4 @@ If the current bird models are missing, the first two identification views try o
 | Review priority, knowledge graph, offline research | `src/research/` |
 | Newer datasets and experimental models | `src/new_data/` |
 | Processing a dataset, checking additions | `src/pipeline/process_dataset.py`, `src/expansion/ingest.py` |
-| Dashboard | `app/streamlit_app.py` |
+| Dashboard | `frontend/streamlit_app.py` |

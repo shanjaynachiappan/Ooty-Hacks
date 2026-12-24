@@ -2,11 +2,11 @@
 import json, os, sys, tempfile
 from pathlib import Path
 R = Path(__file__).resolve().parents[1]; os.environ["CANOPY_RECORDS"] = tempfile.mkdtemp(); os.environ["CANOPY_LLM"] = "off"   # never the real records
-sys.path[:0] = [str(R / "app"), str(R / "tests")]
+sys.path[:0] = [str(R / "frontend"), str(R / "tests")]
 import dash_nav as NAV
 bad = []
 def t(n, ok): print("PASS" if ok else "FAIL", n, flush=True); ok or bad.append(n)
-at = NAV.fresh(R / "app/streamlit_app.py", "Assistant", 120); t("the page opens", not at.exception)
+at = NAV.fresh(R / "frontend/streamlit_app.py", "Assistant", 120); t("the page opens", not at.exception)
 import assistant as A
 P = json.loads((R / "Models/Registry/experimental_photo_models.json").read_text(encoding="utf-8"))["models"]
 for q, want in (("what dataset was used for training", f"{P['birds']['training_photos']:,} photos"), ("is the bird model reliable?", "95.0%"), ("who made bioclip", "Imageomics"), ("how do you detect ghost species", "120 sites"), ("does weather affect a prediction", "never see them"), ("can it find new species?", "No."), ("is my data private", "on this computer"), ("which licence", "Non-commercial")): t("answers: " + q, want in A.reply(q)[0])

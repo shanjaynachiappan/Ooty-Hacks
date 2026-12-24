@@ -1,4 +1,4 @@
-"""Beyond the Canopy: the eight workspaces, and the three identification pages of the discovery lab. Run from the project folder: streamlit run app/streamlit_app.py (FFmpeg needed for some MP3s)."""
+"""Beyond the Canopy: the eight workspaces, and the three identification pages of the discovery lab. Run from the project folder: streamlit run frontend/streamlit_app.py (FFmpeg needed for some MP3s)."""
 import io, re, sys
 from pathlib import Path
 from types import SimpleNamespace

@@ -1,7 +1,7 @@
 """Runs the demo with the real models and the real pages, and compares it with docs/FINAL_DEMO_GUIDE.md. Only the upload box is replaced. It saves nothing.
 python tests/test_demo_end_to_end.py [birds] [animals] [sound] [ghost]      Needs the private model files. A demo result is not a measure of accuracy."""
 import io, re, sys, time; from pathlib import Path
-R = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(R / "app")); sys.dont_write_bytecode = True
+R = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(R / "frontend")); sys.dont_write_bytecode = True
 import pandas as pd, streamlit as st
 from streamlit.testing.v1 import AppTest
 out, UP, SAVED = [], {}, {}
@@ -14,7 +14,7 @@ st.download_button = save
 def t(n, ok, at=None): bad = [str(e.value)[:160] for e in at.exception] if at is not None else []; out.append(bool(ok) and not bad); print("PASS" if out[-1] else "FAIL", n, bad or "", flush=True)
 def text(at): return " ".join(str(x.value) for k in ("title", "subheader", "markdown", "warning", "error", "info", "caption") for x in getattr(at, k)) + " ".join(f" {x.label} {x.value}" for x in at.metric) + " ".join(x.value.to_string() for k in ("table", "dataframe") for x in getattr(at, k))
 import dash_nav as N
-def page(name): return N.fresh(R / "app/streamlit_app.py", name, 120, clear=False)
+def page(name): return N.fresh(R / "frontend/streamlit_app.py", name, 120, clear=False)
 def photo(f, group): UP.clear(); UP["Photo"] = R / "demo_images" / f; at = page("Photo"); s = time.time(); at.main.radio[0].set_value(group).run(); return at, text(at), time.time() - s
 def photos(rows):
     for f, group, state, species in rows:

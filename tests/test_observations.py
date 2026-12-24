@@ -3,7 +3,7 @@ Everything is written to a temporary folder. Run: python tests/test_observations
 import io, json, re, sqlite3, sys, tempfile
 from pathlib import Path
 import numpy as np, pandas as pd
-R = Path(__file__).resolve().parents[1]; sys.path[:0] = [str(R / "tests"), str(R / "app"), str(R / "src/research")]
+R = Path(__file__).resolve().parents[1]; sys.path[:0] = [str(R / "tests"), str(R / "frontend"), str(R / "src/research")]
 import test_dashboard_pages as T
 import observations as O
 STATE = {v[0]: k for k, v in T.OUT.items()}; OUTC = list(T.OUT); out = []

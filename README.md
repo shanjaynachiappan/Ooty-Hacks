@@ -247,7 +247,7 @@ python scripts/setup_models.py          # downloads BioCLIP and Perch
 ## Run the dashboard
 ```bash
 python scripts/check_ready.py           # what will work here, and what is missing
-streamlit run app/streamlit_app.py
+streamlit run frontend/streamlit_app.py
 ```
 
 Then open http://localhost:8501.
@@ -267,7 +267,7 @@ All tests and what they need: [installation](docs/installation.md#5-tests).
 ## Repository structure
 | Folder | Contents |
 |---|---|
-| [`app/`](app) | Dashboard, case engine and observation store |
+| [`frontend/`](frontend) | Dashboard, case engine and observation store |
 | [`src/`](src) | Quality checks, encoders, classifiers, open-set decision, fusion, ecology, Ghost Population |
 | [`scripts/`](scripts) | Model setup, readiness check, checksums and charts |
 | [`tests/`](tests) | Tests |
