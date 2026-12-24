@@ -47,6 +47,30 @@ Input_Datasets/Training_Additions/*
 !assets/*.png
 !docs/screenshots/*.png
 
+# Saved observations and investigator notes
+/Observations/
+*.sqlite
+*.sqlite3
+*.db
+
+# Trained models and their private settings. The public list is in Models/README.md and Models/Registry/
+Models/Experimental/
+Models/Updated/
+Models/Final/
+Models/Friend_Dataset/
+Models/Ghost_Population/
+Models/active_version.json
+
+# Habitat data whose licence is not confirmed
+src/ecology/species_ecology.json
+
+# Written by test runs
+tests/open_set_results.json
+tests/robustness_results.json
+tests/experimental_training_results.json
+tests/new_data_results.json
+tests/saved_model_hashes.csv
+
 # Models and generated features
 *.npz
 *.npy

@@ -1,12 +1,55 @@
-# Separate light and dark sections, so the app follows the reader's own light or dark setting.
-[theme.light]
-primaryColor = "#1f7a6d"
+# Dark walnut and brass theme. Component styles are in app/theme.css.
+[theme]
+base = "dark"
+primaryColor = "#d4a15a"
+backgroundColor = "#171210"
+secondaryBackgroundColor = "#352a21"
+textColor = "#fbf4e8"
+linkColor = "#e8bb76"
+borderColor = "#43362a"
+dataframeBorderColor = "#43362a"
+dataframeHeaderBackgroundColor = "#2b231c"
+baseRadius = "0.5rem"
+# message boxes, in the same muted greens and ochres
+blueBackgroundColor = "#2f261e"
+blueTextColor = "#ece1d0"
+greenColor = "#4a97cf"
+greenBackgroundColor = "#1d2f3d"
+greenTextColor = "#bcdcf3"
+yellowBackgroundColor = "#3d2a10"
+yellowTextColor = "#f3cf85"
+violetBackgroundColor = "#3d1f29"
+violetTextColor = "#f5b8c6"
+font = "Archivo, 'Segoe UI', sans-serif"
+headingFont = "Archivo, 'Segoe UI', sans-serif"
 
-[theme.dark]
-primaryColor = "#4fb3a3"
+# Both fonts are stored in app/static, so the look does not depend on the internet. Newsreader is used only for scientific names.
+[[theme.fontFaces]]
+family = "Archivo"
+url = "app/static/archivo.woff2"
+weight = "100 900"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Newsreader"
+url = "app/static/newsreader-italic.woff2"
+weight = "200 800"
+style = "italic"
 
 [browser]
 gatherUsageStats = false
 
+[client]
+toolbarMode = "minimal"
+
 [server]
 maxUploadSize = 50
+enableStaticServing = true
+
+# the dark rail on the left
+[theme.sidebar]
+backgroundColor = "#14100d"
+secondaryBackgroundColor = "#2b231c"
+textColor = "#e8dcc9"
+primaryColor = "#e8bb76"
+borderColor = "#3a2f26"

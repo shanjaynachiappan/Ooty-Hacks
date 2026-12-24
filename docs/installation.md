@@ -1,8 +1,10 @@
 # Installation
 
+**Quickest way, for team members with the Drive folder:** open [`06_Launch_Dashboard.ipynb`](../Notebooks/06_Launch_Dashboard.ipynb) in Google Colab and run all cells. It installs the packages, checks the files, starts the app and opens it. The rest of this page is for running the app on your own computer.
+
 ## 1. Get the code
 ```bash
-git clone --branch feature/biodiversity-discovery-ai --single-branch https://github.com/shanjaynachiappan/Ooty-Hacks.git
+git clone --branch main --single-branch https://github.com/shanjaynachiappan/Ooty-Hacks.git
 cd Ooty-Hacks
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -10,7 +12,12 @@ pip install -r requirements.txt
 
 `requirements.txt` has the versions used for the recorded tests. scikit-learn must stay at 1.6.1 to match the recorded models. `app/requirements.txt` is the original, shorter list.
 
-You need Python 3.13 and about 2 GB of free space. The app was tested on Linux; it has not been tested on Windows or macOS. `--single-branch` avoids another branch that holds over 1 GB of data.
+Use Python 3.13: scikit-learn 1.6.1 has no ready-made package for 3.14. On Linux, PyTorch also downloads several GB of graphics card files. To avoid that, run this before the last command above:
+```bash
+pip install torch==2.14.1 torchvision==0.29.1 --index-url https://download.pytorch.org/whl/cpu
+```
+
+The app was tested with the real models on Linux (Colab) only. `--single-branch` avoids another branch that holds over 1 GB of data.
 
 FFmpeg is needed for some audio files. On Debian or Ubuntu: `sudo apt install ffmpeg`.
 
@@ -40,7 +47,7 @@ python scripts/build_heads.py
 
 The classifiers are not published: [why](../Models/README.md). How to ask for the data: [acquisition instructions](dataset/acquisition_instructions.md). Only open `.joblib` files that you built or trust, because they can run code.
 
-**Without the classifiers**, all ten pages open. The three identification pages name the missing files and give no result. The other seven still work.
+**Without the classifiers**, all seven workspaces open. The three identification views name the missing files and give no result. Ghost Population and the field plan also need private results, and the landscape maps need the public data files. The other pages work, with no saved observations at first.
 
 `build_heads.py` extracts features from about 1,000 files, so it is slow on a CPU. It builds the first bird version, not `v2`.
 
@@ -53,8 +60,25 @@ python scripts/verify_checksums.py
 
 ## 4. Run
 ```bash
+python scripts/check_ready.py            # what will work here, and what is missing
 streamlit run app/streamlit_app.py
 ```
+`check_ready.py` changes nothing. It ends with "The photo part can run" when both new photo models are ready.
+
+**Photo part on Windows, offline.** This has **not been tested with the real models**; on Windows only made-up data was used.
+1. Do step 1 in PowerShell. Skip step 3.
+2. Make the private ZIP with the last cell of the Colab notebook and unpack it in the `Ooty-Hacks` folder, so that `Models\Experimental\` and `Models\Backbones\` are filled. Never publish it.
+3. Run the two commands above and open http://localhost:8501. Try it once without internet before you rely on it.
+
+| Startup problem | What to do |
+|---|---|
+| Activating `.venv` is blocked in PowerShell | Skip activation. Use `.venv\Scripts\python -m pip ...` and `.venv\Scripts\python -m streamlit ...` |
+| `streamlit` is not recognised | `python -m streamlit run app/streamlit_app.py` |
+| No matching version of scikit-learn 1.6.1 | Check `python --version`. Use 3.13 |
+| "Model files are missing" | Run `check_ready.py`. Start the app from the project folder |
+| "Does not match its recorded checksum" | The file is damaged or was replaced. Copy it again |
+| Port 8501 is in use | Add `--server.port 8502` |
+| A sound file cannot be read | Install FFmpeg, or use a WAV file |
 
 To use the pipeline from code or on a folder: [training and inference](training_and_inference.md).
 
@@ -63,7 +87,12 @@ To use the pipeline from code or on a folder: [training and inference](training_
 |---|---|
 | `tests/test_fusion.py`, `tests/test_species_lists.py`, `tests/test_robustness.py`, `tests/test_open_set.py` | nothing extra |
 | `tests/test_new_data.py`, `tests/test_experimental_training.py`, `tests/test_audio_handover.py` | nothing extra; made-up data |
-| `tests/test_experimental_photos.py`, `tests/test_dashboard_pages.py` | nothing extra; made-up results, no models or real browser |
+| `tests/test_experimental_photos.py`, `tests/test_image_inference.py`, `tests/test_dashboard_pages.py`, `tests/test_observations.py` | nothing extra; made-up results, no models or real browser |
+| `tests/test_ecology_matching.py` | nothing extra; made-up data |
+| `tests/test_ecology_data.py` | `requirements-ecology.txt`; made-up data and maps |
+| `tests/test_ecology_dashboard.py` | saved demo records and the public data files |
+| `tests/test_demo_end_to_end.py` | the model files, demo photos and Ghost Population results |
+| `tests/test_ghost_cleaning.py`, `tests/test_ghost_split.py`, `tests/test_ghost_model.py` | nothing extra; made-up data |
 | `tests/test_integration.py` | dataset ZIP, all models, saved embeddings, private pair list |
 | `tests/test_dashboard.py` | dataset ZIP, all models, private file lists |
 | `tests/test_saved_models.py` | all models including baselines, saved embeddings, private predictions |

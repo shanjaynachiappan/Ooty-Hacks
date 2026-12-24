@@ -2,11 +2,16 @@
 
 Birds and other animals use separate classifiers and separate pages. They share only the frozen BioCLIP photo encoder.
 
+![From a file to an investigated case](architecture_overview.svg)
+
 ## Overall
 ```mermaid
 flowchart TD
     BP[Bird photo] --> PP[Photo pipeline]
     BA[Bird recording] --> SP[Sound pipeline]
+    AS[Other animal recording] --> SM[Animal sound model]
+    SM --> LK[Compared with the photo, never averaged]
+    AM --> LK
     PP --> F[Rule-based fusion]
     SP --> F
     PM[Place, height, month, habitat: optional] --> E[Limited support]
@@ -55,12 +60,15 @@ flowchart LR
     W --> P[Perch v2, frozen]
     P --> M[Mean and maximum of windows]
     P --> N[Bird or noise check, if installed]
-    M --> C[Linear SVM, 20 species]
-    C --> U[Unfamiliarity: nearest neighbours and energy]
+    M --> C[Linear SVM: 29 birds or 8 other animals, or the earlier 20 birds]
+    C --> U[Unfamiliarity: entropy; earlier model: nearest neighbours and energy]
     N --> R[Result]
     U --> R
 ```
-Spectrograms are for viewing only. There is no sound input for other animals.
+Spectrograms are for viewing only.
+
+## Other animals: photo and sound
+The two answers are compared by fixed rules (`src/fusion/linked.py`) and never averaged. Details: [integration report](../Reports/MULTIMODAL_INTEGRATION_REPORT.md).
 
 ## Fusion (birds only)
 Fixed rules, **not trained and not validated**.
@@ -76,28 +84,37 @@ Fixed rules, **not trained and not validated**.
 | Both look unfamiliar | `POTENTIALLY_UNFAMILIAR` |
 | A top species is known to only one of the two models | `AMBIGUOUS`, not combined, unless both look unfamiliar |
 
-The last rule matters because the new photo model knows 30 birds and the sound model 20. Names must match exactly. A bird result and another animal's result are refused if they are marked as different tracks.
+The last rule matters because the new photo model knows 30 birds and the sound models 29 or 20. Names must match exactly. A bird result and another animal's result are refused if they are marked as different tracks.
 
 Place, height, month and habitat can support a result or lower it to `AMBIGUOUS`. They cannot create a known or unfamiliar result.
 
 ## Novelty
-Only entropy (new photo models), top confidence (earlier photo models) and nearest neighbours with energy (bird sound) decide whether a file looks unfamiliar in the app. Mahalanobis distance, UMAP, HDBSCAN and the mixture check decide nothing there. Grad-CAM code exists but is never called. Every method, where it runs and how it was tested: [novelty audit](../Reports/NOVELTY_METHODS_AUDIT.md).
+Only entropy (new photo and sound models), top confidence (earlier photo models) and nearest neighbours with energy (earlier bird sound model) decide whether a file looks unfamiliar in the app. Mahalanobis distance, UMAP, HDBSCAN and the mixture check decide nothing there. Grad-CAM code exists but is never called. Every method, where it runs and how it was tested: [novelty audit](../Reports/NOVELTY_METHODS_AUDIT.md).
 
 ## Dashboard
-| Page | Uses models? | Shows |
-|---|---|---|
-| Overview | no | sealed test figures, the four outcomes, which models are installed |
-| Identify a photo | yes | bird, other animal or "not sure"; new or earlier models |
-| Identify a recording | yes | existing bird sound model; new sound models are marked as pending |
-| Photo and sound together | yes | birds only, with optional place and season |
-| Bird species | no | which models know each bird, and test results |
-| Other animal species | no | the same for other animals; weak and untested species are marked |
-| Potentially unfamiliar | no | meaning, test figures, this session's results |
-| Ambiguous | no | meaning, test figures, this session's results |
-| History | no | this session's results, with CSV download. Nothing is stored |
-| Data quality and models | no | model files and checksums, saved reports, experiments, novelty audit |
+| Workspace | Views | Uses models? | Shows |
+|---|---|---|---|
+| Intelligence Command Centre | one page | no | relief map of the observations, what needs attention, latest activity, which models are available |
+| Species Discovery Lab | Image intelligence, Audio intelligence, Multimodal analysis, Bird species, Other animals, This session | first three | one result with its evidence; which models know each species |
+| Investigation Workspace | Cases, Review queue, Unexplained patterns | no | cases with an interactive evidence board (`app/board.py`, drawn by `board.js`), linked evidence, single reviews, groups of similar files |
+| Ecological Intelligence | Landscape, Species records, Recorded observations | no | public map layers, cross-section, public sightings, saved observations |
+| Ghost Population Analysis | one page with seven tabs | no, saved results | raw and corrected change, sampling bias, uncertainty |
+| Field Operations | Field plan, Observed places | no | the exact field plan, and places with open questions |
+| Research Archive | All observations, Investigations, Analytics, Files and reports, Models, Method | only when importing files | search, import, export, sources, tests, checksums |
 
-If the current bird models are missing, the first two identification pages try older baseline models. Those weights are not published either.
+`app/streamlit_app.py` holds the menu and the identification views. `cases.py` is the case engine and has no page code; `investigation.py` shows it. `ui.py` has the shared parts of the look, `terrain.py` draws the land, `dash_core.py` is the only link to the models, and `src/pipeline/sound_models.py` is where new sound models connect. The other files in `app/` are one workspace each. A view can be opened by address, for example `/discovery?discovery=Audio+intelligence`, and a case with `/investigation?case=CASE-...`.
+
+### Investigation cases
+A case links saved observations as exhibits A, B, C and so on. It shows them as evidence, on a timeline, as a network, side by side and on a map.
+
+- **Storage:** four tables (`cases`, `case_evidence`, `case_log`, `experts`) in the existing `Observations/observations.sqlite`. They are created when the first case is saved. The observation tables do not change.
+- **Status:** new candidate, evidence collection, under investigation, awaiting expert review, then verified, rejected or inconclusive. Every change is logged, and database triggers block editing or deleting log lines.
+- **Expert decision:** verified and rejected need a registered expert and their code. The code is stored only as a hash. This is a check on one computer, not proof of identity: whoever runs the app can register an expert.
+- **Assessment:** fixed rules on the linked evidence. No model result can verify a case, and no probability of a new species is given.
+- **Suggestions:** observations that look alike, or are close in place or time, are only suggested. A person links them.
+- **Reports:** HTML, CSV and JSON. Coordinates are rounded to 0.1 degrees and names left out unless the user ticks them. Original files are never included.
+
+If the current bird models are missing, the first two identification views try older baseline models. Those weights are not published either.
 
 ## Models and versions
 - `Models/active_version.json` names the bird classifiers in use: `v2` for photos and the first version for sound. It is not published. Without it, the pipeline uses the classifiers in `Models/Final`.

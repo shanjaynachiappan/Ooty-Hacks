@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="Segoe UI, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Beyond the Canopy: architecture</title>
+<desc id="d">Photos and recordings go through separate frozen encoders and trained classifiers. Their answers and the ecological context meet in one evidence record, which feeds investigation cases and reports. Ghost Population is a separate analysis.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#3d5650"/></marker>
+<style>.b{fill:#fff;stroke:#9db8b1;stroke-width:1.5}.k{fill:#123a33}.h{font-size:17px;font-weight:600;fill:#10241f}.s{font-size:14px;fill:#43574f}.w{fill:#fff}.v{fill:#cfe3dc}.l{stroke:#3d5650;stroke-width:1.8;fill:none;marker-end:url(#a)}.g{font-size:14px;font-weight:600;fill:#2b6a5c}</style></defs>
+<rect width="1200" height="760" fill="#eef4f2"/>
+<text x="40" y="46" font-size="26" font-weight="650" fill="#10241f">Beyond the Canopy: from a file to an investigated case</text>
+<text x="40" y="72" class="s">One Streamlit app on one computer. Models are frozen; nothing is trained while the app runs.</text>
+
+<text x="40" y="112" class="g">IMAGE</text>
+<rect class="b" x="40" y="122" width="170" height="76" rx="8"/><text x="56" y="154" class="h">Photo</text><text x="56" y="178" class="s">quality check</text>
+<rect class="b" x="250" y="122" width="200" height="76" rx="8"/><text x="266" y="154" class="h">BioCLIP</text><text x="266" y="178" class="s">photo to numbers</text>
+<rect class="b" x="490" y="122" width="240" height="76" rx="8"/><text x="506" y="154" class="h">Photo classifiers</text><text x="506" y="178" class="s">30 birds, 55 other animals</text>
+<path class="l" d="M210 160H248"/><path class="l" d="M450 160H488"/>
+
+<text x="40" y="238" class="g">AUDIO</text>
+<rect class="b" x="40" y="248" width="170" height="76" rx="8"/><text x="56" y="280" class="h">Recording</text><text x="56" y="304" class="s">quality check</text>
+<rect class="b" x="250" y="248" width="200" height="76" rx="8"/><text x="266" y="280" class="h">Perch v2</text><text x="266" y="304" class="s">sound to numbers</text>
+<rect class="b" x="490" y="248" width="240" height="76" rx="8"/><text x="506" y="280" class="h">Sound classifiers</text><text x="506" y="304" class="s">29 birds, 8 other animals</text>
+<path class="l" d="M210 286H248"/><path class="l" d="M450 286H488"/>
+
+<text x="40" y="364" class="g">ECOLOGY</text>
+<rect class="b" x="40" y="374" width="170" height="76" rx="8"/><text x="56" y="406" class="h">Coordinates</text><text x="56" y="430" class="s">entered by the user</text>
+<rect class="b" x="250" y="374" width="480" height="76" rx="8"/><text x="266" y="406" class="h">Public records and maps</text><text x="266" y="430" class="s">GBIF and eBird, land cover, forest loss, height, climate</text>
+<path class="l" d="M210 412H248"/>
+
+<rect class="k" x="800" y="122" width="360" height="328" rx="10"/>
+<text x="824" y="160" class="h w" font-size="19">Evidence for one observation</text>
+<text x="824" y="198" class="s v">Photo answer and sound answer,</text><text x="824" y="218" class="s v">always both shown</text>
+<text x="824" y="252" class="s v">Joined only if the user confirms one</text><text x="824" y="272" class="s v">animal. Birds: fixed rules. Other animals:</text><text x="824" y="292" class="s v">compared, never averaged</text>
+<text x="824" y="326" class="s v">Known, ambiguous, potentially</text><text x="824" y="346" class="s v">unfamiliar, or unusable</text>
+<text x="824" y="380" class="s v">Ecology is shown beside the answers. For</text><text x="824" y="400" class="s v">a bird pair, typed-in place and season can</text><text x="824" y="420" class="s v">change the joint result; this is shown</text>
+<path class="l" d="M730 160H798"/><path class="l" d="M730 286H798"/><path class="l" d="M730 412H798" stroke-dasharray="6 5"/>
+
+<text x="40" y="502" class="g">INVESTIGATION</text>
+<rect class="b" x="40" y="512" width="250" height="84" rx="8"/><text x="56" y="546" class="h">Report</text><text x="56" y="571" class="s">HTML, JSON and CSV</text>
+<rect class="b" x="330" y="512" width="250" height="84" rx="8"/><text x="346" y="546" class="h">Expert decision</text><text x="346" y="571" class="s">a person, never a model</text>
+<rect class="b" x="620" y="512" width="250" height="84" rx="8"/><text x="636" y="546" class="h">Case</text><text x="636" y="571" class="s">exhibits, timeline, links, notes</text>
+<rect class="b" x="910" y="512" width="250" height="84" rx="8"/><text x="926" y="546" class="h">Saved observation</text><text x="926" y="571" class="s">file, answers, place, time</text>
+<path class="l" d="M1035 450V510"/><path class="l" d="M910 554H872"/><path class="l" d="M620 554H582"/><path class="l" d="M330 554H292"/>
+
+<rect x="40" y="636" width="1120" height="88" rx="8" fill="none" stroke="#9db8b1" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="60" y="668" class="h">Ghost Population: a separate analysis</text>
+<text x="60" y="692" class="s">The organisers' synthetic survey data, corrected for missed and false detections, then a field plan for 30 units.</text>
+<text x="60" y="712" class="s">Provisional until the organisers confirm the BLIND sites. It uses none of the models above.</text>
+</svg>

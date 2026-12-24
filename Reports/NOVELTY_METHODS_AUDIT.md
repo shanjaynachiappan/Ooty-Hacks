@@ -69,4 +69,4 @@ Figures in the novelty, open-set, animal and grouping reports agreed with the sa
 - No review queue in the app, and priority covers animal photos only. Photo-sound disagreement and place are never passed to it.
 - Animal photos have no occlusion map, place check or sound.
 - The grouping scripts have no tests, and the bird grouping script is lost.
-- `test_open_set.py` passes 12 of 14 checks on Windows. The two failures are rounding differences of about 0.000002 against a limit of 0.000001.
+- `test_open_set.py` passes 12 of 14 checks on Windows with default settings, and all 14 with one thread (`OMP_NUM_THREADS=1`). The two failures are rounding differences of about 0.000002 against a limit of 0.000001.

@@ -1,0 +1,58 @@
+{
+ "note": "Experimental sound models from the team. Cross-validation keeps each recordist's files together. The sealed sound test has not been scored; it needs the team's approval.",
+ "models": {
+  "birds": {
+   "file": "Models/Experimental/birds_audio_v1/head.joblib",
+   "sha256": "eb2b263be035a3f614b21bbf15ce8628216c5ea2cbf004ffca66220c2cc9a67e",
+   "version": "experimental-birds-audio-v1",
+   "species": 29,
+   "training_recordings": 1385,
+   "approved": true,
+   "cross_validation": {
+    "files": 1385,
+    "accuracy": 0.7235,
+    "macro_f1": 0.6819
+   },
+   "validation": {
+    "files": 25,
+    "accuracy": 0.88,
+    "macro_f1": 0.9381
+   },
+   "hidden_species_auroc": 0.8252,
+   "sealed_test": null,
+   "weak": {
+    "Acritillas indica": "only 40% of the answers with this name were right in cross-validation",
+    "Dendrocitta leucogastra": "only 8 of 33 recordings were recognised in cross-validation, most often called Acritillas indica",
+    "Dicrurus paradiseus": "only 10 of 24 recordings were recognised in cross-validation, most often called Acritillas indica; only 46% of the answers with this name were right in cross-validation",
+    "Gallus sonneratii": "only 57% of the answers with this name were right in cross-validation",
+    "Gracula indica": "only 4 of 101 recordings were recognised in cross-validation, most often called Acritillas indica; only 57% of the answers with this name were right in cross-validation",
+    "Hypsipetes ganeesa": "only 30 of 94 recordings were recognised in cross-validation, most often called Ficedula nigrorufa",
+    "Psilopogon malabaricus": "none of 51 recordings were recognised in cross-validation, most often called Psilopogon haemacephalus; no answer with this name was right in cross-validation",
+    "Psilopogon viridis": "only 44% of the answers with this name were right in cross-validation",
+    "Psittacula columboides": "only 13 of 23 recordings were recognised in cross-validation, most often called Acritillas indica",
+    "Turdus simillimus": "none of 18 recordings were recognised in cross-validation, most often called Gallus sonneratii; no answer with this name was right in cross-validation"
+   }
+  },
+  "animals": {
+   "file": "Models/Experimental/animals_audio_v1/head.joblib",
+   "sha256": "0ab4fdd5d6687860992c9b162d50e1e4992e4771d12903bf35626c198443ca7b",
+   "version": "experimental-animals-audio-v1",
+   "species": 8,
+   "training_recordings": 392,
+   "approved": true,
+   "cross_validation": {
+    "files": 392,
+    "accuracy": 0.9388,
+    "macro_f1": 0.9428
+   },
+   "validation": {
+    "files": 59,
+    "accuracy": 0.9153,
+    "macro_f1": 0.9002
+   },
+   "hidden_species_auroc": 0.9012,
+   "sealed_test": null,
+   "weak": {}
+  }
+ }
+}

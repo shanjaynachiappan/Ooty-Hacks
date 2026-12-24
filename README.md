@@ -1,6 +1,6 @@
-# Biodiversity Discovery AI
+# Beyond the Canopy: Biodiversity Discovery AI
 
-Suggests which of 30 Indian birds or 55 other animals is in a photo, and which of 20 birds is in a sound recording. When the evidence is weak or unfamiliar, it says so instead of forcing a name.
+Suggests which of 30 Indian birds or 55 other animals is in a photo, and which of 29 birds or 8 other animals is in a sound recording. When the evidence is weak or unfamiliar, it says so instead of forcing a name.
 
 > **Experimental prototype.** "Potentially unfamiliar" does not mean a new species; it means an expert should look. Never use a result to decide whether an animal is safe to approach, handle or eat, or for snake safety or medical decisions.
 
@@ -10,13 +10,25 @@ Camera traps, phones and recorders collect more wildlife data than experts can r
 ## What it does
 - **Four possible results:** `KNOWN_SPECIES`, `AMBIGUOUS`, `POTENTIALLY_UNFAMILIAR`, `NOISE_OR_INVALID`.
 - **Quality checks** on every photo and recording. A file judged to be noise supports no species.
-- **Photo and sound together, for birds:** fixed rules combine them only if the user confirms they show the same bird, place and time.
+- **Photo and sound together:** fixed rules, used only if the user confirms one animal, place and time. For birds the results are weighed; for other animals they are only compared.
 - **Explanations, for birds:** a photo sensitivity map, a sound plot and support by time window.
 - **Place, height, month and habitat**, as optional and limited support for a bird result.
 - **A separate photo model for other animals**, with its failure rates shown on the page.
-- **A ten-page dashboard**, and tools that check new training data for copies, leakage and licences.
+- **Observations and review:** saved records with place, device and time, a review queue, notes, history and CSV export. A person decides; the app never declares a new species.
+- **Ghost Population:** a separate analysis of the organisers' survey data. It separates real species losses from changes in detection.
+- **Surroundings of an observation:** land cover, height, climate and nearby public records, from GBIF, eBird and open maps. For a person to read; the models do not use it.
+- **An investigation platform with seven workspaces**, where unfamiliar observations become cases with linked evidence for an expert, and tools that check new training data for copies, leakage and licences.
 
 How it fits together: [architecture](docs/architecture.md). How it was built: [methodology](docs/methodology.md).
+
+## In a forest reserve
+Files from camera traps and recorders are imported, checked, and given one of the four results. Unusual ones go to an investigator with similar records, place and season.
+
+| Works today | Demo or simulated | Planned |
+|---|---|---|
+| Photo models, sound models, import, review, map, reports | 23 demo records from Wikimedia Commons. Ghost Population data is synthetic | Live devices, separating overlapping calls, field trial |
+
+What is done and what is not: [Mission 02 audit](Reports/MISSION_02_AUDIT.md).
 
 ## Architecture
 ```mermaid
@@ -28,7 +40,7 @@ flowchart LR
     F --> O
 ```
 - **Photos:** quality check, features from the whole photo and a centre crop, then a light classifier. Birds and other animals have separate models.
-- **Sound:** quality check, up to six 5-second windows, then a light classifier for 20 birds. New sound models are being made separately.
+- **Sound:** quality check, up to six 5-second windows, then a light classifier: 29 birds or 8 other animals (new, experimental), or the earlier one for 20 birds.
 - **Together:** birds only. A shared species name is not enough: the user must confirm the same bird, place and time. Species that only one model knows are never forced to match.
 
 ### How it handles unfamiliar animals
@@ -76,13 +88,24 @@ Full report: [new experimental photo models](Reports/EXPERIMENTAL_IMAGE_MODELS.m
 ### Photo and sound together
 The rules are not trained and **not validated**. Seven genuine photo and sound pairs are reserved for a later check. Seven is far too few to measure accuracy.
 
+### Ghost Population (synthetic data)
+Tested on 60 labelled sites that were left out of the fitting:
+
+| | Raw detections | Corrected model |
+|---|---:|---:|
+| Presence error (Brier, lower is better) | 0.257 | 0.059 |
+| Called losses that were real | 39% | 77% |
+| Real losses found | 47% | 70% |
+
+At the 60 sites without labels, raw detections rise in South, but the model estimates a decline. **This is provisional:** the organisers have not confirmed that these are the BLIND sites, and no truth is available to check it. Full report: [Ghost Population results](Reports/GHOST_POPULATION_RESULTS.md).
+
 More detail: [bird results](Reports/FINAL_ML_STATUS.md), [`v2` comparison](Reports/UPDATED_MODEL_COMPARISON.md), [other animals](docs/animal_track.md), [which novelty methods are really used](Reports/NOVELTY_METHODS_AUDIT.md).
 
 ## Run it
-You need Python 3.13, FFmpeg and about 2 GB of free space. No GPU is needed.
+You need Python 3.13, FFmpeg and about 2 GB of free space (several GB more on Linux unless you install the CPU-only PyTorch: see [installation](docs/installation.md)). No GPU is needed.
 
 ```bash
-git clone --branch feature/biodiversity-discovery-ai --single-branch https://github.com/shanjaynachiappan/Ooty-Hacks.git
+git clone --branch main --single-branch https://github.com/shanjaynachiappan/Ooty-Hacks.git
 cd Ooty-Hacks
 pip install -r requirements.txt
 python scripts/setup_models.py          # downloads BioCLIP and Perch
@@ -91,7 +114,9 @@ streamlit run app/streamlit_app.py
 
 **A fresh clone shows the results pages but cannot identify anything.** The trained classifiers are not published, because their redistribution rights are not confirmed. [Installation](docs/installation.md) lists which files are needed and what works without them.
 
-To present it, follow the five-minute [demonstration guide](docs/demo_guide.md).
+**On Windows**, for team members who have the model files: `.\setup_windows.ps1` once, then `.\run_dashboard.ps1`. The second one stops if a photo model file is missing.
+
+To present it, follow the [final demo guide](docs/FINAL_DEMO_GUIDE.md) or the [longer guide](docs/demo_guide.md), which includes sound. Project summary for the submission: [SUBMISSION.md](docs/SUBMISSION.md).
 
 To check the model files against their recorded checksums: `python scripts/verify_checksums.py`.
 
@@ -114,9 +139,12 @@ The original bird files are mostly CC BY-NC variants, and some forbid derivative
 |---|---|
 | Bird photo and sound identification, fusion, dashboard | working prototype |
 | Other animals: earlier photo model (20 species) | experimental, in the dashboard |
-| Other animals: sound | experimental, not in the dashboard |
 | New photo models (30 birds, 55 other animals) | tested once, frozen, experimental, in the dashboard |
-| New sound models | being made by a teammate, not finished: [handover](docs/audio_image_handover.md) |
+| New sound models (29 birds, 8 other animals) | experimental, in the dashboard, no sealed test yet: [audit](Reports/AUDIO_DELIVERY_AUDIT.md) |
+| Observation records and investigator review | working prototype |
+| Public ecological data (218,373 records and 54 map files) | in the dashboard as context, not published: [status](Reports/STAGE_6_FINAL_VALIDATION.md) |
+| Ghost Population analysis | validated on labelled synthetic sites; BLIND results provisional until the organisers confirm the site list |
+| Live camera and recorder feed | not built |
 | Fusion accuracy | not measured |
 | Field testing and expert review | not started |
 
@@ -146,6 +174,7 @@ These use made-up inputs, so they check the software, not accuracy. [Installatio
 | `src/` | quality checks, features, classifiers, open-set, fusion, data tools |
 | `scripts/` | model setup and synthetic sample files |
 | `tests/` | tests and accuracy check |
+| `Observations/` | saved records and media, private, not in Git |
 | `Models/` | [model list](Models/README.md) and settings, no weights |
 | `Reports/` | results, without per-file lists |
 | `docs/` | architecture, methods, data, installation, limitations, demo |
@@ -154,5 +183,7 @@ These use made-up inputs, so they check the software, not accuracy. [Installatio
 
 ## Credits and licence
 Built with Python, PyTorch, open_clip, ONNX Runtime, scikit-learn, librosa, pandas and Streamlit. Thanks to the photographers and recordists of iNaturalist and Xeno-canto, and to the authors of [BioCLIP](https://huggingface.co/imageomics/bioclip) (MIT) and Perch v2 (Apache-2.0, [ONNX version](https://huggingface.co/justinchuby/Perch-onnx)).
+
+Public ecological data: [GBIF](https://www.gbif.org) and [eBird through GBIF](https://doi.org/10.15468/aomfnb), WorldClim 2.1, NASA POWER, Copernicus DEM GLO-90, ESA WorldCover 2021 and Hansen Global Forest Change. Licences: [acquisition report](Reports/ECOLOGICAL_DATA_ACQUISITION_REPORT.md).
 
 No licence has been chosen for this code yet, so default copyright applies. Models and media keep their own licences.

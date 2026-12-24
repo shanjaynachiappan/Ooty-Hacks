@@ -1,6 +1,8 @@
 # Joining the image and sound tracks
 
-The image and sound models are trained separately. This lists what the sound track must supply before they can be joined by the fusion code (`src/fusion/reliability.py`). Fusion covers birds only: photo and sound results are not combined for other animals. The new photo models are experimental. The app loads them through `src/pipeline/experimental_photos.py`, whose `fuse_with_sound` accepts a sound model with another species list.
+**Status, 24 December 2026:** both sound models were delivered, passed the checks and are connected. See the [audit](../Reports/AUDIO_DELIVERY_AUDIT.md). The rules below still apply to a new version.
+
+The image and sound models are trained separately. This lists what the sound track must supply before they can be joined by the fusion code (`src/fusion/reliability.py`). Fusion covers birds only. For other animals, photo and sound results are compared, not combined. The new photo models are experimental. The app loads them through `src/pipeline/experimental_photos.py`, whose `fuse_with_sound` accepts a sound model with another species list.
 
 ## Checklist for the sound track
 1. Get access to the project folder on Drive. The private lists are in `Datasets/New_Data/Manifests/`.
@@ -70,3 +72,14 @@ Add `--root DIR` if the project data is in another folder. The private lists mus
 1. Run the validator above for each track. It also checks both checksums.
 2. Run `tests/test_fusion.py`, `tests/test_species_lists.py` and `tests/test_robustness.py`. They use made-up results, so passing them does not show that the new models are accurate.
 3. Each new test set is scored once, and only after the team approves.
+
+## Connect the model to the dashboard
+The connection is built and tested with a copy of the existing sound model. The dashboard code does not change.
+1. Put the files in `Models/Experimental/birds_audio_v1/` or `Models/Experimental/animals_audio_v1/`, and run the validator.
+2. If it passes, create `Models/Registry/experimental_sound_models.json`:
+```json
+{"models": {"birds": {"file": "Models/Experimental/birds_audio_v1/head.joblib", "sha256": "...", "version": "...", "species": 30, "approved": true}}}
+```
+3. Restart the dashboard. **Species Discovery Lab > Recording** then offers the new model beside the existing one. Until then it says "pending". An unapproved, changed or incomplete model is refused, with the reason shown.
+
+The model must read Perch features and have the same fields as `Models/Final/audio_head.joblib`. The combined photo and sound view keeps using the existing sound model until the team approves a change. Tests: `python tests/test_sound_models.py`.

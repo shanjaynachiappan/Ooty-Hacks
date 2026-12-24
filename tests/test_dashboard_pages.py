@@ -2,7 +2,7 @@
 Fusion rules, ecology rules and review ranking are the real code; only the models and the uploads are replaced. Run: python tests/test_dashboard_pages.py"""
 import importlib.util, io, json, shutil, sys, tempfile, types, wave
 from pathlib import Path
-import numpy as np
+import numpy as np, pandas as pd
 R = Path(__file__).resolve().parents[1]
 for d in ("research", "friend_dataset", "ecology", "fusion", "classifiers", "open_set", "pipeline", "image", "audio", "spectrograms"): sys.path.insert(0, str(R / "src" / d))
 import animal_inference as AI, experimental_photos as XP, knowledge_graph as KG
@@ -47,13 +47,13 @@ class Birds:
 
 class New:
     """Stands in for the two new photo models. Cautions come from the real registry and the real rule."""
-    SAY, FAIL, CALLS = dict(birds={}, animals={}), None, 0
+    SAY, FAIL, CALLS, SCORE = dict(birds={}, animals={}), None, 0, "knn_energy"
     def __init__(self, track, root=None, encoder=None):
         if New.FAIL: raise New.FAIL
         self.track, self.card, self.classes = track, XP.card(track), NEWBIRDS if track == "birds" else NEWANIMALS
     cautions, fuse_with_sound, occlusion = REAL.cautions, REAL.fuse_with_sound, Birds.occlusion
     def image(self, data):
-        New.CALLS += 1; r = bird("image", self.classes, **New.SAY[self.track]); ok = r["status"] == "ok"; r.update(track=self.track, version="made-up-new-" + self.track, cautions=self.cautions(r["top5"][0][0]) if ok else [], similarity=.9 if self.track == "animals" else .5); return r
+        New.CALLS += 1; r = bird("image", self.classes, **New.SAY[self.track]); ok = r["status"] == "ok"; r.update(track=self.track, score_name=New.SCORE if ok else None, version="made-up-new-" + self.track, cautions=self.cautions(r["top5"][0][0]) if ok else [], similarity=.9 if self.track == "animals" else .5); return r
 
 
 class Animals:
@@ -87,22 +87,25 @@ def install(tmp, weights=True, reports=True):
     return str(tmp / "app/streamlit_app.py")
 
 
-PAGES = ["Overview", "Identify a photo", "Identify a recording", "Photo and sound together", "Bird species", "Other animal species", "Potentially unfamiliar", "Ambiguous", "History", "Data quality and models"]
+import dash_nav as NAV
+PAGES = NAV.PAGES
 
 
 def main():
     import streamlit as st
     from streamlit.testing.v1 import AppTest
-    out = []; UP = {}; SAFE = "Never use a result to decide whether an animal is safe"; FAILED = "could not be"; st.file_uploader = lambda label, **k: io.BytesIO(UP[label]) if label in UP else None
+    out = []; UP = {}; SAFE = "Never use a result to decide whether an animal is safe"; FAILED = "could not be"; SAVED = {}; button = st.download_button
+    class Upload(io.BytesIO): name = "=my photo.png"
+    st.file_uploader = lambda label, **k: Upload(UP[label]) if label in UP else None
+    def save(label, data, name, *a, **k): SAVED[name] = data; return button(label, data, name, *a, **k)
+    st.download_button = save; COMMON = json.loads((R / "app/common_names.json").read_text(encoding="utf-8")); given = {v: k for k, v in json.loads((R / "src/expansion/species_names.json").read_text(encoding="utf-8"))["common"].items()}
     def t(name, ok, at=None):
         bad = [str(e.value)[:200] for e in at.exception] if at is not None else []; out.append(bool(ok) and not bad); print("PASS" if out[-1] else "FAIL", name, bad or "", flush=True)
     def text(at): return " ".join(str(x.value) for k in ("title", "subheader", "markdown", "warning", "error", "info", "caption") for x in getattr(at, k))
     def result_text(at): return text(at) + " ".join(f"{x.label} {x.value}" for x in at.metric) + " ".join(x.value.to_string() for k in ("table", "dataframe") for x in getattr(at, k)) + " ".join(x.proto.text for x in at.get("progress"))
     def head(at): return at.subheader[0].value if at.subheader else ""
-    def fresh(app, page):
-        for m in ("dash_core", "dash_info"): sys.modules.pop(m, None)
-        sys.path[:] = [p for p in sys.path if Path(p).name != "app"]; st.cache_resource.clear(); st.cache_data.clear(); at = AppTest.from_file(app, default_timeout=60).run(); at.sidebar.radio[0].set_value(page).run(); return at
-    named = lambda x: any(c in x for c in NEWBIRDS + NEWANIMALS + ANIMALS["models"][0]["classes"]); _, PH, RE, BO, BI, AN, UN, AM, HI, DA = PAGES; OLD = "Earlier models"
+    fresh = NAV.fresh
+    named = lambda x: any(c in x for c in NEWBIRDS + NEWANIMALS + ANIMALS["models"][0]["classes"]); _, _, PH, RE, BO, UN, _, _, _, _, BI, AN, AB, HI, DA = PAGES[:15]; OLD = "Earlier models"
     def photo(app, group="Bird", model=None):
         at = fresh(app, PH); at.main.radio[0].set_value(group).run()
         if model: at.main.radio[1].set_value(model).run()
@@ -111,10 +114,11 @@ def main():
         tmp = Path(tmp); app = install(tmp / "full"); eng = ecology_file(tmp / "eco.json"); g = KG.Graph(); (tmp / "full/Reports/Clustering/cluster_summary.csv").unlink(missing_ok=True)
         for s in ANIMALS["models"][0]["classes"][:2]: g.node(s, "species"); g.link(s, "in_family", g.node("Madeupidae", "family"), "made-up source")
         KG.OUT = tmp / "graph.json"; KG.OUT.write_text(json.dumps(dict(nodes=g.nodes, links=g.links)), encoding="utf-8")
-        at = fresh(app, "Overview"); t("the ten pages, in order", list(at.sidebar.radio[0].options) == PAGES, at); x = result_text(at); t("overview: sealed figures and limits", all(q in x for q in ("95.0%", "81.7%", "41 of 55", "29%", "no sealed test", "pending")) and all(s in x for s in OUT), at)
-        for p in PAGES: at.sidebar.radio[0].set_value(p).run(); t("page opens: " + p, SAFE in text(at) and "report file is not installed" not in text(at), at)
-        for p in reversed(PAGES): at.sidebar.radio[0].set_value(p).run()
-        t("moving back through the menu", at.sidebar.radio[0].value == PAGES[0], at)
+        t("common names: every listed species, no blanks or repeats", set(C + ANIMALS["models"][0]["classes"] + CARD["untested"] + list(CARD["weak"]) + list(XP.SNAKES)) <= set(COMMON) and len(COMMON) == 84 and all(v.strip() for v in COMMON.values()) and len(set(COMMON.values())) == 84 and all(COMMON[s].lower() == n for s, n in given.items()))
+        at = fresh(app, AB); t("the seven sections, in order", NAV.sections(at) == NAV.SECTIONS, at); x = result_text(at); t("about the models: sealed figures and limits", all(q in x for q in ("95.0%", "81.7%", "41 of 55", "29%", "no sealed test", "New bird sound model: **blocked**, files are missing")) and all(s in x for s in OUT), at)
+        for p in PAGES: NAV.go(at, p); t("page opens: " + p, NAV.shown(at, p) and SAFE in text(at) and "report file is not installed" not in text(at), at)
+        ok = all([NAV.shown(NAV.go(at, p), p) for p in reversed(PAGES)])
+        t("moving back through the menu", ok, at)
         x = result_text(fresh(app, DA)); t("old report pages are kept in tabs", all(q in x for q in ("first photo classifier", "not included in this copy", "Bird versus noise", "Multimodal readiness", "Open-set pilot", "Updated model comparison", "Audit of novelty", "IMG-F0-S0", "71.1%", "Present, not checked", "experimental-birds-image-v1", "Missing")))
         at = fresh(app, DA); at.button[0].click().run(); t("a changed model file is reported", "DOES NOT MATCH" in result_text(at), at)
         # one file, every model and outcome
@@ -122,7 +126,8 @@ def main():
             x = result_text(at); ok = head(at) == s and "Why: " + OUT[s][1].replace("_", " ") in x and SAFE in x and FAILED not in x and "Answered by: " in x
             if s == "NOISE_OR_INVALID": ok = ok and not named(x) and "No species is suggested" in x and "Poor" in x and "Closest known" not in x
             else: ok = ok and first in x and len(at.metric) == 3 and f"Confidence among the {n}" in x and len(at.get("progress")) == 3 and "Ambiguous above 0.50" in x
-            if s == "KNOWN_SPECIES": ok = ok and "not a confirmed identification" in x
+            if s == "KNOWN_SPECIES": ok = ok and "not a confirmed identification" in x and "can still be wrong, even at high confidence" in x
+            if s != "NOISE_OR_INVALID": ok = ok and f"Confidence only compares the {n} known species" in x and ("Common name: " in x) == (first in COMMON) and at.metric[0].value == first
             t(f"{name}: {s}", ok and ("not evidence of a new species" in x) == (s == "POTENTIALLY_UNFAMILIAR"), at)
         for s in OUT:
             UP.clear(); UP["Photo"] = png(); New.SAY["birds"] = dict(state=s, k=22); outcome("new bird model", photo(app), s, "Madeupus gamma", 30)
@@ -134,6 +139,10 @@ def main():
         UP["Photo"] = png()
         for k, want in ((0, "had no photos in the sealed test"), (NEWANIMALS.index("Python molurus"), "8 of 15 test photos right"), (NEWANIMALS.index("Naja naja"), "Never use this result to decide whether a snake is safe")): New.SAY["animals"] = dict(k=k); at = photo(app, "Other animal"); t("caution shown: " + NEWANIMALS[k], any(want in w.value for w in at.warning), at)
         at = photo(app, "Not sure"); ok = "It is only a suggestion" in text(at) and "made-up-new-animals" in text(at); at.main.radio[1].set_value("birds").run(); t("not sure: suggestion, and the user can switch", ok and "made-up-new-birds" in text(at) and C[0] in result_text(at), at)
+        New.SAY.update(birds=dict(state="NOISE_OR_INVALID"), animals=dict(state="NOISE_OR_INVALID")); at = photo(app, "Not sure"); x = result_text(at); t("not sure, poor photo: no group suggested either", head(at) == "NOISE_OR_INVALID" and "looks more like" not in x and not named(x) and len(at.main.radio) == 1, at); New.SAY.update(birds={}, animals={})
+        at = photo(app); x = result_text(at); t("common name beside the scientific name", at.metric[0].value == C[0] and "Common name: " + COMMON[C[0]] in x and f"{C[0]} ({COMMON[C[0]]}): 80.0%" in x and list(at.table[0].value["Common name"])[0] == COMMON[C[0]], at)
+        New.SCORE = "entropy"; a2 = photo(app); New.SCORE = "knn_energy"; t("the score is explained by how the model decides", "less sure which known species fits" in text(a2) and "less sure which known species fits" not in text(at), a2)
+        q = UP.pop("Photo"); a2 = photo(app); t("hint before the upload: a good photo and the four outcomes", "good photo" in text(a2) and all(s in text(a2) for s in OUT) and not a2.metric, a2); UP["Photo"] = q
         n = New.CALLS; at.run(); at.run(); t("the model runs once per file", New.CALLS == n, at)
         for m in (None, OLD): at = photo(app, "Bird", m); at.button[0].click().run(); t("photo area map, " + (m or "new model"), "not that it is right" in text(at), at)
         # photo and sound
@@ -150,7 +159,7 @@ def main():
                 at = pair(i, u, same, model=model); x = result_text(at); ok = head(at) == want and "could not be analysed" not in x and "How this result was reached" in x
                 if want == "NOISE_OR_INVALID": ok = ok and not named(x) and not at.metric and "No species is suggested" in x
                 if want == "POTENTIALLY_UNFAMILIAR": ok = ok and "not evidence of a new species" in x
-                if want == FIRST: ok = ok and "not a confirmed identification" in x and "Confidence among the " in x
+                if want == FIRST: ok = ok and "can still be wrong" in x and "Common name: " + COMMON[C[0]] in x and "not a confirmed identification" in x and "Confidence among the " in x
                 if X in (i, u): ok = ok and "could not be read, so it was not used" in x
                 if name == "conflict": ok = ok and "point to different species" in " ".join(w.value for w in at.warning)
                 if name.startswith("not confirmed"): ok = ok and "not combined" in x and not at.metric
@@ -170,7 +179,7 @@ def main():
             Animals.STATE = s; at = animal(); x = result_text(at); ok = head(at) == s and AI.DISCLAIMER in x and "knows no snakes" in x and "46.3%" in x
             if s == "NOISE_OR_INVALID": ok = ok and "No species is suggested" in x and len(at.metric) == 1 and not any("Facts about" in e.label for e in at.expander) and not any(top in b.value.to_string() for b in at.table)
             else: ok = ok and len(at.metric) == 3 and "Expert review" in x and "made-up source" in x and "highest possible value on this page is 0.3" in x
-            t("earlier animal model: " + s, ok and ("not evidence of a new species" in x) == (s == "POTENTIALLY_UNFAMILIAR"), at)
+            ok = ok and (f"Common name of {top}: {COMMON[top]}." in x) == (s != "NOISE_OR_INVALID"); t("earlier animal model: " + s, ok and ("not evidence of a new species" in x) == (s == "POTENTIALLY_UNFAMILIAR"), at)
         Animals.STATE = "UNREADABLE"; at = animal(); t("earlier animal model: unreadable photo", "No prediction" in text(at) and not at.metric, at)
         Animals.STATE = "CRASH"; at = animal(); t("earlier animal model: a failing model gives a clear message", "could not be analysed" in text(at), at)
         Animals.STATE, Animals.TOP = "KNOWN_SPECIES", cl.index("Funambulus palmarum"); at = animal(); t("earlier animal model: lookalike warning", "Lookalike risk" in text(at), at); Animals.TOP = 0
@@ -179,13 +188,17 @@ def main():
         Animals.FAIL = None
         # session history and the two outcome pages
         UP.clear(); UP["Photo"] = png(); New.SAY["birds"] = dict(state="AMBIGUOUS"); at = photo(app); New.SAY["animals"] = dict(state="POTENTIALLY_UNFAMILIAR", k=40); at.main.radio[0].set_value("Other animal").run(); UP["Photo"] = png((9, 9, 9)); New.SAY["animals"] = dict(state="NOISE_OR_INVALID", k=41); at.run(); at.run()
-        go = lambda p: at.sidebar.radio[0].set_value(p).run(); go(HI); h = at.dataframe[0].value; t("history: three results, no repeats, noise unnamed", sorted(h.Outcome) == ["AMBIGUOUS", "NOISE_OR_INVALID", "POTENTIALLY_UNFAMILIAR"] and list(h[h.Outcome.eq("NOISE_OR_INVALID")]["Closest known species"]) == [""], at)
+        go = lambda p: NAV.go(at, p); go(HI); h = at.dataframe[0].value; t("history: three results, no repeats, noise unnamed", sorted(h.Outcome) == ["AMBIGUOUS", "NOISE_OR_INVALID", "POTENTIALLY_UNFAMILIAR"] and list(h[h.Outcome.eq("NOISE_OR_INVALID")]["Closest known species"]) == [""], at)
+        t("history: common name in its own column, file name kept", set(h["Common name"]) == {"", COMMON[C[0]]} and set(h.File) == {"my photo.png"}, at)
         at.multiselect[0].set_value(["AMBIGUOUS"]).run(); t("history: filter", list(at.dataframe[0].value.Outcome) == ["AMBIGUOUS"], at)
-        for p, s, q in ((UN, "POTENTIALLY_UNFAMILIAR", "not evidence of a new species"), (AM, "AMBIGUOUS", "No species should be taken")): go(p); w = at.table[0].value; t("session results listed: " + p, list(at.dataframe[0].value.Outcome) == [s] and q in text(at) and list(w.iloc[0][1:]) == ["Sealed: 156 photos, 6 species", "15%", "56%", "29%", "0.80"] and w.iloc[1]["AUROC"] == "", at)
+        for n, s, q in ((0, "POTENTIALLY_UNFAMILIAR", "not evidence of a new species"), (1, "AMBIGUOUS", "No species should be taken")): go(UN); w = at.table[n].value; t("session results listed: " + s, list(at.dataframe[n].value.Outcome) == [s] and q in text(at) and list(w.iloc[0][1:]) == ["Sealed: 156 photos, 6 species", "15%", "56%", "29%", "0.80"] and w.iloc[1]["AUROC"] == "", at)
+        for s, sp in (("ambiguous", C[0]), ("potentially_unfamiliar", NEWANIMALS[40])): e = pd.read_csv(io.BytesIO(SAVED[f"expert_review_{s}.csv"]), keep_default_na=False, encoding="utf-8-sig"); t("expert review file: " + s, list(e.Outcome) == [s.upper()] and list(e["Closest known species"]) == [sp] and list(e.columns[-3:]) == ["Expert name", "Expert species", "Expert notes"] and (e[e.columns[-3:]] == "").all(axis=None))
+        SAVED.clear(); at2 = fresh(app, UN); t("expert review file: not offered without cases", not SAVED and "No result with this outcome" in text(at2), at2)
         go(HI); at.button[0].click().run(); t("history: clear", "No results yet" in text(at), at); t("nothing was saved in the project copy", not [p for p in (tmp / "full").rglob("*") if p.suffix in (".csv", ".png", ".wav") and "session" in p.name])
         # explorers, without and with the full species list
         at = fresh(app, AN); T = at.dataframe[0].value.set_index("Species"); t("explorer: unknown list is said to be unknown", "full list comes with the model files" in text(at) and T.loc["Axis axis", "Sealed test of the new model"].startswith("Untested") and T.loc["Python molurus", "Sealed test of the new model"].startswith("Weak") and T.loc["Macaca radiata", "New photo model"] == "Not known here", at)
         at.selectbox[0].set_value("Python molurus").run(); t("explorer: snake warning", any("snake is safe" in w.value for w in at.warning), at); at.text_input[0].set_value("macaca").run(); t("explorer: search", all("Macaca" in q for q in at.dataframe[0].value.Species), at)
+        at.text_input[0].set_value("bonnet").run(); t("explorer: search by common name", list(at.dataframe[0].value.Species) == ["Macaca radiata"], at)
         d = tmp / "full/Models/Experimental/birds_image_v1"; (d / "class_mapping.json").write_text(json.dumps(dict(enumerate(NEWBIRDS)))); (d / "per_species_test.csv").write_text(f"species,test_files,correct\n{C[0]},12,11\n{C[1]},3,3\n"); at = fresh(app, BI); T = at.dataframe[0].value.set_index("Species")
         t("explorer: full list and test counts", len(T) == 30 and T.loc[C[0], "Sealed test of the new model"] == "11 of 12 test photos right" and "too few" in T.loc[C[1], "Sealed test of the new model"] and T.loc["Madeupus beta", "Sound model"] == "No", at)
         # new-model report, with characters outside ASCII
@@ -194,6 +207,8 @@ def main():
         for when in ("absent", "present"):
             if when == "present": f.write_text(note, encoding="utf-8")
             for p, at in ((DA, fresh(app, DA)), ("earlier animal model", animal())): t(f"new-model report {when}: {p}", (TITLE in [e.label for e in at.expander]) == (note in text(at)) == (when == "present"), at)
+        f = tmp / "full/app/common_names.json"; q = f.read_bytes(); f.unlink(); UP["Photo"] = png(); New.SAY["birds"] = {}; at = photo(app); t("no common names file: scientific names only", at.metric[0].value == C[0] and "Common name: " not in text(at), at); f.write_bytes(q)
+        f = tmp / "full" / XP.REGISTRY; q = f.read_bytes(); f.unlink(); UP.clear(); at = photo(app); t("no model description file: clear message before an upload", "description file is missing" in text(at), at); f.write_bytes(q)
         # nothing installed
         bare = install(tmp / "bare", weights=False, reports=False)
         for p in PAGES: at = fresh(bare, p); t("no report files: " + p, SAFE in text(at), at)

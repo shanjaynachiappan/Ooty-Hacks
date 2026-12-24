@@ -25,7 +25,8 @@ with tempfile.TemporaryDirectory() as q:
     except ValueError: ok = True
     t("unit", "a changed model file is refused", ok)
 UP = {}; st.file_uploader = lambda label, **k: io.BytesIO(UP[label]) if label in UP else None
-def page(): at = AppTest.from_file(A, default_timeout=300).run(); at.sidebar.radio[0].set_value(PAGE).run(); at.main.radio[0].set_value("Other animal").run(); at.main.radio[1].set_value("Earlier models").run(); return at
+import dash_nav as NAV
+def page(): at = NAV.fresh(A, "Photo", 300, clear=False); at.main.radio[0].set_value("Other animal").run(); at.main.radio[1].set_value("Earlier models").run(); return at
 text = lambda at: " ".join(x.value for k in ("markdown", "warning", "error", "info", "caption") for x in getattr(at, k))
 at = page(); t("simulated page", "disclaimer and failure rate always shown", not at.exception and AI.DISCLAIMER in text(at) and "46.3%" in text(at))
 UP["Animal photo"] = (R / S.file_path.iloc[0]).read_bytes(); at = page(); t("simulated page", "photo upload gives a result", not at.exception and at.subheader[0].value in AI.STATE.values() and len(at.metric) == 3 and "46.3%" in text(at))
@@ -35,5 +36,5 @@ k = d[d.scientific_name.eq("Funambulus palmarum")].file_path.iloc[0]; UP["Animal
 UP["Animal photo"] = b"bad"; at = page(); t("simulated page", "corrupt upload gives a clear message", not at.exception and at.subheader[0].value == "NOISE_OR_INVALID" and "No prediction" in text(at))
 real = AI.AnimalPhotos
 def gone(*a, **k): raise FileNotFoundError("x")
-AI.AnimalPhotos = gone; st.cache_resource.clear(); UP.clear(); at = page(); ok = not at.exception and "not available" in text(at); at.sidebar.radio[0].set_value("Overview").run(); t("simulated page", "missing model: clear message, bird pages still open", ok and not at.exception); AI.AnimalPhotos = real
+AI.AnimalPhotos = gone; st.cache_resource.clear(); UP.clear(); at = page(); ok = not at.exception and "not available" in text(at); NAV.go(at, "Command Centre"); t("simulated page", "missing model: clear message, bird pages still open", ok and not at.exception); AI.AnimalPhotos = real
 (R / "tests/animal_photo_results.json").write_text(json.dumps(out, indent=1)); print(sum(o["passed"] for o in out), "/", len(out)); sys.exit(0 if all(o["passed"] for o in out) else 1)

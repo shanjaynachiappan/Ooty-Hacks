@@ -1,23 +1,33 @@
-"""Shared parts of the dashboard: model loading, results, session history, report files. Nothing is written to disk."""
+"""Shared parts of the dashboard: model loading, results, session history, report files. Only observations.py writes to disk, when the user saves a record."""
 import hashlib, io, json, sys, time
 from pathlib import Path
 import pandas as pd
 import streamlit as st
 ROOT = Path(__file__).resolve().parents[1]
 R, M = ROOT / "Reports", ROOT / "Models"
-for d in ("image", "audio", "open_set", "pipeline", "ecology", "fusion", "embeddings", "spectrograms", "friend_dataset"):
+for d in ("image", "audio", "open_set", "pipeline", "ecology", "fusion", "embeddings", "spectrograms", "friend_dataset", "research"):
     if str(ROOT / "src" / d) not in sys.path: sys.path.insert(0, str(ROOT / "src" / d))
-import experimental_photos as XP
+import experimental_photos as XP, sound_models as SM
+import ui as U
 STATE = {"Known species": "KNOWN_SPECIES", "Potentially unfamiliar observation": "POTENTIALLY_UNFAMILIAR", "Ambiguous observation": "AMBIGUOUS", "Noise or invalid observation": "NOISE_OR_INVALID"}
-OUTCOME = {"KNOWN_SPECIES": ("green", ":material/check_circle:", "Close to a species the model knows"), "AMBIGUOUS": ("orange", ":material/help:", "Not clear enough to name a species"), "POTENTIALLY_UNFAMILIAR": ("violet", ":material/visibility:", "Unlike the training files; needs an expert"), "NOISE_OR_INVALID": ("gray", ":material/block:", "Not usable; no species suggested")}
+OUTCOME = {"KNOWN_SPECIES": ("green", ":material/check_circle:", "The model settles on one species it knows"), "AMBIGUOUS": ("orange", ":material/help:", "Not clear enough to name a species"), "POTENTIALLY_UNFAMILIAR": ("violet", ":material/visibility:", "No known species fits well; needs an expert"), "NOISE_OR_INVALID": ("gray", ":material/block:", "Not usable; no species suggested")}
 LEVEL = {"good": "Good", "caution": "Use with caution", "poor": "Poor"}
-UNFAMILIAR = "Unlike the training files. This is not evidence of a new species; an expert must check it."
+UNFAMILIAR = "No known species fits well. This is not evidence of a new species; an expert must check it."
 UNUSABLE = "No species is suggested: this cannot support an identification. Try a clearer file."
 SAFETY = "Experimental. Never use a result to decide whether an animal is safe to approach, handle or eat, or for a medical decision. Snake names are often wrong: keep away from every snake."
 NEW, OLD = "New experimental model", "Earlier models"
 NAMES = {"birds": "New bird photo model", "animals": "New animal photo model"}
+SOUNDS, OLD_SOUND = {"birds": "New bird sound model", "animals": "New animal sound model"}, "Existing bird sound model"
 FAIL = "The file could not be analysed: a model or library failed"
+WRONG = "It can still be wrong, even at high confidence: a species the model does not know can get a known name."
+UNSURE = "Do not rely on the names below: the model is unsure."
+try: COMMON = json.loads((ROOT / "app/common_names.json").read_text(encoding="utf-8"))
+except (OSError, ValueError): COMMON = {}
 EXPANDER = "New experimental photo models (selectable in this app)"
+
+
+def common(s): return COMMON.get(s, "")   # for display only; matching and fusion use the scientific name
+def full(s): return f"{s} ({COMMON[s]})" if s in COMMON else s
 
 
 # ---------- report files
@@ -49,6 +59,13 @@ def _experimental(track): return XP.ExperimentalPhotos(track, ROOT, encoder=enco
 def _pipeline():
     from inference_v2 import PipelineV2
     return PipelineV2(ROOT)
+@st.cache_resource(show_spinner="Loading the new sound model...")
+def _new_sound(track, stamp): p, _ = pipeline(); return SM.ExperimentalSounds(track, ROOT, perch=p.perch if p else None)
+def new_sound(track): f = ROOT / SM.REGISTRY; return _load([SM.REGISTRY], _new_sound, track, f.stat().st_mtime if f.exists() else 0)
+def sound_card(track):
+    """The description of a new sound model that can be used, or None."""
+    return SM.card(track, ROOT) if SM.status(track, ROOT)[0] == "ready" else None
+def sound_facts(c): v, w = c["cross_validation"], c["validation"]; return f"{c['species']} species. {v['accuracy']:.0%} of {v['files']:,} recordings right in cross-validation by recordist, and {w['accuracy']:.0%} of {w['files']} validation recordings. No sealed test yet"
 @st.cache_resource
 def first_model(kind):
     """The very first, simpler models. Used only if the other earlier models cannot be loaded."""
@@ -95,9 +112,13 @@ def analyse(key, data, fn):
 
 
 # ---------- session history
+def remember(*files):
+    """Keeps the file names for this session, so an expert can match a row to a file. A leading formula sign is removed for spreadsheets."""
+    for f in files:
+        if getattr(f, "name", None): st.session_state.setdefault("names", {})[fingerprint(f.getvalue())] = f.name.lstrip("=+-@ \t\r")
 def record(key, source, model, state, reason, species=None, confidence=None, cautions=()):
-    h = st.session_state.setdefault("history", {}); old = h.pop(key, None)
-    h[key] = {"Time": old["Time"] if old else time.strftime("%H:%M:%S"), "Source": source, "Outcome": state, "Closest known species": species or "", "Confidence": None if confidence is None else round(float(confidence), 3), "Model": model, "Why": reason, "Cautions": " ".join(cautions)}
+    h = st.session_state.setdefault("history", {}); old = h.pop(key, None); names = st.session_state.get("names", {}); ids = [q for q in key.split() if len(q) == 16 and set(q) <= set("0123456789abcdef")]
+    h[key] = {"Time": old["Time"] if old else time.strftime("%H:%M:%S"), "Source": source, "File": ", ".join(names.get(q, "ID " + q) for q in ids), "Outcome": state, "Closest known species": species or "", "Common name": common(species), "Confidence": None if confidence is None else round(float(confidence), 3), "Model": model, "Why": reason, "Cautions": " ".join(cautions)}
 def history(states=None): return pd.DataFrame([v for v in reversed(list(st.session_state.get("history", {}).values())) if states is None or v["Outcome"] in states])
 
 
@@ -105,10 +126,20 @@ def history(states=None): return pd.DataFrame([v for v in reversed(list(st.sessi
 def heading(state, extra=""):
     c, icon, text = OUTCOME[state]; st.subheader(state + extra, divider=c); st.markdown(f":{c}-badge[{icon} {text}]")
 def bars(top):
-    for s, p in top: st.progress(min(max(float(p), 0.0), 1.0), text=f"{s}: {p:.1%}")
+    for s, p in top: st.progress(min(max(float(p), 0.0), 1.0), text=f"{full(s)}: {p:.1%}")
+def species(at, s):
+    at.metric("Closest known species", s)
+    if common(s): at.caption("Common name: " + common(s))   # not in the metric, which cuts long text
+def confidence_note(n): return f"Confidence only compares the {n} known species with each other. It is not the chance that the name is right."
 def sound_plot(r):
     import matplotlib.pyplot as plt, numpy as np, mel
-    f, ax = plt.subplots(2, 1, figsize=(9, 4.5), layout="constrained"); m = r["waveform"]; t = len(m) / r["sample_rate"]; ax[0].plot(np.arange(len(m)) / r["sample_rate"], m, lw=.4); ax[0].set_xlim(0, t); ax[0].set_ylabel("level"); mel.plot(mel.log_mel(m), "Mel spectrogram", ax[1]); st.pyplot(f); plt.close(f)
+    from matplotlib.colors import LinearSegmentedColormap
+    f, ax = plt.subplots(2, 1, figsize=(9, 4.6), layout="constrained", height_ratios=(1, 2.4), facecolor="#171210"); m = r["waveform"]; t = len(m) / r["sample_rate"]; ax[0].plot(np.arange(len(m)) / r["sample_rate"], m, lw=.5, color="#d9ab6a"); ax[0].set_xlim(0, t); ax[0].set_ylabel("level"); mel.plot(mel.log_mel(m), "", ax[1])
+    for q in ax[1].images: q.set_cmap(LinearSegmentedColormap.from_list("canopy", ["#171210", "#5a371a", "#b97a35", "#f0d59a", "#fff6d8"]))
+    for a in ax:
+        a.set_facecolor("#171210"); a.tick_params(colors="#d8cab6", labelsize=9); a.yaxis.label.set_color("#d8cab6"); a.xaxis.label.set_color("#d8cab6")
+        for s in a.spines.values(): s.set_visible(False)
+    st.pyplot(f); plt.close(f); st.caption("Top: loudness over time. Below: pitch over time; brighter means louder.")
 def area_map(model, data):
     import matplotlib.pyplot as plt
     v, h, s = model.occlusion(data); f, ax = plt.subplots(figsize=(4, 4)); q = max(float(abs(h).max()), 1e-6); ax.imshow(v); ax.imshow(h, cmap="RdBu_r", vmin=-q, vmax=q, alpha=.5, extent=[0, 224, 224, 0]); ax.axis("off"); st.pyplot(f, width="content"); plt.close(f)
@@ -119,26 +150,29 @@ def result(r, data, name, source, key, model=None):
     """Shows one result from any current model and adds it to the session history."""
     s = STATE[r["outcome"]]; noise = s == "NOISE_OR_INVALID"; n = len(r.get("classes", ())); who = f"{name} ({r['version']})"
     record(key, source, who, s, r["reason"], None if noise else r["top5"][0][0], None if noise else r["top5"][0][1], () if noise else r.get("cautions", ()))
+    with st.container(key="verdict " + source): answer(r, data, s, noise, n, model)
+    st.caption(f"Answered by: {who}. The pretrained model may have seen some public wildlife files before, so real-world results may be worse than in our tests.")
+def answer(r, data, s, noise, n, model):
     heading(s); st.write("Why: " + r["reason"].replace("_", " ") + ".")
     if noise:   # no species is shown, because the file supports none
         st.warning(UNUSABLE)
         if r["status"] == "ok": st.metric("Quality", LEVEL[r["quality_level"]])
     else:
-        if s == "POTENTIALLY_UNFAMILIAR": st.info(UNFAMILIAR)
-        elif s == "AMBIGUOUS": st.info("Do not rely on the names below: the model is unsure.")
-        else: st.info(f"This is the closest match among {n} species, not a confirmed identification.")
+        if s == "POTENTIALLY_UNFAMILIAR": st.warning("**Investigation alert.** " + UNFAMILIAR, icon=":material/visibility:")
+        elif s == "AMBIGUOUS": st.info(UNSURE)
+        else: st.info(f"This is the closest match among {n} species, not a confirmed identification. {WRONG}")
         for c in r.get("cautions", ()): st.warning(c)
-        a, b, c = st.columns([2, 1, 1]); a.metric("Closest known species", r["top5"][0][0]); b.metric(f"Confidence among the {n}", f"{r['top5'][0][1]:.0%}"); c.metric("Quality", LEVEL[r["quality_level"]])
+        a, b, c = st.columns([2, 1, 1]); species(a, r["top5"][0][0]); b.metric(f"Confidence among the {n}", f"{r['top5'][0][1]:.0%}"); c.metric("Quality", LEVEL[r["quality_level"]]); st.caption(confidence_note(n))
         st.write("**Top three**"); bars(r["top5"][:3]); t = r["thresholds"]
-        st.write(f"Unfamiliarity score: {r['unfamiliarity']:.2f}. Ambiguous above {t['ambiguous']:.2f}, potentially unfamiliar above {t['unfamiliar']:.2f}.")
+        far = "the model is less sure which known species fits" if r["score_name"] == "entropy" else "the known species fit less well"   # entropy measures indecision, not distance from the training files
+        U.gauge(r["unfamiliarity"], t["ambiguous"], t["unfamiliar"], "The model's own limits"); st.caption(f"Unfamiliarity score: {r['unfamiliarity']:.2f}. Ambiguous above {t['ambiguous']:.2f}, potentially unfamiliar above {t['unfamiliar']:.2f}. Higher means {far}.")
         with st.expander("More detail"):
-            st.table(pd.DataFrame([(x, f"{p:.1%}") for x, p in r["top5"]], columns=["Known species", "Confidence"])); st.write("Most similar known species: " + ", ".join(f"{x} ({v:.2f})" for x, v in r["nearest_known"]))
+            st.table(pd.DataFrame([(x, common(x), f"{p:.1%}") for x, p in r["top5"]], columns=["Known species", "Common name", "Confidence"])); st.write("Most similar known species: " + ", ".join(f"{full(x)}: {v:.2f}" for x, v in r["nearest_known"]))
     if r["status"] == "ok" and r["quality_notes"]: st.write("Quality notes: " + ", ".join(r["quality_notes"]).replace("_", " "))
     if r["modality"] == "audio" and r["status"] == "ok":
         attempt("The sound plot could not be drawn", sound_plot, r)
         if not noise: w = pd.DataFrame(r["windows"]); w["support"] = w.support.map("{:.0%}".format); w.columns = ["From (s)", "To (s)", "Confidence in the top species"]; st.write("Where in the recording the top species is supported:"); st.table(w)
     elif model is not None and not noise and st.button("Show which areas mattered (about 30 seconds)"): attempt("The map could not be made", area_map, model, data)
-    st.caption(f"Answered by: {who}. The pretrained model may have seen some public wildlife files before, so real-world results may be worse than in our tests.")
 
 
 def first_result(res, kind, source, key):
@@ -151,12 +185,12 @@ def first_result(res, kind, source, key):
     if not noise: bars([(x["species"], x["confidence"]) for x in res["top5"][:3]]); st.caption("Confidence compares the 20 known species with each other and is not calibrated.")
     st.caption(f"Answered by: first simple model ({res['model_version']}).")
 def earlier(kind, data, source, key):
-    """Earlier bird models, or the very first one if they cannot be loaded."""
+    """Earlier bird models, or the very first one if they cannot be loaded. Returns the result only for the former, whose results can be saved."""
     p, why = pipeline(kind == "image")
     if p:
         r = analyse("earlier " + kind, data, getattr(p, kind))
         if r: attempt("The result could not be shown", result, r, data, "Earlier bird photo model" if kind == "image" else "Bird sound model", source, key, p if kind == "image" else None)
-        return
+        return r
     try: old = first_model(kind)
     except Exception: cannot("The earlier bird photo model" if kind == "image" else "The bird sound model", why); return
     st.info(f"The usual model cannot be used: {why}. The first, simpler model was used instead."); r = analyse("first " + kind, data, old.predict)
@@ -166,4 +200,4 @@ def photo_check(f):
     from PIL import Image
     try: im = Image.open(io.BytesIO(f.getvalue())); im.load()
     except Exception: st.error("This photo could not be read. Try another JPG, PNG or WEBP file."); return
-    st.image(f, width=240, caption=f"{im.format}, {im.width} x {im.height} pixels" + (". Small photo: under 224 pixels on one side." if min(im.size) < 224 else ""))
+    st.image(f, width="stretch", caption=f"{im.format}, {im.width} x {im.height} pixels" + (". Small photo: under 224 pixels on one side." if min(im.size) < 224 else ""))

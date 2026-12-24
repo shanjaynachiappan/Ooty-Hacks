@@ -7,6 +7,7 @@ No weights are stored in this repository. [model_manifest.csv](model_manifest.cs
 | BioCLIP ViT-B/16 | photo features | MIT | `python scripts/setup_models.py` |
 | Perch v2 (ONNX) | audio features | Apache-2.0 | `python scripts/setup_models.py` |
 | Photo and audio classifiers | 20 species | not confirmed | `python scripts/build_heads.py` with the CANOPY-X ZIP |
+| New sound classifiers, experimental | 29 birds and 8 other animals | not confirmed | not published; copy from the team |
 | Bird or noise check | optional | not confirmed | not published; the pipeline works without it |
 
 ## Why the classifiers are not published
