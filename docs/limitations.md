@@ -8,7 +8,7 @@ This is an experimental prototype. An unfamiliar result does not mean a new spec
 - **Small samples.** Some species have only one to five test files, so their scores can swing widely. *Copsychus saularis* has 3 training recordings.
 - **Lookalikes.** In earlier test files, 66% of *Dicrurus leucophaeus* photos (a held-out species) were given a known species.
 - **Unfamiliar birds are often called ambiguous.** In a fresh test, only 30% of the photos and 51% of the recordings were flagged as unfamiliar; 17% and 15% were wrongly given a known species. **The photo figures are for the first photo model.** Its replacement `v2` has had no fresh test. On validation files also used to set it up, `v2` wrongly named 42.6%.
-- **Fusion is rule-based and not validated.** Of 7 genuine known-species bird pairs tried earlier, 2 got a species (both correct) and 5 were ambiguous. Seven other genuine photo and sound observations are reserved (2 of birds, 5 of a toad), which is too few to validate it.
+- **Fusion is rule-based and not validated.** Of 7 genuine known-species bird pairs tried earlier, 2 got a species (both correct) and 5 were ambiguous. Seven other genuine photo and sound observations are reserved, which is too few to validate it.
 - **New sound models have no sealed test.** In cross-validation the bird model was right for 72% of recordings, and three species were almost never right. The animal model was right for 94% but knows only 8 species, and it called a wolf a golden jackal with 98% confidence.
 - **Photo and sound of other animals** are compared, not fused.
 - **Recording source.** Almost all recordings come from Xeno-canto. Phone recordings may do worse.

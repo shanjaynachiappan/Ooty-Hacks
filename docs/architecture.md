@@ -1,6 +1,6 @@
 # Architecture
 
-Birds and other animals use separate classifiers and separate pages. They share only the frozen BioCLIP photo encoder.
+Birds and other animals use separate classifiers and separate species lists. They share only the frozen encoders: BioCLIP for photos, Perch v2 for sound.
 
 ![From a file to an investigated case](architecture_overview.svg)
 
@@ -12,6 +12,7 @@ flowchart TD
     AS[Other animal recording] --> SM[Animal sound model]
     SM --> LK[Compared with the photo, never averaged]
     AM --> LK
+    LK --> AR
     PP --> F[Rule-based fusion]
     SP --> F
     PM[Place, height, month, habitat: optional] --> E[Limited support]
@@ -98,7 +99,7 @@ Only entropy (new photo and sound models), top confidence (earlier photo models)
 | Species Discovery Lab | Image intelligence, Audio intelligence, Multimodal analysis, Bird species, Other animals, This session | first three | one result with its evidence; which models know each species |
 | Investigation Workspace | Cases, Review queue, Unexplained patterns | no | cases with an interactive evidence board (`app/board.py`, drawn by `board.js`), linked evidence, single reviews, groups of similar files |
 | Ecological Intelligence | Landscape, Species records, Recorded observations | no | public map layers, cross-section, public sightings, saved observations |
-| Ghost Population Analysis | one page with seven tabs | no, saved results | raw and corrected change, sampling bias, uncertainty |
+| Ghost Population Analysis | one page with nine tabs | no, saved results | raw and corrected change, sampling bias, uncertainty |
 | Field Operations | Field plan, Observed places | no | the exact field plan, and places with open questions |
 | Research Archive | All observations, Investigations, Analytics, Files and reports, Models, Method | only when importing files | search, import, export, sources, tests, checksums |
 
@@ -107,7 +108,7 @@ Only entropy (new photo and sound models), top confidence (earlier photo models)
 ### Investigation cases
 A case links saved observations as exhibits A, B, C and so on. It shows them as evidence, on a timeline, as a network, side by side and on a map.
 
-- **Storage:** four tables (`cases`, `case_evidence`, `case_log`, `experts`) in the existing `Observations/observations.sqlite`. They are created when the first case is saved. The observation tables do not change.
+- **Storage:** five tables (`cases`, `case_evidence`, `case_log`, `experts` and `case_board`, the layout of the board) in the existing `Observations/observations.sqlite`. They are created when the first case is saved. The observation tables do not change.
 - **Status:** new candidate, evidence collection, under investigation, awaiting expert review, then verified, rejected or inconclusive. Every change is logged, and database triggers block editing or deleting log lines.
 - **Expert decision:** verified and rejected need a registered expert and their code. The code is stored only as a hash. This is a check on one computer, not proof of identity: whoever runs the app can register an expert.
 - **Assessment:** fixed rules on the linked evidence. No model result can verify a case, and no probability of a new species is given.

@@ -1,6 +1,6 @@
 # Methodology
 
-This describes the earlier models in the app. The new experimental photo models are described in [their own report](../Reports/EXPERIMENTAL_IMAGE_MODELS.md), and the rules for their data in [new_data.md](new_data.md).
+This describes the earlier models in the app. The newer experimental models, which are the default, use the same features with other classifiers and an entropy score: [photo models](../Reports/EXPERIMENTAL_IMAGE_MODELS.md), [sound models](../Reports/Integration_and_Demo/AUDIO_DELIVERY_AUDIT.md), [rules for their data](new_data.md). Ghost Population has [its own method](../Reports/Ghost_Population/GHOST_POPULATION_RESULTS.md#method).
 
 ## Data preparation
 - Fold 0 of CANOPY-X is used. Files are grouped by source, contributor and approximate place, and a group stays in one split.

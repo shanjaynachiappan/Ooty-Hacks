@@ -29,6 +29,18 @@ Scored once on a sealed test. Ranges are 95% intervals, by photographer.
 
 Full report: [new experimental photo models](../Reports/EXPERIMENTAL_IMAGE_MODELS.md).
 
+## New experimental sound models, the app's default for sound
+**Development figures, not test results.** The sealed sound test has not been scored.
+
+| | Birds, 29 species | Other animals, 8 species |
+|---|---:|---:|
+| Cross-validation accuracy | 72.3% of 1,385 | 93.9% of 392 |
+| Cross-validation macro F1 | 0.682 | 0.943 |
+| Validation accuracy | 88.0% of 25 | 91.5% of 59 |
+| Telling hidden species from known ones (AUROC) | 0.825 | 0.901 |
+
+Two of the 29 birds, *Psilopogon malabaricus* (51 recordings) and *Turdus simillimus* (18), were never recognised in cross-validation. Full report: [audit of the audio delivery](../Reports/Integration_and_Demo/AUDIO_DELIVERY_AUDIT.md).
+
 ## Earlier models, also in the app
 | Model | Checked on | Accuracy | Unfamiliar species wrongly given a known name |
 |---|---|---:|---:|
@@ -37,6 +49,16 @@ Full report: [new experimental photo models](../Reports/EXPERIMENTAL_IMAGE_MODEL
 | Other animal photos, 20 species | 686 test photos, scored once | 94.2% | 46.3% of 415 |
 
 The first bird photo model, which `v2` replaced, wrongly named 17% of 76 fresh photos of unfamiliar birds. `v2` has had no such fresh test.
+
+## First baselines, used only if the newer bird models are missing
+Trained on fold 0, 20 bird species. **Historical:** later models reused the same test files, so these figures say nothing about field use.
+
+| Baseline | Test accuracy | Test macro F1 |
+|---|---:|---:|
+| Photos, MobileNetV3-Large, three seeds | 68.1%, 71.7%, 73.5% | 0.684, 0.723, 0.752 |
+| Sound, logistic regression on 264 sound features | 60.7% | 0.570 |
+
+Every run, including blocked and exploratory ones: [experiment registry](../Reports/EXPERIMENT_REGISTRY.csv).
 
 ## Photo and sound together
 The rules are not trained and **not validated**. Seven genuine photo and sound pairs are reserved for a later check. Seven is far too few to measure accuracy.

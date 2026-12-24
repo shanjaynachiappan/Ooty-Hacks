@@ -44,13 +44,13 @@ Deliver each model in its own folder: `Models/Experimental/birds_audio_v1/` or `
 ## Reserved recordings: do not use
 These seven recordings belong to the same observations as sealed test photos. **Do not use them for sound training, validation or threshold tuning.** They are kept for a genuine photo and sound test.
 
-| Species | Recordings |
+| Reserved pair | Recordings |
 |---|---:|
-| *Psittacula krameri* | 1 |
-| *Dicrurus paradiseus* | 1 |
-| *Duttaphrynus melanostictus* | 5 |
+| Reserved Pair 1 | 1 |
+| Reserved Pair 2 | 1 |
+| Reserved Pair 3 | 5 |
 
-The exact files are in `Datasets/New_Data/Manifests/reserved_photo_sound_pairs_private.csv` on the project Drive (private). **Also leave out the other recordings by the same contributors.** All of them are listed in `audio_leave_out_private.csv` in the same folder.
+The species and exact files are in `Datasets/New_Data/Manifests/reserved_photo_sound_pairs_private.csv` on the project Drive (private). **Also leave out the other recordings by the same contributors.** All of them are listed in `audio_leave_out_private.csv` in the same folder.
 
 **All 16 recordings on that list must be left out** of training, validation and threshold tuning: the 7 above and 9 others. Five are older training files, so removing rows from the new split list is not enough if you use your own code. If the split list changes, its `.sha256` file and the training record must match the new list.
 
