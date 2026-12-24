@@ -2,6 +2,13 @@
 
 Suggests which species is in a wildlife photo or sound recording, says so when it cannot tell, and turns the unexplained cases into investigations that people decide.
 
+[![Python](https://img.shields.io/badge/python-3.11%20to%203.13-blue)](#technology)
+[![Streamlit](https://img.shields.io/badge/dashboard-Streamlit%201.69-FF4B4B)](#technology)
+[![PyTorch and BioCLIP](https://img.shields.io/badge/PyTorch%202.14-BioCLIP%20ViT--B%2F16-orange)](#technology)
+[![ONNX Runtime and Perch v2](https://img.shields.io/badge/ONNX%20Runtime%201.32-Perch%20v2-informational)](#technology)
+[![scikit-learn](https://img.shields.io/badge/classifiers-scikit--learn%201.6.1-yellow)](#technology)
+[![SQLite](https://img.shields.io/badge/storage-SQLite-lightgrey)](#technology)
+
 Built for Ooty Hacks 2026. **Experimental prototype.**
 
 ![Intelligence Command Centre: totals, a map of observations and points that need attention](docs/screenshots/command_centre.png)
