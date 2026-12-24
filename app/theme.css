@@ -114,3 +114,4 @@ button:disabled{opacity:.62} :is(button,a,input,textarea,summary,[role="tab"],[r
 @media(max-width:760px){.btc-rows>div{grid-template-columns:1fr} .block-container{padding-left:1rem;padding-right:1rem} .btc-hero .in{padding:1.6rem 1.2rem 6rem} .st-key-hero>:has([data-testid="stButton"]){left:1.2rem} .btc-steps{grid-template-columns:1fr 1fr}}
 @media print{[data-testid="stSidebar"],.st-key-topbar{display:none}}
 @media(max-width:900px){[class*="st-key-card-"] button :is(p,div){white-space:normal!important;min-width:0} [class*="st-key-card-"] button{padding-left:.4rem;padding-right:.4rem} .btc-tag{white-space:normal}}
+[data-testid="stChatMessage"]{background:none} [data-testid="stChatMessage"]:has([aria-label*="user"]){background:var(--sage)} [data-testid="stChatMessage"]>[data-testid*="Avatar"]{background:#3a2a1b;color:#d9ab6a;border-color:var(--line)}

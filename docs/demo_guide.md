@@ -1,6 +1,6 @@
 # Demonstration guide
 
-The menu on the left has seven workspaces. Names below are *workspace > view*.
+The menu on the left has eight workspaces. Names below are *workspace > view*.
 
 Five minutes, with sound. For the final event, use the photo-only [final demo guide](FINAL_DEMO_GUIDE.md) instead. Rehearse it once in the browser and on the computer you will use.
 

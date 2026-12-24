@@ -47,7 +47,7 @@ python scripts/build_heads.py
 
 The classifiers are not published: [why](../Models/README.md). How to ask for the data: [acquisition instructions](dataset/acquisition_instructions.md). Only open `.joblib` files that you built or trust, because they can run code.
 
-**Without the classifiers**, all seven workspaces open. The three identification views name the missing files and give no result. Ghost Population and the field plan also need private results, and the landscape maps need the public data files. The other pages work, with no saved observations at first.
+**Without the classifiers**, all eight workspaces open. The three identification views name the missing files and give no result. Ghost Population and the field plan also need private results, and the landscape maps need the public data files. The other pages work, with no saved observations at first.
 
 `build_heads.py` extracts features from about 1,000 files, so it is slow on a CPU. It builds the first bird version, not `v2`.
 

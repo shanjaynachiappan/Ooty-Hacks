@@ -142,7 +142,7 @@ def sound_plot(r):
     st.pyplot(f); plt.close(f); st.caption("Top: loudness over time. Below: pitch over time; brighter means louder.")
 def area_map(model, data):
     import matplotlib.pyplot as plt
-    v, h, s = model.occlusion(data); f, ax = plt.subplots(figsize=(4, 4)); q = max(float(abs(h).max()), 1e-6); ax.imshow(v); ax.imshow(h, cmap="RdBu_r", vmin=-q, vmax=q, alpha=.5, extent=[0, 224, 224, 0]); ax.axis("off"); st.pyplot(f, width="content"); plt.close(f)
+    v, h, s = model.occlusion(data); f, ax = plt.subplots(figsize=(4, 4), facecolor="#171210"); q = max(float(abs(h).max()), 1e-6); ax.imshow(v); ax.imshow(h, cmap="RdBu_r", vmin=-q, vmax=q, alpha=.5, extent=[0, 224, 224, 0]); ax.axis("off"); st.pyplot(f, width="content"); plt.close(f)
     st.caption(f"Red: hiding this area lowers the score for {s}. This shows what the model responds to, not that it is right.")
 
 

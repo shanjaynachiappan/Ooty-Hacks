@@ -1,4 +1,4 @@
-"""Beyond the Canopy: the seven workspaces, and the three identification pages of the discovery lab. Run from the project folder: streamlit run app/streamlit_app.py (FFmpeg needed for some MP3s)."""
+"""Beyond the Canopy: the eight workspaces, and the three identification pages of the discovery lab. Run from the project folder: streamlit run app/streamlit_app.py (FFmpeg needed for some MP3s)."""
 import io, re, sys
 from pathlib import Path
 from types import SimpleNamespace
@@ -7,7 +7,7 @@ import streamlit as st
 if str(Path(__file__).resolve().parent) not in sys.path: sys.path.insert(0, str(Path(__file__).resolve().parent))
 st.set_page_config(page_title="Beyond the Canopy", page_icon=":material/forest:", layout="wide", initial_sidebar_state="expanded")
 import dash_core as D, dash_info as I, ghost as G, mission as M, ui as U
-import command as C, fieldwork as F, investigation as V, landscape as L, method as H
+import assistant as A, command as C, fieldwork as F, investigation as V, landscape as L, method as H
 PHOTO, SOUND = ["jpg", "jpeg", "png", "webp"], ["wav", "mp3", "flac", "ogg"]
 
 
@@ -262,8 +262,9 @@ SECTIONS = {   # address: (title in the menu, icon, what it shows). A workspace 
     "ghost": ("Ghost Population Analysis", "visibility_off", G.page),
     "field": ("Field Operations", "explore", lambda: U.views("field", {"Field plan": F.plan, "Observed places": F.places})),
     "archive": ("Research Archive", "inventory_2", lambda: U.views("archive", {"All observations": M.centre, "Investigations": case_files, "Analytics": lambda: M.reports(I.sealed), "Files and reports": I.data_page, "Models": I.about, "Method": H.page})),
+    "assistant": ("AI Assistant", "forum", lambda: U.views("assistant", {"Ask": A.ask, "Explain a result": A.explain, "Training data": A.data})),
 }
-MENU = {"INTELLIGENCE": ("", "discovery", "investigation"), "ECOLOGICAL ANALYSIS": ("ecology", "ghost", "field"), "KNOWLEDGE": ("archive",)}
+MENU = {"INTELLIGENCE": ("", "discovery", "investigation"), "ECOLOGICAL ANALYSIS": ("ecology", "ghost", "field"), "KNOWLEDGE": ("assistant", "archive")}
 U.PAGES.update({k or "home": st.Page(f, title=t, icon=f":material/{i}:", url_path=k, default=not k) for k, (t, i, f) in SECTIONS.items()}); here = st.navigation({g: [U.PAGES[k or "home"] for k in ks] for g, ks in MENU.items()}, position="sidebar"); U.arrive(); V.rail(); here.run()
 U.footer("No sensors connected. Showing recorded observations only.", D.SAFETY)
 at = next(k for k in SECTIONS if U.PAGES[k or "home"].title == here.title); U.topbar(next(g.capitalize() for g, ks in MENU.items() if at in ks), here.title, at and st.session_state.get(at), lambda: M.begin([]))

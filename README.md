@@ -127,7 +127,7 @@ BioCLIP, Perch, linear classifiers, entropy scores and occupancy models are esta
 
 ![Evidence board of a rehearsal case, with photos, recordings, places and notes](docs/screenshots/evidence_board.png)
 
-## The seven workspaces
+## The eight workspaces
 | Workspace | Purpose |
 |---|---|
 | **Intelligence Command Centre** | Totals, a map of the saved observations, what needs attention and latest activity |
@@ -136,6 +136,7 @@ BioCLIP, Perch, linear classifiers, entropy scores and occupancy models are esta
 | **Ecological Intelligence** | Land cover, height, climate and public records around an observation |
 | **Ghost Population Analysis** | Raw detections against corrected estimates, sampling bias, uncertainty and visit plan |
 | **Field Operations** | The field plan, and observed places with open questions |
+| **AI Assistant** | Explains the training data, the models and any saved result, step by step. A language model on your own computer (Ollama, `gemma3:4b`) words the replies from the project's records; without it, the recorded answers are shown |
 | **Research Archive** | Search, import and export observations; all investigations; model files, methods and reports |
 
 ![Ghost Population: raw detections and corrected estimates in three regions](docs/screenshots/ghost_population.png)
@@ -213,7 +214,7 @@ All tables, with earlier models and the weaker first baselines: [results](docs/r
 ## Limitations and status
 | Part | Status |
 |---|---|
-| Dashboard, seven workspaces, saved records, investigations, exports | Implemented |
+| Dashboard, eight workspaces, saved records, investigations, exports | Implemented |
 | Photo and sound models | Experimental |
 | Photo and sound combined | Implemented for birds, comparison only for other animals; not validated |
 | Explanations: photo sensitivity map (birds), confidence per sound window | Implemented; not validated |
@@ -241,7 +242,7 @@ pip install -r requirements.txt
 python scripts/setup_models.py          # downloads BioCLIP and Perch
 ```
 
-**A fresh clone opens all seven workspaces but cannot identify anything.** The trained classifiers are not published, because their redistribution rights are not confirmed. Ghost Population, the field plan and the landscape maps also need files that are not published. [Installation](docs/installation.md) lists each file.
+**A fresh clone opens all eight workspaces but cannot identify anything.** The trained classifiers are not published, because their redistribution rights are not confirmed. Ghost Population, the field plan and the landscape maps also need files that are not published. [Installation](docs/installation.md) lists each file.
 
 ## Run the dashboard
 ```bash
@@ -258,6 +259,7 @@ Then open http://localhost:8501.
 python tests/test_fusion.py
 python tests/test_species_lists.py
 python tests/test_robustness.py
+python tests/test_assistant.py
 ```
 
 All tests and what they need: [installation](docs/installation.md#5-tests).

@@ -115,7 +115,7 @@ def main():
         for s in ANIMALS["models"][0]["classes"][:2]: g.node(s, "species"); g.link(s, "in_family", g.node("Madeupidae", "family"), "made-up source")
         KG.OUT = tmp / "graph.json"; KG.OUT.write_text(json.dumps(dict(nodes=g.nodes, links=g.links)), encoding="utf-8")
         t("common names: every listed species, no blanks or repeats", set(C + ANIMALS["models"][0]["classes"] + CARD["untested"] + list(CARD["weak"]) + list(XP.SNAKES)) <= set(COMMON) and len(COMMON) == 84 and all(v.strip() for v in COMMON.values()) and len(set(COMMON.values())) == 84 and all(COMMON[s].lower() == n for s, n in given.items()))
-        at = fresh(app, AB); t("the seven sections, in order", NAV.sections(at) == NAV.SECTIONS, at); x = result_text(at); t("about the models: sealed figures and limits", all(q in x for q in ("95.0%", "81.7%", "41 of 55", "29%", "no sealed test", "New bird sound model: **blocked**, files are missing")) and all(s in x for s in OUT), at)
+        at = fresh(app, AB); t("the eight sections, in order", NAV.sections(at) == NAV.SECTIONS, at); x = result_text(at); t("about the models: sealed figures and limits", all(q in x for q in ("95.0%", "81.7%", "41 of 55", "29%", "no sealed test", "New bird sound model: **blocked**, files are missing")) and all(s in x for s in OUT), at)
         for p in PAGES: NAV.go(at, p); t("page opens: " + p, NAV.shown(at, p) and SAFE in text(at) and "report file is not installed" not in text(at), at)
         ok = all([NAV.shown(NAV.go(at, p), p) for p in reversed(PAGES)])
         t("moving back through the menu", ok, at)

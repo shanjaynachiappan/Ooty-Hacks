@@ -1,4 +1,4 @@
-"""Opens a view of the dashboard inside a simulated session, for the page tests. The menu has seven sections; most have several views."""
+"""Opens a view of the dashboard inside a simulated session, for the page tests. The menu has eight sections; most have several views."""
 import sys
 from pathlib import Path
 # name used in the tests: (address of the section, view)
@@ -6,9 +6,10 @@ ROUTES = {
     "Command Centre": ("", None), "All observations": ("archive", "All observations"), "Photo": ("discovery", "Image intelligence"), "Recording": ("discovery", "Audio intelligence"), "Photo and sound": ("discovery", "Multimodal analysis"), "Unknown discovery": ("investigation", "Unexplained patterns"),
     "Recorded observations": ("ecology", "Recorded observations"), "Review queue": ("investigation", "Review queue"), "Analytics": ("archive", "Analytics"), "Ghost Population": ("ghost", None), "Bird species": ("discovery", "Bird species"), "Other animals": ("discovery", "Other animals"),
     "Models": ("archive", "Models"), "This session": ("discovery", "This session"), "Files and reports": ("archive", "Files and reports"), "Landscape": ("ecology", "Landscape"), "Species records": ("ecology", "Species records"), "Field plan": ("field", "Field plan"), "Observed places": ("field", "Observed places"), "Method": ("archive", "Method"), "Cases": ("investigation", "Cases"), "Investigations": ("archive", "Investigations"),
+    "Assistant": ("assistant", "Ask"), "Explain a result": ("assistant", "Explain a result"), "Training data": ("assistant", "Training data"),
 }
-PAGES = list(ROUTES); SECTIONS = ["", "discovery", "investigation", "ecology", "ghost", "field", "archive"]
-MODULES = ("dash_core", "dash_info", "mission", "ui", "observations", "ghost", "command", "landscape", "fieldwork", "method", "terrain", "cases", "investigation")
+PAGES = list(ROUTES); SECTIONS = ["", "discovery", "investigation", "ecology", "ghost", "field", "assistant", "archive"]
+MODULES = ("dash_core", "dash_info", "mission", "ui", "observations", "ghost", "command", "landscape", "fieldwork", "method", "terrain", "cases", "investigation", "assistant", "language_model")
 
 
 def sections(at): return [str(i.get("url_pathname") or "") for i in at._registered_pages.values()]
