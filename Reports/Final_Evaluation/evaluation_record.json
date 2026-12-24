@@ -1,0 +1,16 @@
+{
+ "scored_utc": "2026-12-22 07:38:14",
+ "noise_gate_test": {
+  "test_noise_caught": 0.9950248756218906,
+  "n": 201
+ },
+ "gate_validation": {
+  "threshold": 0.5,
+  "val_birds_rejected": 0.0,
+  "val_noise_caught": 0.9954337899543378,
+  "val_unknown_birds_rejected": 0.030303030303030304,
+  "n_birds": 108,
+  "n_noise": 219
+ },
+ "rule": "scored once after freezing; must not be used for tuning"
+}

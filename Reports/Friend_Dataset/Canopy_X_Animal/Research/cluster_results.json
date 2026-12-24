@@ -1,0 +1,78 @@
+{
+ "image": {
+  "files": 2804,
+  "groups": 21,
+  "groups_by_seed": [
+   21,
+   22,
+   22,
+   21,
+   20
+  ],
+  "ungrouped": 33,
+  "agreement_between_seeds": 0.942,
+  "agreement_when_20pct_removed": 0.956,
+  "link_with_groups": {
+   "scientific_name": {
+    "files": 2771,
+    "ami": 0.892
+   },
+   "person": {
+    "files": 1360,
+    "ami": 0.05
+   },
+   "place": {
+    "files": 1989,
+    "ami": 0.216
+   },
+   "source": {
+    "files": 2769,
+    "ami": 0.004
+   },
+   "month": {
+    "files": 2771,
+    "ami": 0.022
+   }
+  },
+  "groups_mostly_one_person_or_place": 0,
+  "recorder_or_camera": "not in the metadata, cannot be checked"
+ },
+ "audio": {
+  "files": 219,
+  "groups": 9,
+  "groups_by_seed": [
+   9,
+   10,
+   6,
+   10,
+   12
+  ],
+  "ungrouped": 36,
+  "agreement_between_seeds": 0.545,
+  "agreement_when_20pct_removed": 0.472,
+  "link_with_groups": {
+   "scientific_name": {
+    "files": 179,
+    "ami": 0.701
+   },
+   "person": {
+    "files": 79,
+    "ami": 0.605
+   },
+   "place": {
+    "files": 33,
+    "ami": 0.678
+   },
+   "source": {
+    "files": 183,
+    "ami": 0.119
+   },
+   "month": {
+    "files": 183,
+    "ami": 0.059
+   }
+  },
+  "groups_mostly_one_person_or_place": 3,
+  "recorder_or_camera": "not in the metadata, cannot be checked"
+ }
+}

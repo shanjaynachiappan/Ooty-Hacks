@@ -1,0 +1,22 @@
+{
+ "thresholds": {
+  "image": {
+   "score": "entropy",
+   "ambiguous": 0.6190306454117485,
+   "unfamiliar": 0.7972343809372976,
+   "min_margin": 0.1
+  },
+  "audio": {
+   "score": "entropy",
+   "ambiguous": 0.7294438371164762,
+   "unfamiliar": 0.8288115234416993,
+   "min_margin": 0.1
+  }
+ },
+ "score_selection": "highest AUROC on known validation vs val_unknown",
+ "threshold_source": "known validation without quality flags",
+ "image_checkpoint": "423253cc5bc6ebc7e01c7648138241a0cd82416a158637e8e39c75a4c803933c",
+ "audio_model": "3804ce8b490af2338b673dfd8fd9042a93f67d14bc7e70fc1fabd7cf279d6a80",
+ "decision_module_sha256": "b2fbbea51e475e3ca5e6303e3d78a2128d0784b9231e0f75f14ec15e41acf12c",
+ "exploratory": true
+}

@@ -1,0 +1,129 @@
+{
+ "utc": "2026-12-23 08:52:03",
+ "test_sha256": "ed908c1f31bccc2ad27bd4d1d42e4293d9ddfd1f1a115b7608976cfa7f415ee2",
+ "image": {
+  "files": 686,
+  "classes": 20,
+  "not_scored_no_class": 0,
+  "accuracy": 0.9416909620991254,
+  "macro_f1": 0.9419859832897775,
+  "weighted_f1": 0.9415376290119624,
+  "accuracy_95": [
+   0.921378952215287,
+   0.9599407058833518
+  ],
+  "known_outcomes": {
+   "Known species": 0.809,
+   "Potentially unfamiliar observation": 0.0452,
+   "Ambiguous observation": 0.1458,
+   "Noise or invalid observation": 0.0
+  },
+  "accuracy_when_named": 1.0,
+  "unknown_files": 415,
+  "unknown_auroc": 0.7563033475007903,
+  "unknown_outcomes": {
+   "Known species": 0.4627,
+   "Potentially unfamiliar observation": 0.2169,
+   "Ambiguous observation": 0.3205,
+   "Noise or invalid observation": 0.0
+  },
+  "unknown_by_species": {
+   "Funambulus tristriatus": {
+    "files": 175,
+    "Known species": 0.7943,
+    "Potentially unfamiliar observation": 0.04,
+    "Ambiguous observation": 0.1657,
+    "Noise or invalid observation": 0.0
+   },
+   "Martes gwatkinsii": {
+    "files": 21,
+    "Known species": 0.0476,
+    "Potentially unfamiliar observation": 0.4762,
+    "Ambiguous observation": 0.4762,
+    "Noise or invalid observation": 0.0
+   },
+   "Nasikabatrachus sahyadrensis": {
+    "files": 32,
+    "Known species": 0.0312,
+    "Potentially unfamiliar observation": 0.5938,
+    "Ambiguous observation": 0.375,
+    "Noise or invalid observation": 0.0
+   },
+   "Paradoxurus jerdoni": {
+    "files": 48,
+    "Known species": 0.0417,
+    "Potentially unfamiliar observation": 0.7083,
+    "Ambiguous observation": 0.25,
+    "Noise or invalid observation": 0.0
+   },
+   "Raorchestes signatus": {
+    "files": 90,
+    "Known species": 0.1222,
+    "Potentially unfamiliar observation": 0.2111,
+    "Ambiguous observation": 0.6667,
+    "Noise or invalid observation": 0.0
+   },
+   "Salea horsfieldii": {
+    "files": 49,
+    "Known species": 0.7755,
+    "Potentially unfamiliar observation": 0.0204,
+    "Ambiguous observation": 0.2041,
+    "Noise or invalid observation": 0.0
+   }
+  },
+  "classifier_ms_per_file": 0.368,
+  "version": "canopy-x-animal-image-v1"
+ },
+ "audio": {
+  "files": 54,
+  "classes": 12,
+  "not_scored_no_class": 1,
+  "accuracy": 0.8333333333333334,
+  "macro_f1": 0.7396536796536797,
+  "weighted_f1": 0.8111287477954144,
+  "accuracy_95": [
+   0.7283670033670033,
+   0.9565217391304348
+  ],
+  "known_outcomes": {
+   "Known species": 0.963,
+   "Potentially unfamiliar observation": 0.0,
+   "Ambiguous observation": 0.037,
+   "Noise or invalid observation": 0.0
+  },
+  "accuracy_when_named": 0.8461538461538461,
+  "unknown_files": 28,
+  "unknown_auroc": 0.6957671957671958,
+  "unknown_outcomes": {
+   "Known species": 1.0,
+   "Potentially unfamiliar observation": 0.0,
+   "Ambiguous observation": 0.0,
+   "Noise or invalid observation": 0.0
+  },
+  "unknown_by_species": {
+   "Funambulus tristriatus": {
+    "files": 22,
+    "Known species": 1.0,
+    "Potentially unfamiliar observation": 0.0,
+    "Ambiguous observation": 0.0,
+    "Noise or invalid observation": 0.0
+   },
+   "Martes gwatkinsii": {
+    "files": 1,
+    "Known species": 1.0,
+    "Potentially unfamiliar observation": 0.0,
+    "Ambiguous observation": 0.0,
+    "Noise or invalid observation": 0.0
+   },
+   "Nasikabatrachus sahyadrensis": {
+    "files": 5,
+    "Known species": 1.0,
+    "Potentially unfamiliar observation": 0.0,
+    "Ambiguous observation": 0.0,
+    "Noise or invalid observation": 0.0
+   }
+  },
+  "classifier_ms_per_file": 1.152,
+  "version": "canopy-x-animal-audio-v1"
+ }
+}

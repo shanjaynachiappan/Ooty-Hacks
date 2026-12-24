@@ -1,0 +1,32 @@
+[
+ {
+  "type": "unit",
+  "case": "file matches the registry",
+  "passed": true
+ },
+ {
+  "type": "unit",
+  "case": "registry says not in the dashboard and lists the failure",
+  "passed": true
+ },
+ {
+  "type": "real model",
+  "case": "a live recording matches its saved training features",
+  "passed": true
+ },
+ {
+  "type": "real model",
+  "case": "12 species, probabilities add up",
+  "passed": true
+ },
+ {
+  "type": "unit",
+  "case": "the animal page takes photos only",
+  "passed": true
+ },
+ {
+  "type": "unit",
+  "case": "grouping used the training files only",
+  "passed": true
+ }
+]

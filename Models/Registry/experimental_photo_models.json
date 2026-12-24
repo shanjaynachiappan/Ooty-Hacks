@@ -1,0 +1,11 @@
+{
+ "note": "Experimental photo models. Tested once on sealed photos on 2026-12-23; that test must not be repeated or used for tuning. Ranges are 95% intervals by photographer.",
+ "models": {
+  "birds": {"file": "Models/Experimental/birds_image_v1/head.joblib", "sha256": "2c779f97b7d1257f2f94aa94a44624c66088ffcfa988361d729393645ba8bb99", "version": "experimental-birds-image-v1", "species": 30, "training_photos": 3385,
+   "sealed_test": {"photos": 319, "accuracy": 0.9498, "accuracy_range": [0.9236, 0.9724], "macro_f1": 0.953, "top3": 0.9937, "species_tested": 30, "named_share": 0.837, "accuracy_when_named": 0.9888}, "sealed_unknown_test": null, "weak": {}, "untested": []},
+  "animals": {"file": "Models/Experimental/animals_image_v1/head.joblib", "sha256": "4e4094ce719851a504e0fc47767a68e28f2e96c0a6ab50e23f2a791bb74d9cc2", "version": "experimental-animals-image-v1", "species": 55, "training_photos": 5622,
+   "sealed_test": {"photos": 405, "accuracy": 0.8173, "accuracy_range": [0.745, 0.8758], "macro_f1": 0.7951, "top3": 0.9432, "species_tested": 41, "named_share": 0.7531, "accuracy_when_named": 0.9279}, "sealed_unknown_test": {"photos": 156, "species": 6, "auroc": 0.7995, "wrongly_named": 0.2885, "ambiguous": 0.5641, "potentially_unfamiliar": 0.1474},
+   "weak": {"Funambulus pennantii": "5 of 15 test photos right", "Prionailurus bengalensis": "21 of 40 test photos right", "Python molurus": "8 of 15 test photos right; most often called Daboia russelii"},
+   "untested": ["Axis axis", "Bos gaurus", "Calotes versicolor", "Cuon alpinus", "Elephas maximus", "Hoplobatrachus tigerinus", "Macaca silenus", "Melursus ursinus", "Nilgiritragus hylocrius", "Panthera pardus", "Panthera tigris", "Pteropus medius", "Rhacophorus malabaricus", "Urva vitticollis"]}
+ }
+}

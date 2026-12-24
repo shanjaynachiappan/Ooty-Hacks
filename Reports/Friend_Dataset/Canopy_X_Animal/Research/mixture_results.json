@@ -1,0 +1,30 @@
+{
+ "species": 9,
+ "comparison_recordings": 117,
+ "probe_recordings": 68,
+ "artificial_mixes": 80,
+ "median_gain": {
+  "hidden species": 0.006,
+  "one species": 0.004,
+  "two species": 0.011,
+  "two species + noise": 0.01
+ },
+ "median_unfamiliarity": {
+  "hidden species": 0.784,
+  "one species": 0.71,
+  "two species": 0.71,
+  "two species + noise": 0.689
+ },
+ "auroc_mixes_look_unfamiliar": 0.4909926470588235,
+ "auroc_gain_mix_against_one_species": 0.6889705882352942,
+ "auroc_gain_mix_against_hidden_species": 0.6420955882352941,
+ "both_species_found": {
+  "two species": 0.425,
+  "two species + noise": 0.175
+ },
+ "at_least_one_found": {
+  "two species": 0.875,
+  "two species + noise": 0.85
+ },
+ "note": "Artificial mixes only. No real overlapping recordings with both species labelled are available."
+}

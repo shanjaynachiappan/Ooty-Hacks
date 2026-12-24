@@ -1,0 +1,25 @@
+field,modality,files,present,invalid,status,missing
+alt_m,audio,1750,1492,0,,258
+alt_m,image,1949,0,0,,1949
+country,audio,1750,1652,0,,98
+country,image,1949,0,0,,1949
+date,audio,1750,1750,20,,0
+date,image,1949,1949,0,,0
+habitat,audio,1750,0,0,not collected,1750
+habitat,image,1949,0,0,not collected,1949
+hour,audio,1750,1514,0,,236
+hour,image,1949,1801,0,,148
+lat,audio,1750,1701,0,,49
+lat,image,1949,1949,0,,0
+locality,audio,1750,1750,0,,0
+locality,image,1949,1949,0,,0
+lon,audio,1750,1701,0,,49
+lon,image,1949,1949,0,,0
+month,audio,1750,1748,0,,2
+month,image,1949,1949,0,,0
+region,audio,1750,1750,0,,0
+region,image,1949,1949,0,,0
+source,audio,1750,1750,0,,0
+source,image,1949,1949,0,,0
+species,audio,1750,1750,0,,0
+species,image,1949,1949,0,,0

@@ -1,0 +1,12 @@
+# Separate light and dark sections, so the app follows the reader's own light or dark setting.
+[theme.light]
+primaryColor = "#1f7a6d"
+
+[theme.dark]
+primaryColor = "#4fb3a3"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+maxUploadSize = 50

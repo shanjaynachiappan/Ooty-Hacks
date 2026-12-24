@@ -1,0 +1,86 @@
+[
+ {
+  "case": "no metadata changes nothing",
+  "passed": true
+ },
+ {
+  "case": "invalid latitude has no effect",
+  "passed": true
+ },
+ {
+  "case": "0,0 location has no effect",
+  "passed": true
+ },
+ {
+  "case": "text location has no effect",
+  "passed": true
+ },
+ {
+  "case": "very uncertain location has no effect",
+  "passed": true
+ },
+ {
+  "case": "outside the reference area has no effect",
+  "passed": true
+ },
+ {
+  "case": "strong evidence is not overridden",
+  "passed": true
+ },
+ {
+  "case": "implausible place gives a warning, not unfamiliar",
+  "passed": true
+ },
+ {
+  "case": "weak evidence that place contradicts becomes ambiguous",
+  "passed": true
+ },
+ {
+  "case": "ecology never creates unfamiliar",
+  "passed": true
+ },
+ {
+  "case": "ecology never rescues unfamiliar",
+  "passed": true
+ },
+ {
+  "case": "poor quality stays invalid",
+  "passed": true
+ },
+ {
+  "case": "photo and sound agree",
+  "passed": true
+ },
+ {
+  "case": "trace covers every step",
+  "passed": true
+ },
+ {
+  "case": "conflict stays ambiguous",
+  "passed": true
+ },
+ {
+  "case": "undeclared pair is not combined",
+  "passed": true
+ },
+ {
+  "case": "approximate location counts less",
+  "passed": true
+ },
+ {
+  "case": "no input gives no score",
+  "passed": true
+ },
+ {
+  "case": "active versions loaded",
+  "passed": true
+ },
+ {
+  "case": "previous version still loads",
+  "passed": true
+ },
+ {
+  "case": "works without the unpublished reference file",
+  "passed": true
+ }
+]

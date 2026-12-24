@@ -1,0 +1,13 @@
+species,recordings,recordists,largest_recordist_share,cv_recall,most_common_mistake
+Axis axis,10,10,0.1,1.0,
+Duttaphrynus melanostictus,9,7,0.33,0.556,Hoplobatrachus tigerinus
+Elephas maximus,5,5,0.2,0.6,Muntiacus vaginalis
+Funambulus palmarum,38,28,0.18,1.0,
+Hoplobatrachus tigerinus,10,9,0.2,0.8,Muntiacus vaginalis
+Muntiacus vaginalis,52,30,0.19,0.923,Rusa unicolor
+Panthera pardus,9,3,0.67,0.0,Panthera tigris
+Panthera tigris,8,7,0.25,0.25,Panthera pardus
+Pteropus medius,14,12,0.14,0.929,Funambulus palmarum
+Ratufa indica,15,12,0.2,0.933,Rusa unicolor
+Rhacophorus malabaricus,6,1,1.0,0.0,Ratufa indica
+Rusa unicolor,38,22,0.32,0.711,Pteropus medius

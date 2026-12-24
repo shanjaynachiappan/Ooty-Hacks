@@ -1,0 +1,35 @@
+category,record_type,name,common_name,class_id,unknown_type,audio_listed,audio_in_zip,audio_missing,audio_pct_available,image_listed,image_in_zip,image_missing,image_pct_available,noise_listed,noise_in_zip,noise_missing,noise_pct_available
+known,species,Acridotheres tristis,Common Myna,0.0,,82,39,43,47.6,75,33,42,44.0,,,,
+known,species,Aegithina tiphia,Common Iora,1.0,,76,40,36,52.6,75,40,35,53.3,,,,
+known,species,Argya affinis,Yellow-billed Babbler,2.0,,26,10,16,38.5,75,38,37,50.7,,,,
+known,species,Centropus sinensis,Greater Coucal,3.0,,77,40,37,51.9,75,41,34,54.7,,,,
+known,species,Copsychus saularis,Oriental Magpie-Robin,4.0,,9,5,4,55.6,75,40,35,53.3,,,,
+known,species,Dicrurus macrocercus,Black Drongo,5.0,,78,37,41,47.4,75,34,41,45.3,,,,
+known,species,Dicrurus paradiseus,Greater Racket-tailed Drongo,6.0,,76,38,38,50.0,75,37,38,49.3,,,,
+known,species,Eudynamys scolopaceus,Asian Koel,7.0,,82,44,38,53.7,75,36,39,48.0,,,,
+known,species,Gallus sonneratii,Grey Junglefowl,8.0,,75,43,32,57.3,75,41,34,54.7,,,,
+known,species,Leptocoma zeylonica,Purple-rumped Sunbird,9.0,,73,36,37,49.3,75,37,38,49.3,,,,
+known,species,Myophonus horsfieldii,Malabar Whistling Thrush,10.0,,76,42,34,55.3,75,37,38,49.3,,,,
+known,species,Orthotomus sutorius,Common Tailorbird,11.0,,80,38,42,47.5,75,37,38,49.3,,,,
+known,species,Pavo cristatus,Indian Peafowl,12.0,,78,34,44,43.6,75,35,40,46.7,,,,
+known,species,Pellorneum ruficeps,Puff-throated Babbler,13.0,,75,31,44,41.3,75,37,38,49.3,,,,
+known,species,Pomatorhinus horsfieldii,Indian Scimitar Babbler,14.0,,74,31,43,41.9,75,37,38,49.3,,,,
+known,species,Psilopogon haemacephalus,Coppersmith Barbet,15.0,,68,34,34,50.0,75,35,40,46.7,,,,
+known,species,Psilopogon viridis,White-cheeked Barbet,16.0,,78,44,34,56.4,75,36,39,48.0,,,,
+known,species,Psittacula krameri,Rose-ringed Parakeet,17.0,,78,40,38,51.3,75,38,37,50.7,,,,
+known,species,Pycnonotus jocosus,Red-whiskered Bulbul,18.0,,85,44,41,51.8,75,39,36,52.0,,,,
+known,species,Spilopelia chinensis,Spotted Dove,19.0,,64,36,28,56.2,75,40,35,53.3,,,,
+unknown,species,Acridotheres fuscus,Jungle Myna,-1.0,near,22,8,14,36.4,75,38,37,50.7,,,,
+unknown,species,Athene brama,Spotted Owlet,-1.0,far,55,33,22,60.0,74,37,37,50.0,,,,
+unknown,species,Dicrurus leucophaeus,Ashy Drongo,-1.0,near,44,22,22,50.0,75,38,37,50.7,,,,
+unknown,species,Halcyon smyrnensis,White-throated Kingfisher,-1.0,far,80,41,39,51.2,75,32,43,42.7,,,,
+unknown,species,Ocyceros griseus,Malabar Grey Hornbill,-1.0,far,55,25,30,45.5,75,30,45,40.0,,,,
+unknown,species,Pycnonotus cafer,Red-vented Bulbul,-1.0,near,84,42,42,50.0,75,39,36,52.0,,,,
+background_noise,noise_subtype,engine,,,,,,,,,,,,236,124,112,52.5
+background_noise,noise_subtype,fire,,,,,,,,,,,,38,14,24,36.8
+background_noise,noise_subtype,human,,,,,,,,,,,,733,583,150,79.5
+background_noise,noise_subtype,insect_chorus,,,,,,,,,,,,78,45,33,57.7
+background_noise,noise_subtype,rain,,,,,,,,,,,,110,59,51,53.6
+background_noise,noise_subtype,vehicle,,,,,,,,,,,,66,31,35,47.0
+background_noise,noise_subtype,water,,,,,,,,,,,,117,57,60,48.7
+background_noise,noise_subtype,wind,,,,,,,,,,,,40,20,20,50.0

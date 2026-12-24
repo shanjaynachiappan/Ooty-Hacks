@@ -1,0 +1,132 @@
+{
+ "pages": 10,
+ "uploads": "simulated, not a real browser",
+ "results": [
+  {
+   "case": "page: Overview",
+   "passed": true,
+   "shown": null,
+   "exceptions": []
+  },
+  {
+   "case": "page: Identify a photo",
+   "passed": true,
+   "shown": null,
+   "exceptions": []
+  },
+  {
+   "case": "page: Identify a recording",
+   "passed": true,
+   "shown": null,
+   "exceptions": []
+  },
+  {
+   "case": "page: Species model results",
+   "passed": true,
+   "shown": null,
+   "exceptions": []
+  },
+  {
+   "case": "page: Bird versus noise",
+   "passed": true,
+   "shown": null,
+   "exceptions": []
+  },
+  {
+   "case": "page: Open-set pilot",
+   "passed": true,
+   "shown": null,
+   "exceptions": []
+  },
+  {
+   "case": "page: Audio-image evidence",
+   "passed": true,
+   "shown": null,
+   "exceptions": []
+  },
+  {
+   "case": "page: Experiments",
+   "passed": true,
+   "shown": null,
+   "exceptions": []
+  },
+  {
+   "case": "page: Similar unfamiliar files",
+   "passed": true,
+   "shown": null,
+   "exceptions": []
+  },
+  {
+   "case": "page: Animal Image Recognition",
+   "passed": true,
+   "shown": null,
+   "exceptions": []
+  },
+  {
+   "case": "upload: valid photo",
+   "passed": true,
+   "shown": "KNOWN_SPECIES",
+   "exceptions": []
+  },
+  {
+   "case": "photo sensitivity map button",
+   "passed": true,
+   "shown": null,
+   "exceptions": []
+  },
+  {
+   "case": "upload: corrupt photo",
+   "passed": true,
+   "shown": "NOISE_OR_INVALID",
+   "exceptions": []
+  },
+  {
+   "case": "upload: empty photo",
+   "passed": true,
+   "shown": "NOISE_OR_INVALID",
+   "exceptions": []
+  },
+  {
+   "case": "upload: valid audio",
+   "passed": true,
+   "shown": "KNOWN_SPECIES",
+   "exceptions": []
+  },
+  {
+   "case": "upload: corrupt audio",
+   "passed": true,
+   "shown": "NOISE_OR_INVALID",
+   "exceptions": []
+  },
+  {
+   "case": "upload: silent audio",
+   "passed": true,
+   "shown": "NOISE_OR_INVALID",
+   "exceptions": []
+  },
+  {
+   "case": "upload: both, declared same",
+   "passed": true,
+   "shown": "KNOWN_SPECIES: Acridotheres tristis",
+   "exceptions": []
+  },
+  {
+   "case": "upload: both, not declared",
+   "passed": true,
+   "shown": "AMBIGUOUS",
+   "exceptions": []
+  },
+  {
+   "case": "upload: photo only",
+   "passed": true,
+   "shown": "KNOWN_SPECIES: Acridotheres tristis",
+   "exceptions": []
+  },
+  {
+   "case": "upload: photo + corrupt audio",
+   "passed": true,
+   "shown": "KNOWN_SPECIES: Acridotheres tristis",
+   "exceptions": []
+  }
+ ]
+}

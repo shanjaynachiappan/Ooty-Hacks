@@ -1,0 +1,208 @@
+fold,source,check,status,count,detail
+0,files,required split files present,PASS,0,all 3 present
+0,csv,duplicate paths,PASS,0,
+0,csv,paths differing from metadata,PASS,0,
+0,csv,label mismatch vs metadata,PASS,0,
+0,csv,class_id mismatch vs metadata,PASS,0,
+0,csv,group_id mismatch vs metadata,PASS,0,
+0,csv,unknown species in train,PASS,0,
+0,csv,unknown species in plain val/test,PASS,0,
+0,csv,known species in unknown/pool splits,PASS,0,
+0,csv,missing group_id,PASS,0,
+0,csv,group_id without location cell ('nocell'),INFO,49,group falls back to author only
+0,csv,group leakage: known-class train/val/test,PASS,0,{}
+0,csv,val_unknown media sharing a group with train,WARN,80,"80 of 227 files, 58 groups (same author + ~0.1 degree cell, different species)"
+0,csv,test_unknown media sharing a group with train,WARN,117,"117 of 274 files, 92 groups (same author + ~0.1 degree cell, different species)"
+0,csv,unlabelled_pool media sharing a group with train,WARN,98,"98 of 288 files, 69 groups (same author + ~0.1 degree cell, different species)"
+0,csv,iNaturalist observation split across splits,PASS,0,
+0,csv,noise source clip across splits,WARN,1,"{'freesound:131943': ('train', 'val')}"
+0,csv,known-class authors in more than one split,INFO,174,"different locations; grouping is by author+cell, not author"
+0,csv,media available: known/audio/test,FAIL,120,117 of 237 in ZIP
+0,csv,media available: known/audio/train,FAIL,479,481 of 960 in ZIP
+0,csv,media available: known/audio/val,FAIL,105,108 of 213 in ZIP
+0,csv,media available: known/image/test,FAIL,105,113 of 218 in ZIP
+0,csv,media available: known/image/train,FAIL,540,521 of 1061 in ZIP
+0,csv,media available: known/image/val,FAIL,107,114 of 221 in ZIP
+0,csv,media available: noise/audio/test,FAIL,82,201 of 283 in ZIP
+0,csv,media available: noise/audio/train,FAIL,334,513 of 847 in ZIP
+0,csv,media available: noise/audio/val,FAIL,69,219 of 288 in ZIP
+0,csv,media available: unknown_far/audio/test_unknown,FAIL,39,41 of 80 in ZIP
+0,csv,media available: unknown_far/audio/unlabelled_pool,FAIL,22,33 of 55 in ZIP
+0,csv,media available: unknown_far/audio/val_unknown,FAIL,30,25 of 55 in ZIP
+0,csv,media available: unknown_far/image/test_unknown,FAIL,43,32 of 75 in ZIP
+0,csv,media available: unknown_far/image/unlabelled_pool,FAIL,37,37 of 74 in ZIP
+0,csv,media available: unknown_far/image/val_unknown,FAIL,45,30 of 75 in ZIP
+0,csv,media available: unknown_near/audio/test_unknown,FAIL,22,22 of 44 in ZIP
+0,csv,media available: unknown_near/audio/unlabelled_pool,FAIL,42,42 of 84 in ZIP
+0,csv,media available: unknown_near/audio/val_unknown,FAIL,14,8 of 22 in ZIP
+0,csv,media available: unknown_near/image/test_unknown,FAIL,37,38 of 75 in ZIP
+0,csv,media available: unknown_near/image/unlabelled_pool,FAIL,36,39 of 75 in ZIP
+0,csv,media available: unknown_near/image/val_unknown,FAIL,37,38 of 75 in ZIP
+0,csv,known class/modality/split cells with <3 available files,WARN,6,"{'Argya_affinis/audio/test': 1, 'Argya_affinis/audio/val': 1, 'Copsychus_saularis/audio/test': 2, 'Copsychus_saularis/audio/val': 0, 'Pellorneum_ruficeps/audio/val': 2, 'Pomatorhinus_horsfieldii/image/val': 2}"
+0,csv+meta,CSV agrees with meta JSON,PASS,0,[]
+0,meta,known species list equals labels.csv,PASS,0,
+1,files,required split files present,FAIL,2,"missing: fold_1_pairs.csv, fold_1_meta.json"
+1,csv,duplicate paths,PASS,0,
+1,csv,paths differing from metadata,PASS,0,
+1,csv,label mismatch vs metadata,PASS,0,
+1,csv,class_id mismatch vs metadata,PASS,0,
+1,csv,group_id mismatch vs metadata,PASS,0,
+1,csv,unknown species in train,PASS,0,
+1,csv,unknown species in plain val/test,PASS,0,
+1,csv,known species in unknown/pool splits,PASS,0,
+1,csv,missing group_id,PASS,0,
+1,csv,group_id without location cell ('nocell'),INFO,49,group falls back to author only
+1,csv,group leakage: known-class train/val/test,PASS,0,{}
+1,csv,val_unknown media sharing a group with train,WARN,100,"100 of 288 files, 72 groups (same author + ~0.1 degree cell, different species)"
+1,csv,test_unknown media sharing a group with train,WARN,88,"88 of 227 files, 62 groups (same author + ~0.1 degree cell, different species)"
+1,csv,unlabelled_pool media sharing a group with train,WARN,112,"112 of 274 files, 88 groups (same author + ~0.1 degree cell, different species)"
+1,csv,iNaturalist observation split across splits,PASS,0,
+1,csv,noise source clip across splits,WARN,1,"{'freesound:131943': ('test', 'val')}"
+1,csv,known-class authors in more than one split,INFO,164,"different locations; grouping is by author+cell, not author"
+1,csv,media available: known/audio/test,FAIL,118,112 of 230 in ZIP
+1,csv,media available: known/audio/train,FAIL,477,487 of 964 in ZIP
+1,csv,media available: known/audio/val,FAIL,109,107 of 216 in ZIP
+1,csv,media available: known/image/test,FAIL,103,126 of 229 in ZIP
+1,csv,media available: known/image/train,FAIL,540,510 of 1050 in ZIP
+1,csv,media available: known/image/val,FAIL,109,112 of 221 in ZIP
+1,csv,media available: noise/audio/test,FAIL,69,219 of 288 in ZIP
+1,csv,media available: noise/audio/train,FAIL,349,505 of 854 in ZIP
+1,csv,media available: noise/audio/val,FAIL,67,209 of 276 in ZIP
+1,csv,media available: unknown_far/audio/test_unknown,FAIL,30,25 of 55 in ZIP
+1,csv,media available: unknown_far/audio/unlabelled_pool,FAIL,39,41 of 80 in ZIP
+1,csv,media available: unknown_far/audio/val_unknown,FAIL,22,33 of 55 in ZIP
+1,csv,media available: unknown_far/image/test_unknown,FAIL,45,30 of 75 in ZIP
+1,csv,media available: unknown_far/image/unlabelled_pool,FAIL,43,32 of 75 in ZIP
+1,csv,media available: unknown_far/image/val_unknown,FAIL,37,37 of 74 in ZIP
+1,csv,media available: unknown_near/audio/test_unknown,FAIL,14,8 of 22 in ZIP
+1,csv,media available: unknown_near/audio/unlabelled_pool,FAIL,22,22 of 44 in ZIP
+1,csv,media available: unknown_near/audio/val_unknown,FAIL,42,42 of 84 in ZIP
+1,csv,media available: unknown_near/image/test_unknown,FAIL,37,38 of 75 in ZIP
+1,csv,media available: unknown_near/image/unlabelled_pool,FAIL,37,38 of 75 in ZIP
+1,csv,media available: unknown_near/image/val_unknown,FAIL,36,39 of 75 in ZIP
+1,csv,known class/modality/split cells with <3 available files,WARN,6,"{'Argya_affinis/audio/test': 1, 'Argya_affinis/audio/val': 1, 'Copsychus_saularis/audio/test': 2, 'Copsychus_saularis/audio/train': 2, 'Copsychus_saularis/audio/val': 1, 'Pomatorhinus_horsfieldii/audio/val': 2}"
+2,files,required split files present,FAIL,1,missing: fold_2.csv
+2,csv,"split assignment, leakage and group checks",NOT_CHECKABLE,,fold CSV absent; only pair-level checks possible
+2,meta,known species list equals labels.csv,PASS,0,
+3,files,required split files present,FAIL,2,"missing: fold_3.csv, fold_3_meta.json"
+3,csv,"split assignment, leakage and group checks",NOT_CHECKABLE,,fold CSV absent; only pair-level checks possible
+4,files,required split files present,FAIL,2,"missing: fold_4.csv, fold_4_pairs.csv"
+4,csv,"split assignment, leakage and group checks",NOT_CHECKABLE,,fold CSV and pairs CSV absent
+4,meta,known species list equals labels.csv,PASS,0,
+0,pairs,species_mismatch_vs_metadata,PASS,0,
+0,pairs,genuine_not_same_observation,PASS,0,
+0,pairs,genuine_species_differ,PASS,0,
+0,pairs,genuine_flagged_synthetic,PASS,0,
+0,pairs,synthetic_type_not_flagged,PASS,0,
+0,pairs,synthetic_but_same_observation,WARN,3,
+0,pairs,same_species_pair_species_differ,PASS,0,
+0,pairs,conflict_pair_same_species,PASS,0,
+0,pairs,unknown_species_in_train,PASS,0,
+0,pairs,exact_duplicate_row,PASS,0,
+0,pairs,media file used in more than one split,PASS,0,
+0,pairs,group leakage: known-class train/val/test (pair level),PASS,0,{}
+0,pairs+csv,pair split disagrees with fold CSV split,PASS,0,
+0,pairs+meta,unknown species agree with meta JSON,PASS,0,[]
+0,pairs,usable pairs: genuine/test,FAIL,7,6 of 13 have all media in ZIP
+0,pairs,usable pairs: genuine/test_unknown,FAIL,5,1 of 6 have all media in ZIP
+0,pairs,usable pairs: genuine/train,FAIL,35,9 of 44 have all media in ZIP
+0,pairs,usable pairs: genuine/val,FAIL,19,1 of 20 have all media in ZIP
+0,pairs,usable pairs: genuine/val_unknown,FAIL,4,1 of 5 have all media in ZIP
+0,pairs,usable pairs: noise_only/test,FAIL,41,109 of 150 have all media in ZIP
+0,pairs,usable pairs: noise_only/train,FAIL,62,88 of 150 have all media in ZIP
+0,pairs,usable pairs: noise_only/val,FAIL,40,110 of 150 have all media in ZIP
+0,pairs,usable pairs: audio_only/test,FAIL,104,108 of 212 have all media in ZIP
+0,pairs,usable pairs: audio_only/train,FAIL,145,145 of 290 have all media in ZIP
+0,pairs,usable pairs: audio_only/val,FAIL,100,106 of 206 have all media in ZIP
+0,pairs,usable pairs: image_only/test,FAIL,105,113 of 218 have all media in ZIP
+0,pairs,usable pairs: image_only/train,FAIL,157,143 of 300 have all media in ZIP
+0,pairs,usable pairs: image_only/val,FAIL,107,114 of 221 have all media in ZIP
+0,pairs,usable pairs: synthetic_conflict/test,FAIL,24,4 of 28 have all media in ZIP
+0,pairs,usable pairs: synthetic_conflict/test_unknown,FAIL,8,4 of 12 have all media in ZIP
+0,pairs,usable pairs: synthetic_conflict/train,FAIL,85,26 of 111 have all media in ZIP
+0,pairs,usable pairs: synthetic_conflict/val,FAIL,20,8 of 28 have all media in ZIP
+0,pairs,usable pairs: synthetic_conflict/val_unknown,FAIL,7,2 of 9 have all media in ZIP
+0,pairs,usable pairs: synthetic_range_shift/test,FAIL,76,20 of 96 have all media in ZIP
+0,pairs,usable pairs: synthetic_range_shift/val,FAIL,68,26 of 94 have all media in ZIP
+0,pairs,usable pairs: synthetic_same_species/test,FAIL,145,48 of 193 have all media in ZIP
+0,pairs,usable pairs: synthetic_same_species/test_unknown,FAIL,60,20 of 80 have all media in ZIP
+0,pairs,usable pairs: synthetic_same_species/train,FAIL,569,172 of 741 have all media in ZIP
+0,pairs,usable pairs: synthetic_same_species/val,FAIL,138,53 of 191 have all media in ZIP
+0,pairs,usable pairs: synthetic_same_species/val_unknown,FAIL,51,11 of 62 have all media in ZIP
+2,pairs,species_mismatch_vs_metadata,PASS,0,
+2,pairs,genuine_not_same_observation,PASS,0,
+2,pairs,genuine_species_differ,PASS,0,
+2,pairs,genuine_flagged_synthetic,PASS,0,
+2,pairs,synthetic_type_not_flagged,PASS,0,
+2,pairs,synthetic_but_same_observation,WARN,7,
+2,pairs,same_species_pair_species_differ,PASS,0,
+2,pairs,conflict_pair_same_species,PASS,0,
+2,pairs,unknown_species_in_train,PASS,0,
+2,pairs,exact_duplicate_row,WARN,2,
+2,pairs,media file used in more than one split,PASS,0,
+2,pairs,group leakage: known-class train/val/test (pair level),PASS,0,{}
+2,pairs+meta,unknown species agree with meta JSON,PASS,0,[]
+2,pairs,usable pairs: genuine/test,FAIL,7,4 of 11 have all media in ZIP
+2,pairs,usable pairs: genuine/test_unknown,FAIL,6,4 of 10 have all media in ZIP
+2,pairs,usable pairs: genuine/train,FAIL,33,10 of 43 have all media in ZIP
+2,pairs,usable pairs: genuine/val,FAIL,21,2 of 23 have all media in ZIP
+2,pairs,usable pairs: genuine/val_unknown,FAIL,5,1 of 6 have all media in ZIP
+2,pairs,usable pairs: noise_only/test,FAIL,36,114 of 150 have all media in ZIP
+2,pairs,usable pairs: noise_only/train,FAIL,51,99 of 150 have all media in ZIP
+2,pairs,usable pairs: noise_only/val,FAIL,62,88 of 150 have all media in ZIP
+2,pairs,usable pairs: audio_only/test,FAIL,97,107 of 204 have all media in ZIP
+2,pairs,usable pairs: audio_only/train,FAIL,134,157 of 291 have all media in ZIP
+2,pairs,usable pairs: audio_only/val,FAIL,105,105 of 210 have all media in ZIP
+2,pairs,usable pairs: image_only/test,FAIL,111,114 of 225 have all media in ZIP
+2,pairs,usable pairs: image_only/train,FAIL,146,154 of 300 have all media in ZIP
+2,pairs,usable pairs: image_only/val,FAIL,112,109 of 221 have all media in ZIP
+2,pairs,usable pairs: synthetic_conflict/test,FAIL,18,10 of 28 have all media in ZIP
+2,pairs,usable pairs: synthetic_conflict/test_unknown,FAIL,12,0 of 12 have all media in ZIP
+2,pairs,usable pairs: synthetic_conflict/train,FAIL,86,25 of 111 have all media in ZIP
+2,pairs,usable pairs: synthetic_conflict/val,FAIL,22,7 of 29 have all media in ZIP
+2,pairs,usable pairs: synthetic_conflict/val_unknown,FAIL,12,0 of 12 have all media in ZIP
+2,pairs,usable pairs: synthetic_range_shift/test,FAIL,69,25 of 94 have all media in ZIP
+2,pairs,usable pairs: synthetic_range_shift/val,FAIL,75,20 of 95 have all media in ZIP
+2,pairs,usable pairs: synthetic_same_species/test,FAIL,138,54 of 192 have all media in ZIP
+2,pairs,usable pairs: synthetic_same_species/test_unknown,FAIL,58,22 of 80 have all media in ZIP
+2,pairs,usable pairs: synthetic_same_species/train,FAIL,554,187 of 741 have all media in ZIP
+2,pairs,usable pairs: synthetic_same_species/val,FAIL,146,48 of 194 have all media in ZIP
+2,pairs,usable pairs: synthetic_same_species/val_unknown,FAIL,58,22 of 80 have all media in ZIP
+3,pairs,species_mismatch_vs_metadata,PASS,0,
+3,pairs,genuine_not_same_observation,PASS,0,
+3,pairs,genuine_species_differ,PASS,0,
+3,pairs,genuine_flagged_synthetic,PASS,0,
+3,pairs,synthetic_type_not_flagged,PASS,0,
+3,pairs,synthetic_but_same_observation,WARN,10,
+3,pairs,same_species_pair_species_differ,PASS,0,
+3,pairs,conflict_pair_same_species,PASS,0,
+3,pairs,unknown_species_in_train,PASS,0,
+3,pairs,exact_duplicate_row,PASS,0,
+3,pairs,media file used in more than one split,PASS,0,
+3,pairs,group leakage: known-class train/val/test (pair level),PASS,0,{}
+3,pairs,usable pairs: genuine/test,FAIL,15,8 of 23 have all media in ZIP
+3,pairs,usable pairs: genuine/test_unknown,FAIL,5,1 of 6 have all media in ZIP
+3,pairs,usable pairs: genuine/train,FAIL,28,7 of 35 have all media in ZIP
+3,pairs,usable pairs: genuine/val,FAIL,18,1 of 19 have all media in ZIP
+3,pairs,usable pairs: genuine/val_unknown,FAIL,4,1 of 5 have all media in ZIP
+3,pairs,usable pairs: noise_only/test,FAIL,67,83 of 150 have all media in ZIP
+3,pairs,usable pairs: noise_only/train,FAIL,30,120 of 150 have all media in ZIP
+3,pairs,usable pairs: noise_only/val,FAIL,78,72 of 150 have all media in ZIP
+3,pairs,usable pairs: audio_only/test,FAIL,111,104 of 215 have all media in ZIP
+3,pairs,usable pairs: audio_only/train,FAIL,143,148 of 291 have all media in ZIP
+3,pairs,usable pairs: audio_only/val,FAIL,103,107 of 210 have all media in ZIP
+3,pairs,usable pairs: image_only/test,FAIL,102,127 of 229 have all media in ZIP
+3,pairs,usable pairs: image_only/train,FAIL,150,150 of 300 have all media in ZIP
+3,pairs,usable pairs: image_only/val,FAIL,119,98 of 217 have all media in ZIP
+3,pairs,usable pairs: synthetic_conflict/test,FAIL,21,9 of 30 have all media in ZIP
+3,pairs,usable pairs: synthetic_conflict/test_unknown,FAIL,6,6 of 12 have all media in ZIP
+3,pairs,usable pairs: synthetic_conflict/train,FAIL,81,30 of 111 have all media in ZIP
+3,pairs,usable pairs: synthetic_conflict/val,FAIL,19,9 of 28 have all media in ZIP
+3,pairs,usable pairs: synthetic_conflict/val_unknown,FAIL,9,0 of 9 have all media in ZIP
+3,pairs,usable pairs: synthetic_range_shift/test,FAIL,71,26 of 97 have all media in ZIP
+3,pairs,usable pairs: synthetic_range_shift/val,FAIL,72,21 of 93 have all media in ZIP
+3,pairs,usable pairs: synthetic_same_species/test,FAIL,140,61 of 201 have all media in ZIP
+3,pairs,usable pairs: synthetic_same_species/test_unknown,FAIL,67,13 of 80 have all media in ZIP
+3,pairs,usable pairs: synthetic_same_species/train,FAIL,544,196 of 740 have all media in ZIP
+3,pairs,usable pairs: synthetic_same_species/val,FAIL,147,43 of 190 have all media in ZIP
+3,pairs,usable pairs: synthetic_same_species/val_unknown,FAIL,49,13 of 62 have all media in ZIP

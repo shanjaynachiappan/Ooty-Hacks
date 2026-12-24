@@ -1,0 +1,10 @@
+file,purpose,bytes,sha256,licence,source,in_repository,how_to_get
+Models/Backbones/bioclip_vitb16_visual_fp16.pt,photo features (needed),172436489,a83a5dc85dc05480bf6163d35d7abffdea330799229a858212088e2a732766ac,MIT,huggingface.co/imageomics/bioclip,no,scripts/setup_models.py
+Models/Backbones/perch_v2_no_dft.onnx,audio features (needed),413350933,4dcf71c18a147198545944bb5149697e89e3ad2e16637fa8f0edf6d13035a017,Apache-2.0,huggingface.co/justinchuby/Perch-onnx,no,scripts/setup_models.py
+Models/Final/image_head.joblib,photo species classifier (needed),2501886,1485ccd4118ab6a6e9d8c97e4c29a3cf2a1f19f33930a1f58853d9fba1333606,not confirmed: holds features of the training photos,this project,no,scripts/build_heads.py
+Models/Final/audio_head.joblib,audio species classifier (needed),6922248,6b10df74ee83a02eab0a447b2d5f6c7322c639de1af52d2d01642975b7b1da3e,not confirmed: holds features of the training recordings,this project,no,scripts/build_heads.py
+Models/Final/bird_noise_gate.joblib,bird or noise check (optional),12693,d83f026c0d91f9f74a8f7faa26a4c313345b6e9cd03cf84cf4db1b136f291559,not confirmed,this project,no,not published
+Models/Fold0_Image_Baseline/seed0_best.pt,older MobileNetV3 baseline (not needed),17113737,0587eb1655b9551a8e3c977d91b112e3ef485653f37158e7fb4098bb5433da34,not confirmed,this project,no,not published
+Models/Fold0_Image_Baseline/seed1_best.pt,older MobileNetV3 baseline (not needed),17113737,423253cc5bc6ebc7e01c7648138241a0cd82416a158637e8e39c75a4c803933c,not confirmed,this project,no,not published
+Models/Fold0_Image_Baseline/seed2_best.pt,older MobileNetV3 baseline (not needed),17113737,0bb8c45bb828d47fe76c87f8387c8b83f468b34a4f08aeb541026ac0f4894ab2,not confirmed,this project,no,not published
+Models/Fold0_Audio_Baseline/logistic_regression_seed0.joblib,older audio baseline (not needed),50833,3804ce8b490af2338b673dfd8fd9042a93f67d14bc7e70fc1fabd7cf279d6a80,not confirmed,this project,no,not published

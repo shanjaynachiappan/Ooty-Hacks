@@ -1,0 +1,49 @@
+{
+ "experiment": "fold0_known_species_audio_baseline",
+ "features": "audio_pipeline.features, first 60 s, mono 22.05 kHz, 264 values",
+ "module_sha256": "fd34cf11002bd4b256c65ffb977d44dfac257138087d242f5c470e222227eca5",
+ "manifest_sha256": "ec8d134b9a6f448ea5c18906c4e88b6c14681c954b14fc090e30ca915593dbfd",
+ "zip_sha256": "9f04bd75af0b66e753b90ccb8a76bc75bb8447eed24afa3bf24d363ff0f8824b",
+ "candidates": {
+  "logistic_regression": "C=0.05 balanced, standardised",
+  "svm_rbf": "C=5 gamma=scale balanced, standardised",
+  "extra_trees": "600 trees, min leaf 2, balanced_subsample"
+ },
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "selection": "highest mean validation macro-F1 over species present in validation; tie-break lower log loss",
+ "classes": [
+  "Acridotheres tristis",
+  "Aegithina tiphia",
+  "Argya affinis",
+  "Centropus sinensis",
+  "Copsychus saularis",
+  "Dicrurus macrocercus",
+  "Dicrurus paradiseus",
+  "Eudynamys scolopaceus",
+  "Gallus sonneratii",
+  "Leptocoma zeylonica",
+  "Myophonus horsfieldii",
+  "Orthotomus sutorius",
+  "Pavo cristatus",
+  "Pellorneum ruficeps",
+  "Pomatorhinus horsfieldii",
+  "Psilopogon haemacephalus",
+  "Psilopogon viridis",
+  "Psittacula krameri",
+  "Pycnonotus jocosus",
+  "Spilopelia chinensis"
+ ],
+ "versions": {
+  "python": "3.13.18",
+  "torch": "2.14.1+cpu",
+  "torchvision": "0.29.1+cpu",
+  "sklearn": "1.6.1",
+  "numpy": "2.4.6"
+ },
+ "exclusions": "none; caution-flagged files kept",
+ "test_policy": "scored once after models are hashed"
+}

@@ -1,0 +1,13 @@
+,Axis axis,Duttaphrynus melanostictus,Elephas maximus,Funambulus palmarum,Hoplobatrachus tigerinus,Muntiacus vaginalis,Panthera pardus,Panthera tigris,Pteropus medius,Ratufa indica,Rhacophorus malabaricus,Rusa unicolor
+Axis axis,2,0,0,0,0,1,0,0,0,0,0,0
+Duttaphrynus melanostictus,0,2,0,0,0,0,0,0,0,0,0,0
+Elephas maximus,0,0,1,0,0,0,0,0,0,0,0,0
+Funambulus palmarum,0,0,0,12,0,0,0,0,0,0,0,0
+Hoplobatrachus tigerinus,0,0,0,0,3,0,0,0,0,0,0,0
+Muntiacus vaginalis,0,0,0,0,0,13,0,0,0,0,0,0
+Panthera pardus,0,1,0,0,0,0,1,0,0,0,0,0
+Panthera tigris,0,0,0,0,0,0,2,0,0,0,0,0
+Pteropus medius,0,0,0,0,0,0,0,0,3,0,0,0
+Ratufa indica,0,0,0,0,0,0,0,0,0,3,0,0
+Rhacophorus malabaricus,0,0,0,0,0,0,0,0,0,0,0,0
+Rusa unicolor,1,0,0,1,1,1,0,0,1,0,0,5
