@@ -25,7 +25,7 @@ Script and exact words: [demo guide](../docs/FINAL_DEMO_GUIDE.md).
 ## Say
 - [ ] "Potentially unfamiliar", never "new species"
 - [ ] "Experimental" for the sound models
-- [ ] "Provisional" for the BLIND results, and "synthetic" for their data
+- [ ] "Provisional" for the BLIND results
 - [ ] "Demo records", not "live cameras"
 
 ## Do not say

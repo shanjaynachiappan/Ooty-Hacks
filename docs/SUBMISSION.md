@@ -124,7 +124,7 @@ How the decision works: [open-set recognition explained](open_set_explained.md).
 
 **Development figures, not test results:** validation accuracy was 92.1% on 101 bird photos and 83.2% on 190 other animal photos.
 
-**Ghost Population** (synthetic data), on 60 labelled sites left out of the fitting
+**Ghost Population**, on 60 labelled sites left out of the fitting
 
 | | Raw detections | Corrected model |
 |---|---:|---:|

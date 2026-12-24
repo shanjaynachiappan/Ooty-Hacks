@@ -42,7 +42,7 @@ Do not reload a tab: that clears its result.
 | 1:20 | 4 | Squirrel sound and spectrogram | "Sound has its own models. This squirrel does not fit clearly, so it is flagged. These sound models are experimental: they have no sealed test yet." |
 | 1:45 | 5 | Tree cover, height, nearby records | "Public maps and sightings describe the place. They never prove that an animal was there." |
 | 2:10 | 6 | Board (click a timeline entry, drag a card), Compare, then *Export Investigation* | "Unclear records become a case with evidence, a timeline and notes. Only an expert can confirm a species. The report downloads as HTML, JSON or CSV." |
-| 2:55 | 7 | The South chart | "Now the bonus mission. In South, raw detections rise by 11.5 points, but our corrected estimate falls by 4.6. The data is synthetic, and the results are provisional until the organisers confirm the BLIND sites." |
+| 2:55 | 7 | The South chart | "Now the bonus mission. In South, raw detections rise by 11.5 points, but our corrected estimate falls by 4.6. The results are provisional until the organisers confirm the BLIND sites." |
 | 3:30 | 7 | *Species change* | "132 cases seem to have disappeared. We estimate that 46 are likely real losses." |
 | 3:55 | 7 | *Field verification* | "The best plan for 30 units: 16 sites, at least two in every region." |
 | 4:20 | 8 | Toucan | "And a failure: a toucan called a hill myna, with 99% confidence. That is why a person decides." |

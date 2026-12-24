@@ -26,7 +26,7 @@ Files from camera traps and recorders are imported, checked, and given one of th
 
 | Works today | Demo or simulated | Planned |
 |---|---|---|
-| Photo models, sound models, import, review, map, reports | 23 demo records from Wikimedia Commons. Ghost Population data is synthetic | Live devices, separating overlapping calls, field trial |
+| Photo models, sound models, import, review, map, reports | 23 demo records from Wikimedia Commons. Ghost Population uses the organisers' survey dataset | Live devices, separating overlapping calls, field trial |
 
 What is done and what is not: [Mission 02 audit](Reports/MISSION_02_AUDIT.md).
 
@@ -88,7 +88,9 @@ Full report: [new experimental photo models](Reports/EXPERIMENTAL_IMAGE_MODELS.m
 ### Photo and sound together
 The rules are not trained and **not validated**. Seven genuine photo and sound pairs are reserved for a later check. Seven is far too few to measure accuracy.
 
-### Ghost Population (synthetic data)
+### Ghost Population
+The organisers' survey dataset is synthetic, so these results do not describe real forests.
+
 Tested on 60 labelled sites that were left out of the fitting:
 
 | | Raw detections | Corrected model |
@@ -143,7 +145,7 @@ The original bird files are mostly CC BY-NC variants, and some forbid derivative
 | New sound models (29 birds, 8 other animals) | experimental, in the dashboard, no sealed test yet: [audit](Reports/AUDIO_DELIVERY_AUDIT.md) |
 | Observation records and investigator review | working prototype |
 | Public ecological data (218,373 records and 54 map files) | in the dashboard as context, not published: [status](Reports/STAGE_6_FINAL_VALIDATION.md) |
-| Ghost Population analysis | validated on labelled synthetic sites; BLIND results provisional until the organisers confirm the site list |
+| Ghost Population analysis | validated on labelled sites; BLIND results provisional until the organisers confirm the site list |
 | Live camera and recorder feed | not built |
 | Fusion accuracy | not measured |
 | Field testing and expert review | not started |

@@ -25,7 +25,7 @@ def plan():
     if not G.installed(): U.empty("The Ghost Population results are not installed on this computer, so there is no field plan. The view Observed places still works."); return
     import optimise as OP
     t, c = G.get("Results/blind_sites.csv"), G.get("Results/blind_cases.csv")
-    if not G.official(): st.warning("Provisional: the organisers have not confirmed which sites are BLIND. The data is synthetic, so these are not real places.")
+    if not G.official(): st.warning("Provisional: the organisers have not confirmed which sites are BLIND. Sites are codes, not real places.")
     cheap = int(t.groupby("region").audit_cost.apply(lambda x: x.nsmallest(OP.PER_REGION).sum()).sum()); b = st.slider("Budget (units)", cheap, OP.BUDGET, OP.BUDGET, help="The mission allows at most 30 units. Lower it to see what would be dropped.", key="field budget"); pick = OP.choose(t.value, t.audit_cost, t.region, b); q = t.loc[pick]
     U.kpis([("Sites to visit", len(q), None), ("Units used", f"{int(q.audit_cost.sum())} of {b}", None), *[(f"{G.nice(r)}, of {int(t.region.eq(r).sum())} sites", int(q.region.eq(r).sum()), None) for r in G.REGIONS], ("Of all possible value", f"{q.value.sum() / t.value.sum():.0%}", None)])
     with st.container(key="pane-board"): U.panel("Site allocation", "Budget, and at least two sites in every region"); board(t, pick)

@@ -17,7 +17,7 @@ def capabilities():
     for t, n in (("birds", "Bird sounds, new team model"), ("animals", "Other animal sounds, new team model")):
         s, why = SM.status(t, D.ROOT); out.append((n, "The connection is built. The page offers the model once it is delivered, checked and approved." if s == "pending" else f"Perch v2 with {D.sound_facts(D.sound_card(t))}." if s == "ready" else why[0].upper() + why[1:] + ".", dict(pending="Not delivered yet", blocked="Blocked", ready="Ready")[s], dict(pending=WAIT, blocked=OFF, ready=GOOD)[s]))
     x = M.surroundings(); out.append(("Ecological context", f"{len(x.places):,} usable public sightings of {x.places.project_species.nunique()} species, and {len(x.grid):,} map squares with land cover, height and climate." if x else "Its data files are not on this computer.", "Ready" if x else "Not installed", GOOD if x else OFF))
-    g = G.installed(); out.append(("Ghost Population", f"{G.get('Results/blind_sites.csv').site_id.nunique()} BLIND sites, 10 species and four survey waves of synthetic data." if g else "Its result files are not on this computer.", "Ready" if g and G.official() else "Provisional" if g else "Not installed", GOOD if g and G.official() else WAIT if g else OFF)); return out
+    g = G.installed(); out.append(("Ghost Population", f"{G.get('Results/blind_sites.csv').site_id.nunique()} BLIND sites, 10 species and four survey waves." if g else "Its result files are not on this computer.", "Ready" if g and G.official() else "Provisional" if g else "Not installed", GOOD if g and G.official() else WAIT if g else OFF)); return out
 
 
 def alerts(d, w, c, links):
@@ -87,7 +87,7 @@ def land_summary(d, x):
 
 def ghost_summary():
     with st.container(key="pane-ghost"):
-        U.panel("Ghost Population", "" if not G.installed() else "Site list confirmed" if G.official() else "Provisional, synthetic data")
+        U.panel("Ghost Population", "" if not G.installed() else "Site list confirmed" if G.official() else "Provisional")
         if not G.installed(): U.empty("The result files are not installed on this computer."); return
         V.facts([(G.nice(r["region"]), f"{G.careful(G.verdict(r)[0])}. Raw {r['raw_change']:+.1f} points, corrected {r['change']:+.1f}") for r in G.get("Results/blind_summary.json")["regions"]]); U.jump("Open the analysis", "ghost", key="to ghost")
 

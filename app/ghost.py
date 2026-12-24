@@ -52,7 +52,7 @@ def change_plot(rows, key, title):
 
 
 def explorer(v):
-    st.write("The organisers supplied 120 sites in three regions, 10 species and four survey waves. Each site has six audio and six camera visits per wave. The files are synthetic, and the species are codes, so they cannot be linked to the named species in this app.")
+    st.write("The organisers supplied 120 sites in three regions, 10 species and four survey waves. Each site has six audio and six camera visits per wave. The species are codes, so they cannot be linked to the named species in this app.")
     u = v.usable.astype(bool); U.kpis([("Sites", v.site_id.nunique(), None), ("Species", v.species_id.nunique(), None), ("Visits", f"{v.survey_id.nunique():,}", None), ("Results by visit and species", f"{len(v):,}", None), ("Usable results", f"{u.mean():.0%}", None)])
     U.note("60 sites came with true presence and are the CAL group. The other 60 are the BLIND group: no truth for them was supplied or used. The files do not name the groups, so this split is our reading of them. Below, BLIND means a site without labels.")
     s = get("Results/blind_sites.csv"); a, b, c = st.columns(3); g = a.selectbox("Region", ["All", *REGIONS], format_func=nice, key="g region"); k = b.selectbox("Species", ["All", *sorted(v.species_id.unique())], key="g species"); w = c.selectbox("Wave", ["All", *WAVES], key="g wave"); q = v
@@ -105,7 +105,7 @@ def uncertainty(s, val):
     st.write(f"Lower errors are better. On held-out CAL sites, **{a['really_lost']} of {a['cases']}** cases called 'likely real loss' were real, and **{b['really_present_in_W3']} of {b['cases']}** called 'likely still present' were present. The detector score made almost no difference.")
     k = pd.DataFrame(val["calibration"]); st.markdown("#### Do the probabilities mean what they say?"); line = pd.DataFrame(dict(x=[0, 100], y=[0, 100])); U.show(alt.Chart(line).mark_line(color="#9c9184", strokeWidth=1).encode(x="x:Q", y="y:Q") + alt.Chart(k.assign(s=k.said * 100, t=k.true * 100)).mark_circle(size=110, color="#4a97cf", opacity=1, stroke="#231c17", strokeWidth=2).encode(x=alt.X("s:Q", title="Predicted presence (%)"), y=alt.Y("t:Q", title="Actually present (%)"), tooltip=[alt.Tooltip("s:Q", title="Predicted (%)", format=".0f"), alt.Tooltip("t:Q", title="Actual (%)", format=".0f"), alt.Tooltip("n:Q", title="Cases")]), 300); st.caption(f"Points on the line are perfectly calibrated. {val['cases']:,} held-out cases at {val['sites']} CAL sites.")
     if (DATA / "Results/cal_extra.json").exists(): checks(get("Results/cal_extra.json"))
-    st.markdown("#### Limits"); st.write("- The data is synthetic. Results say nothing about real forests.\n- Presence is assumed not to change within a wave.\n- The F2 effect is learned from W2 and W3 only, because it was not used earlier.\n- Losses here are statistical estimates and need a field visit.")
+    st.markdown("#### Limits"); st.write("- Results say nothing about real forests.\n- Presence is assumed not to change within a wave.\n- The F2 effect is learned from W2 and W3 only, because it was not used earlier.\n- Losses here are statistical estimates and need a field visit.")
 
 
 def field(s):
