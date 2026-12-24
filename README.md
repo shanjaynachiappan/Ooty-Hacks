@@ -9,6 +9,8 @@ Suggests which species is in a wildlife photo or sound recording, says so when i
 [![scikit-learn](https://img.shields.io/badge/classifiers-scikit--learn%201.6.1-yellow)](#technology)
 [![SQLite](https://img.shields.io/badge/storage-SQLite-lightgrey)](#technology)
 
+**Submission:** [Project abstract](submission/CANOPY-X_Project_Abstract.pdf) / [Presentation](submission/CANOPY-X_Presentation.pdf)
+
 Built for Ooty Hacks 2026. **Experimental prototype.**
 
 ![Intelligence Command Centre: totals, a map of observations and points that need attention](docs/screenshots/command_centre.png)
@@ -267,6 +269,7 @@ All tests and what they need: [installation](docs/installation.md#5-tests).
 | [`src/`](src) | Quality checks, encoders, classifiers, open-set decision, fusion, ecology, Ghost Population |
 | [`scripts/`](scripts) | Model setup, readiness check, checksums and charts |
 | [`tests/`](tests) | Tests |
+| [`submission/`](submission) | Project abstract and presentation (PDF) |
 | [`docs/`](docs/README.md) | Installation, architecture, methods, results |
 | [`Reports/`](Reports/README.md) | Evidence and audits, by topic |
 | [`Models/`](Models/README.md) | Model registry and settings, no trained weights |
