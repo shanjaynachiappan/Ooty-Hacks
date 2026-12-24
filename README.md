@@ -249,7 +249,7 @@ streamlit run app/streamlit_app.py
 
 Then open http://localhost:8501.
 
-**On Windows**, for team members who have the model files: `.\setup_windows.ps1` once, then `.\run_dashboard.ps1`.
+**On Windows**, with the model files in place: `.\setup_windows.ps1` once, then `.\run_dashboard.ps1`.
 
 **Tests** that need no private files. They use made-up inputs, so they check the software, not accuracy:
 ```bash
@@ -267,7 +267,7 @@ All tests and what they need: [installation](docs/installation.md#5-tests).
 | [`src/`](src) | Quality checks, encoders, classifiers, open-set decision, fusion, ecology, Ghost Population |
 | [`scripts/`](scripts) | Model setup, readiness check, checksums and charts |
 | [`tests/`](tests) | Tests |
-| [`docs/`](docs/README.md) | Installation, architecture, methods, results, demo guides |
+| [`docs/`](docs/README.md) | Installation, architecture, methods, results |
 | [`Reports/`](Reports/README.md) | Evidence and audits, by topic |
 | [`Models/`](Models/README.md) | Model registry and settings, no trained weights |
 | [`Notebooks/`](Notebooks) | Data preparation and Colab launch |
@@ -279,7 +279,7 @@ All tests and what they need: [installation](docs/installation.md#5-tests).
 |---|---|
 | How it works | [Architecture](docs/architecture.md), [methodology](docs/methodology.md), [open-set decision](docs/open_set_explained.md) |
 | Evidence | [Results](docs/results.md), [limitations](docs/limitations.md), [Ghost Population](Reports/Ghost_Population/GHOST_POPULATION_RESULTS.md), [sound model audit](Reports/Integration_and_Demo/AUDIO_DELIVERY_AUDIT.md) |
-| Presenting it | [Final demo guide](docs/FINAL_DEMO_GUIDE.md), [submission summary](docs/SUBMISSION.md) |
+| Submission | [Submission summary](docs/SUBMISSION.md) |
 | Everything else | [All documents](docs/README.md), [all reports](Reports/README.md) |
 
 ## Project and credits
@@ -287,4 +287,4 @@ Built for Ooty Hacks 2026 in two tracks: **images** (photo data and models, dash
 
 Thanks to the photographers and recordists of iNaturalist and Xeno-canto, and to the authors of [BioCLIP](https://huggingface.co/imageomics/bioclip) (MIT) and Perch v2 (Apache-2.0, [ONNX version](https://huggingface.co/justinchuby/Perch-onnx)). Public ecological data: [GBIF](https://www.gbif.org), [eBird through GBIF](https://doi.org/10.15468/aomfnb), WorldClim 2.1, NASA POWER, Copernicus DEM GLO-90, ESA WorldCover 2021 and Hansen Global Forest Change ([licences](Reports/Ecology/ECOLOGICAL_DATA_ACQUISITION_REPORT.md)).
 
-No licence has been chosen for this code yet, so default copyright applies. Models and media keep their own licences.
+Default copyright applies to this code. Models and media keep their own licences.
