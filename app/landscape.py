@@ -5,7 +5,7 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 import dash_core as D, mission as M, terrain as T, ui as U
-MISSING = "The public ecological data is not installed on this computer. The steps are in Reports/ECOLOGICAL_DATA_ACQUISITION_REPORT.md. The view Recorded observations still works."
+MISSING = "The public ecological data is not installed on this computer. The steps are in Reports/Ecology/ECOLOGICAL_DATA_ACQUISITION_REPORT.md. The view Recorded observations still works."
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 rgb = lambda h: [int(h[i:i + 2], 16) for i in (1, 3, 5)] + [235]
 def dots(d):

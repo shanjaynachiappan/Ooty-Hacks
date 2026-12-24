@@ -348,7 +348,7 @@ def ecology():
         else: st.dataframe(v[["observation_id", "best_match", "elevation"]].rename(columns=dict(observation_id="ID", best_match="Closest species", elevation="Elevation (m)")), hide_index=True)
     if len(m):
         st.subheader("Surroundings, from public maps and records"); x = surroundings()
-        if x is None: U.empty("The public ecological data is not installed on this computer. The steps are in Reports/ECOLOGICAL_DATA_ACQUISITION_REPORT.md.")
+        if x is None: U.empty("The public ecological data is not installed on this computer. The steps are in Reports/Ecology/ECOLOGICAL_DATA_ACQUISITION_REPORT.md.")
         else:
             v = []
             for q in m.itertuples():

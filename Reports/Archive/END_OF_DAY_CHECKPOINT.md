@@ -3,8 +3,8 @@
 23 December 2026. **The photo models and dashboard work. The project is not complete:** the new sound models are not delivered, and combined results are not validated. To continue: [resume checklist](RESUME_TOMORROW.md).
 
 ## Done
-- Two experimental photo models, for 30 birds and 55 other animals, trained and scored once on sealed photos: [results](EXPERIMENTAL_IMAGE_MODELS.md).
-- Ten-page dashboard, installed on Drive and tested in a real browser on Colab with the real models: [tests](TEST_REPORT.md).
+- Two experimental photo models, for 30 birds and 55 other animals, trained and scored once on sealed photos: [results](../EXPERIMENTAL_IMAGE_MODELS.md).
+- Ten-page dashboard, installed on Drive and tested in a real browser on Colab with the real models: [tests](../TEST_REPORT.md).
 - Fusion fixes: noise gives no species evidence, and models with different species lists are handled safely.
 - Leave-out list for the sound track, enforced by the split and training code, and a validator for the delivery.
 
@@ -40,7 +40,7 @@ The Colab notebook used for running things is a scratch file. The checklist does
 `Reports/New_Data/sealed_test_checksums_after.json` on Drive lists all 32 model and sealed-test files. `python scripts/verify_checksums.py` checks everything and changes nothing.
 
 ## Latest tests
-All passed: 367 checks on made-up data on a Windows PC, 108 with the real models on Colab, and 43 in a real browser. Details: [test report](TEST_REPORT.md).
+All passed: 367 checks on made-up data on a Windows PC, 108 with the real models on Colab, and 43 in a real browser. Details: [test report](../TEST_REPORT.md).
 
 ## Still to do
 1. Open the dashboard through Colab's own link and upload a file there. Not tested yet.
@@ -53,10 +53,10 @@ All passed: 367 checks on made-up data on a Windows PC, 108 with the real models
 - 14 of 55 animal species had no sealed test photos.
 - Seven reserved photo and sound pairs are too few to measure combined accuracy.
 - The earlier sound model did not recognise one fresh common myna recording. It called it potentially unfamiliar.
-- Full list: [limitations](../docs/limitations.md).
+- Full list: [limitations](../../docs/limitations.md).
 
 ## Sound track
-Steps, files and rules: [handover](../docs/audio_image_handover.md). All 16 recordings in `audio_leave_out_private.csv` stay out of training, validation and tuning. Seven of them are the reserved pairs. Do not edit that list.
+Steps, files and rules: [handover](../../docs/audio_image_handover.md). All 16 recordings in `audio_leave_out_private.csv` stay out of training, validation and tuning. Seven of them are the reserved pairs. Do not edit that list.
 
 ## Known problems and what to do
 | Problem | What to do |

@@ -17,7 +17,7 @@
 | Reports and analytics | IMPLEMENTED | Record counts are kept apart from measured accuracy |
 | Investigation priority | IMPLEMENTED | Fixed rules with stated reasons. Not validated |
 | Observation store | IMPLEMENTED | SQLite in `Observations/`, private. Media stay as files |
-| Ghost Population: data explorer | IMPLEMENTED | [Results](GHOST_POPULATION_RESULTS.md) |
+| Ghost Population: data explorer | IMPLEMENTED | [Results](../Ghost_Population/GHOST_POPULATION_RESULTS.md) |
 | Ghost Population: sampling bias | IMPLEMENTED | Detector time and firmware |
 | Ghost Population: species presence | IMPLEMENTED | psi and p with 90% intervals |
 | Ghost Population: ecological change | IMPLEMENTED | Real losses against detection effects |

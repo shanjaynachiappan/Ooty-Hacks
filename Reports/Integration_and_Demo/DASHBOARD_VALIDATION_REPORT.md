@@ -17,7 +17,7 @@ Every workspace was opened in Edge.
 | Field Operations | Field plan, Observed places | saved Ghost Population results, saved observations |
 | Research Archive | All observations, Investigations, Analytics, Files and reports, Models, Method | saved observations, registry and reports |
 
-How cases work: [architecture](../docs/architecture.md).
+How cases work: [architecture](../../docs/architecture.md).
 
 ## Models in use
 | Model | Species | State |

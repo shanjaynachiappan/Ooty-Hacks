@@ -15,7 +15,7 @@
 
 - **Priority** (`src/research/priority.py`): ranks by novelty, disagreement in a confirmed pair, ecology and uncertainty, scaled by quality. Only the top N go to review; the rest stay listed. `save_queue` writes a CSV with empty columns for the expert and never overwrites one. Uncertainty alone never qualifies.
 - **Knowledge graph** (`src/research/knowledge_graph.py`): 46 species, 277 links, each with its source.
-- **Detectors:** kNN, energy and top confidence are in use. Mahalanobis was only compared, for the `v2` bird classifiers. UMAP and HDBSCAN group files; they detect nothing. Details: [methodology](../docs/methodology.md).
+- **Detectors:** kNN, energy and top confidence are in use. Mahalanobis was only compared, for the `v2` bird classifiers. UMAP and HDBSCAN group files; they detect nothing. Details: [methodology](../../docs/methodology.md).
 - **Group stability, birds:** 0.64 for photos and 0.69 for recordings between repeat runs, so only moderate.
 - **Group stability** (animal training files): photo groups agree 0.94 between random seeds and 0.96 when 20% of files are removed (adjusted Rand index, 1 = identical). Sound groups are unstable: 0.55 and 0.47, so they should not be interpreted.
 - **Not tested automatically:** the UMAP and HDBSCAN scripts. The bird one was not found, so its groups cannot be reproduced.

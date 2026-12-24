@@ -29,14 +29,14 @@ For 24 December 2026. Details: [checkpoint](END_OF_DAY_CHECKPOINT.md).
    time.sleep(15); output.serve_kernel_port_as_window(8599)
    ```
 5. **Upload through that link.** This is the one step that has not been tested. Use your own fresh photos: a common bird, another animal, one animal the models do not know, and one very blurred photo. Never use files from the project lists.
-6. **Rehearse** the [five-minute demo](../docs/demo_guide.md) and take screenshots as a backup.
+6. **Rehearse** the [five-minute demo](../../docs/demo_guide.md) and take screenshots as a backup.
 7. **When sound models arrive**, run `python src/new_data/validate_audio_handover.py birds`, then `animals`. Join nothing unless the exit code is 0.
 8. **Join them.** The app does not find new sound models by itself. Connect a checked bird model to `fuse_with_sound` in `src/pipeline/experimental_photos.py`, then run the fusion, species list, robustness and dashboard tests. Combine files only for a confirmed single observation.
 
 No photo model work is left. **Do not retrain, and do not run `evaluate` for photos again.**
 
 ## Sound track
-Follow the checklist in the [handover](../docs/audio_image_handover.md). The image track should receive, for each model:
+Follow the checklist in the [handover](../../docs/audio_image_handover.md). The image track should receive, for each model:
 - [ ] `head.joblib`, `class_mapping.json`, `training_record.json`
 - [ ] private training index, validation predictions, split list with checksum, features with file IDs
 - [ ] the validator report with no failures

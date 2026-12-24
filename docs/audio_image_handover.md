@@ -1,6 +1,6 @@
 # Joining the image and sound tracks
 
-**Status, 24 December 2026:** both sound models were delivered, passed the checks and are connected. See the [audit](../Reports/AUDIO_DELIVERY_AUDIT.md). The rules below still apply to a new version.
+**Status, 24 December 2026:** both sound models were delivered, passed the checks and are connected. See the [audit](../Reports/Integration_and_Demo/AUDIO_DELIVERY_AUDIT.md). The rules below still apply to a new version.
 
 The image and sound models are trained separately. This lists what the sound track must supply before they can be joined by the fusion code (`src/fusion/reliability.py`). Fusion covers birds only. For other animals, photo and sound results are compared, not combined. The new photo models are experimental. The app loads them through `src/pipeline/experimental_photos.py`, whose `fuse_with_sound` accepts a sound model with another species list.
 

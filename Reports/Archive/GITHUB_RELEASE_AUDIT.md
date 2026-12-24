@@ -33,7 +33,7 @@ New for this release: README, `docs/` (except `data_collection_rules.md`, a rena
 
 Changed in the public copy only:
 - `Reports/Final_Evaluation/frozen_pipeline.json`: the list of 151 reserved files is removed.
-- `Reports/DATASET_EXPANSION_AUDIT.md`: the names of 13 possibly mislabelled files are removed.
+- `Reports/Archive/DATASET_EXPANSION_AUDIT.md`: the names of 13 possibly mislabelled files are removed.
 
 All other project files are exact copies.
 

@@ -68,7 +68,7 @@ flowchart LR
 Spectrograms are for viewing only.
 
 ## Other animals: photo and sound
-The two answers are compared by fixed rules (`src/fusion/linked.py`) and never averaged. Details: [integration report](../Reports/MULTIMODAL_INTEGRATION_REPORT.md).
+The two answers are compared by fixed rules (`src/fusion/linked.py`) and never averaged. Details: [integration report](../Reports/Integration_and_Demo/MULTIMODAL_INTEGRATION_REPORT.md).
 
 ## Fusion (birds only)
 Fixed rules, **not trained and not validated**.

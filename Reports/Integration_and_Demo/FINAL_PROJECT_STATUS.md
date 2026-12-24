@@ -9,12 +9,12 @@
 | Other animal photo model, 55 species | done, frozen | 81.7% on 405 sealed photos; 14 species had no test photos |
 | Unfamiliar animals | working, weak | 29% of 156 sealed photos got a wrong known name |
 | Unfamiliar birds | **not measured** | one toucan was named with 99% confidence |
-| Earlier bird sound model, 20 species | working | [bird results](FINAL_ML_STATUS.md) |
+| Earlier bird sound model, 20 species | working | [bird results](../FINAL_ML_STATUS.md) |
 | Photo and sound together | fixed rules; other animals are compared, not fused | accuracy not measured; seven pairs are too few |
 | Saved observations and review | working | no expert has used it yet |
-| Surroundings from public data | working, context only | [data](ECOLOGICAL_DATA_ACQUISITION_REPORT.md), [matching](ECOLOGICAL_MATCHING_REPORT.md). It changed no accuracy figure |
-| Ghost Population: method and field plan | working | tested on 60 labelled sites: [results](GHOST_POPULATION_RESULTS.md) |
-| Ghost Population: BLIND results | **provisional** | [question to the organisers](ORGANISER_CLARIFICATION_REQUIRED.md) |
+| Surroundings from public data | working, context only | [data](../Ecology/ECOLOGICAL_DATA_ACQUISITION_REPORT.md), [matching](../Ecology/ECOLOGICAL_MATCHING_REPORT.md). It changed no accuracy figure |
+| Ghost Population: method and field plan | working | tested on 60 labelled sites: [results](../Ghost_Population/GHOST_POPULATION_RESULTS.md) |
+| Ghost Population: BLIND results | **provisional** | [question to the organisers](../Ghost_Population/ORGANISER_CLARIFICATION_REQUIRED.md) |
 | New sound models, 29 birds and 8 other animals | connected, experimental, no sealed test | [audit](AUDIO_DELIVERY_AUDIT.md), [validation](FINAL_VALIDATION_REPORT.md) |
 | Public data matched to other animals | not done | their file lists are not on this computer |
 | Live devices, field trial | not started | |

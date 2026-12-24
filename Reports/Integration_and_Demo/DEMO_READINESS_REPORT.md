@@ -60,4 +60,4 @@ To finish the test, get the photo and sound of one observation from the teammate
 - Results of the earlier 20-animal photo model cannot be saved.
 - Some MP3 files may not open, because FFmpeg is not installed.
 
-Next: [checklist](FINAL_DEMO_CHECKLIST.md), [guide](../docs/FINAL_DEMO_GUIDE.md), [model limits](MODEL_LIMITATIONS_AND_VALIDATION.md).
+Next: [checklist](FINAL_DEMO_CHECKLIST.md), [guide](../../docs/FINAL_DEMO_GUIDE.md), [model limits](../MODEL_LIMITATIONS_AND_VALIDATION.md).

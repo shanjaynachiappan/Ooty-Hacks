@@ -1,9 +1,9 @@
 # Final demo checklist
 
-Script and exact words: [demo guide](../docs/FINAL_DEMO_GUIDE.md).
+Script and exact words: [demo guide](../../docs/FINAL_DEMO_GUIDE.md).
 
 ## Before the event
-- [ ] Send the [questions about the BLIND sites](ORGANISER_CLARIFICATION_REQUIRED.md) to the organisers. **The most urgent item**
+- [ ] Send the [questions about the BLIND sites](../Ghost_Population/ORGANISER_CLARIFICATION_REQUIRED.md) to the organisers. **The most urgent item**
 - [ ] Create the demo case once (steps in the guide)
 - [ ] Rehearse aloud with a timer, on the demo computer
 - [ ] Try the app once with the Wi-Fi switched off

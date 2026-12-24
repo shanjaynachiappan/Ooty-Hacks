@@ -1,4 +1,4 @@
-"""Extra checks on held-out CAL sites, by the addendum in Reports/GHOST_POPULATION_PROTOCOL.md, and a comparison of ways to choose field sites.
+"""Extra checks on held-out CAL sites, by the addendum in Reports/Ghost_Population/GHOST_POPULATION_PROTOCOL.md, and a comparison of ways to choose field sites.
 Reads CAL labels. Fits only the fold models that measure error; never changes the saved model and never predicts for unlabelled sites.
 Run from the project folder: python src/ghost_population/evaluate.py   (about a minute)"""
 import json, sys

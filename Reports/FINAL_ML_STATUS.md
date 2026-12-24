@@ -71,5 +71,5 @@ From the project folder, with FFmpeg installed:
 ## Files
 - Models: `Models/Final/`, `Models/Backbones/`
 - Embeddings: `Models/Embeddings/BioCLIP/`, `Models/Embeddings/Perch/`
-- Results: `Reports/Final_Evaluation/`, `Reports/MODEL_COMPARISON.csv`, `Reports/Clustering/`, `Reports/FINAL_EXPERIMENT_REGISTRY.csv`
+- Results: `Reports/Final_Evaluation/`, `Reports/MODEL_COMPARISON.csv`, `Reports/Clustering/`, `Reports/Archive/FINAL_EXPERIMENT_REGISTRY.csv`
 - Spectrograms: `Datasets/Processed/Mel_Spectrograms/`

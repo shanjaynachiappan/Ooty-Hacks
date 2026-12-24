@@ -59,7 +59,7 @@ def explorer(v):
     for col, x in (("region", g), ("species_id", k), ("wave", w)): q = q if x == "All" else q[q[col].eq(x)]
     t = q.groupby(["site_id", "region"]).agg(visits=("survey_id", "nunique"), usable=("usable", "sum"), reports=("reported_detection", "sum"), time=("active_fraction_filled", "mean"), canopy=("canopy_fraction_filled", "mean"), disturbance=("disturbance_index_filled", "mean"), cost=("audit_cost", "first")).reset_index(); t.insert(1, "group", np.where(t.site_id.isin(s.site_id), "BLIND", "CAL")); t["region"] = t.region.map(nice)
     st.dataframe(t.rename(columns=dict(site_id="Site", group="Group", region="Region", visits="Visits", usable="Usable results", reports="Detections reported", time="Detector time", canopy="Canopy", disturbance="Disturbance", cost="Visit cost (units)")), hide_index=True, column_config={"Detector time": st.column_config.NumberColumn(format="percent"), "Canopy": st.column_config.NumberColumn(format="%.2f"), "Disturbance": st.column_config.NumberColumn(format="%.2f")})
-    with st.expander("How the data was cleaned"): D.md(D.R / "GHOST_POPULATION_PREPROCESSING.md")
+    with st.expander("How the data was cleaned"): D.md(D.R / "Ghost_Population/GHOST_POPULATION_PREPROCESSING.md")
 
 
 def bias(v, val):
@@ -155,7 +155,7 @@ def history(v):
 
 def page():
     U.page("Ghost Population Analysis", "What is truly disappearing, and what is only no longer being detected? A separate analysis of the organisers' survey data."); gone = [f for f in NEED if not (DATA / f).exists()]
-    if gone: U.empty("The ecological results are not installed on this computer. Missing: " + ", ".join(gone) + ". The steps are in Reports/GHOST_POPULATION_RESULTS.md."); return
+    if gone: U.empty("The ecological results are not installed on this computer. Missing: " + ", ".join(gone) + ". The steps are in Reports/Ghost_Population/GHOST_POPULATION_RESULTS.md."); return
     s, val, v = get("Results/blind_summary.json"), get("Results/validation.json"), get("Processed/visits_by_species.csv"); st.html('<div class="btc-quote"><b>Absence of detection does not necessarily indicate absence of a species.</b><p><b>Occupancy probability (ψ)</b><br>How likely the species is present at a site.</p><p><b>Detection probability (p)</b><br>How likely the survey reports it if it is present.</p></div>'); U.note("Synthetic detector data from the organisers, not live sensors and not our photo or sound models. Results below are for the 60 BLIND sites. True presence there is unknown.")
     if not official(): st.warning("Provisional: the organisers have not confirmed which sites are BLIND. Here it means the 60 sites that came without labels. Their estimates and the field plan are kept from an earlier run and will not be updated until an official list is supplied.")
     with st.container(key="wide"): row = st.columns(3, gap="medium")

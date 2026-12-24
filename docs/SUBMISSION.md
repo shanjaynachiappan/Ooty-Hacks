@@ -132,7 +132,7 @@ How the decision works: [open-set recognition explained](open_set_explained.md).
 | Called losses that were real | 39% | 77% |
 | Real losses found | 47% | 70% |
 
-The field plan visits 16 sites for 30 units. **Results for the 60 unlabelled sites are provisional:** the organisers have not confirmed that these are the BLIND sites. Report: [results](../Reports/GHOST_POPULATION_RESULTS.md).
+The field plan visits 16 sites for 30 units. **Results for the 60 unlabelled sites are provisional:** the organisers have not confirmed that these are the BLIND sites. Report: [results](../Reports/Ghost_Population/GHOST_POPULATION_RESULTS.md).
 
 ## 8. Limitations
 - **Unfamiliar birds have no sealed test.** In a small check, a toco toucan was named hill myna (*Gracula indica*) with 99% confidence.

@@ -53,7 +53,7 @@ This is an experimental prototype. An unfamiliar result does not mean a new spec
 - **BLIND results are provisional and cannot be checked:** no truth was supplied, and the organisers have not confirmed the site list. The CAL and BLIND split is inferred from which sites have labels.
 - On labelled sites left out of the fitting, 23% of called losses were not real and 30% of real losses were missed.
 - 101 of 600 BLIND cases are not resolved. The field plan assumes that a visit always finds the truth.
-- Details: [results](../Reports/GHOST_POPULATION_RESULTS.md).
+- Details: [results](../Reports/Ghost_Population/GHOST_POPULATION_RESULTS.md).
 
 ## Explanations
 - The photo sensitivity map is for birds only and is not validated. It shows what the model reacts to, not that the answer is right.

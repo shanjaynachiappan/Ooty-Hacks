@@ -1,4 +1,4 @@
-"""Phase 4: compares the methods on held-out CAL sites, by the rules in Reports/GHOST_POPULATION_PROTOCOL.md. Saves private predictions and a summary.
+"""Phase 4: compares the methods on held-out CAL sites, by the rules in Reports/Ghost_Population/GHOST_POPULATION_PROTOCOL.md. Saves private predictions and a summary.
 Run from the project folder: python src/ghost_population/validate.py"""
 import json, sys
 from pathlib import Path
